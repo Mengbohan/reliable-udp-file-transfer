@@ -1,0 +1,19 @@
+test_three_process_transfer (test_cli.CliTests.test_three_process_transfer) ... ok
+test_checksum_known_vector (test_transfer.ProtocolTests.test_checksum_known_vector) ... ok
+test_every_single_bit_corruption_is_detected (test_transfer.ProtocolTests.test_every_single_bit_corruption_is_detected) ... ok
+test_packet_roundtrip_even_and_odd (test_transfer.ProtocolTests.test_packet_roundtrip_even_and_odd) ... ok
+test_truncated_and_oversized (test_transfer.ProtocolTests.test_truncated_and_oversized) ... ok
+test_bad_fin_md5_does_not_publish_file (test_transfer.TransferTests.test_bad_fin_md5_does_not_publish_file) ... ok
+test_boundary_sizes_and_one_mib (test_transfer.TransferTests.test_boundary_sizes_and_one_mib) ... ok
+test_combined_faults (test_transfer.TransferTests.test_combined_faults) ... ok
+test_data_and_ack_corruption (test_transfer.TransferTests.test_data_and_ack_corruption) ... ok
+test_data_and_ack_loss (test_transfer.TransferTests.test_data_and_ack_loss) ... ok
+test_delayed_old_data_and_ack_after_sequence_wrap (test_transfer.TransferTests.test_delayed_old_data_and_ack_after_sequence_wrap) ... ok
+test_lost_start_and_final_ack (test_transfer.TransferTests.test_lost_start_and_final_ack) ... ok
+test_raw_baseline_and_failure_under_loss (test_transfer.TransferTests.test_raw_baseline_and_failure_under_loss) ... ok
+test_retry_limit_reports_failure (test_transfer.TransferTests.test_retry_limit_reports_failure) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 9.662s
+
+OK

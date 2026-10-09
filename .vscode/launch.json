@@ -1,0 +1,82 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "一键弱网对照演示",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/demo.py",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "env": { "PYTHONIOENCODING": "utf-8" },
+      "justMyCode": true
+    },
+    {
+      "name": "运行全部测试",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "unittest",
+      "args": ["discover", "-s", "tests", "-v"],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "env": { "PYTHONIOENCODING": "utf-8" },
+      "subProcess": false,
+      "justMyCode": true
+    },
+    {
+      "name": "核心丢包实验（5轮）",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/experiment.py",
+      "args": ["--suite", "core", "--repeats", "5"],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "env": { "PYTHONIOENCODING": "utf-8" },
+      "justMyCode": true
+    },
+    {
+      "name": "完整实验矩阵（110轮）",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/experiment.py",
+      "args": ["--suite", "full", "--repeats", "5"],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "env": { "PYTHONIOENCODING": "utf-8" },
+      "justMyCode": true
+    },
+    {
+      "name": "1 接收端（独立进程）",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/receiver.py",
+      "args": ["results/manual/received.txt", "--overwrite", "--log", "results/manual/receiver.jsonl"],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "env": { "PYTHONIOENCODING": "utf-8" },
+      "justMyCode": true
+    },
+    {
+      "name": "2 弱网代理（独立进程）",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/channel.py",
+      "args": ["--data-loss", "0.3", "--ack-loss", "0.1", "--seed", "8", "--log", "results/manual/channel.jsonl"],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "env": { "PYTHONIOENCODING": "utf-8" },
+      "justMyCode": true
+    },
+    {
+      "name": "3 发送端（独立进程）",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/sender.py",
+      "args": ["examples/sample.txt", "--log", "results/manual/sender.jsonl"],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "env": { "PYTHONIOENCODING": "utf-8" },
+      "justMyCode": true
+    }
+  ]
+}
