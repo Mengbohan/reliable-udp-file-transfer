@@ -1,0 +1,184 @@
+{"time": 88581.4496041, "event": "start", "session": 5498625475290010257, "size": 65536, "block_size": 1024, "rto": 0.5, "retries": 20}
+{"time": 88581.4496781, "event": "ack", "block": 0, "seq": 0}
+{"time": 88581.4510154, "event": "invalid"}
+{"time": 88582.4099998, "event": "write", "block": 1, "bytes": 1024}
+{"time": 88582.4100746, "event": "ack", "block": 1, "seq": 1}
+{"time": 88582.4105151, "event": "write", "block": 2, "bytes": 1024}
+{"time": 88582.4105902, "event": "ack", "block": 2, "seq": 0}
+{"time": 88582.4121147, "event": "write", "block": 3, "bytes": 1024}
+{"time": 88582.4121907, "event": "ack", "block": 3, "seq": 1}
+{"time": 88582.5169331, "event": "write", "block": 4, "bytes": 1024}
+{"time": 88582.516979, "event": "ack", "block": 4, "seq": 0}
+{"time": 88583.3141314, "event": "write", "block": 5, "bytes": 1024}
+{"time": 88583.3143151, "event": "ack", "block": 5, "seq": 1}
+{"time": 88583.3147437, "event": "invalid"}
+{"time": 88583.4414495, "event": "duplicate", "block": 5}
+{"time": 88583.441571, "event": "ack", "block": 5, "seq": 1}
+{"time": 88583.8146733, "event": "write", "block": 6, "bytes": 1024}
+{"time": 88583.8147825, "event": "ack", "block": 6, "seq": 0}
+{"time": 88584.3181277, "event": "duplicate", "block": 6}
+{"time": 88584.3182485, "event": "ack", "block": 6, "seq": 0}
+{"time": 88584.3193232, "event": "write", "block": 7, "bytes": 1024}
+{"time": 88584.3193504, "event": "ack", "block": 7, "seq": 1}
+{"time": 88584.3209325, "event": "write", "block": 8, "bytes": 1024}
+{"time": 88584.3209629, "event": "ack", "block": 8, "seq": 0}
+{"time": 88585.3476134, "event": "duplicate", "block": 8}
+{"time": 88585.3476875, "event": "ack", "block": 8, "seq": 0}
+{"time": 88585.3489886, "event": "write", "block": 9, "bytes": 1024}
+{"time": 88585.3490665, "event": "ack", "block": 9, "seq": 1}
+{"time": 88585.5511666, "event": "duplicate", "block": 8}
+{"time": 88585.551307, "event": "ack", "block": 8, "seq": 0}
+{"time": 88585.862752, "event": "duplicate", "block": 9}
+{"time": 88585.8628153, "event": "ack", "block": 9, "seq": 1}
+{"time": 88585.864068, "event": "write", "block": 10, "bytes": 1024}
+{"time": 88585.8641958, "event": "ack", "block": 10, "seq": 0}
+{"time": 88586.3785991, "event": "duplicate", "block": 10}
+{"time": 88586.3786826, "event": "ack", "block": 10, "seq": 0}
+{"time": 88586.3800793, "event": "write", "block": 11, "bytes": 1024}
+{"time": 88586.3801627, "event": "ack", "block": 11, "seq": 1}
+{"time": 88586.3812576, "event": "write", "block": 12, "bytes": 1024}
+{"time": 88586.3813119, "event": "ack", "block": 12, "seq": 0}
+{"time": 88586.7814659, "event": "write", "block": 13, "bytes": 1024}
+{"time": 88586.7816219, "event": "ack", "block": 13, "seq": 1}
+{"time": 88587.1424266, "event": "write", "block": 14, "bytes": 1024}
+{"time": 88587.1425498, "event": "ack", "block": 14, "seq": 0}
+{"time": 88587.1581163, "event": "write", "block": 15, "bytes": 1024}
+{"time": 88587.1581934, "event": "ack", "block": 15, "seq": 1}
+{"time": 88587.1586195, "event": "write", "block": 16, "bytes": 1024}
+{"time": 88587.1586672, "event": "ack", "block": 16, "seq": 0}
+{"time": 88587.1617623, "event": "write", "block": 17, "bytes": 1024}
+{"time": 88587.1618382, "event": "ack", "block": 17, "seq": 1}
+{"time": 88588.331711, "event": "write", "block": 18, "bytes": 1024}
+{"time": 88588.3318684, "event": "ack", "block": 18, "seq": 0}
+{"time": 88588.8464332, "event": "write", "block": 19, "bytes": 1024}
+{"time": 88588.8466813, "event": "ack", "block": 19, "seq": 1}
+{"time": 88588.8478475, "event": "write", "block": 20, "bytes": 1024}
+{"time": 88588.847942, "event": "ack", "block": 20, "seq": 0}
+{"time": 88588.8487976, "event": "write", "block": 21, "bytes": 1024}
+{"time": 88588.8488607, "event": "ack", "block": 21, "seq": 1}
+{"time": 88588.9250763, "event": "invalid"}
+{"time": 88589.3613294, "event": "duplicate", "block": 21}
+{"time": 88589.3615692, "event": "ack", "block": 21, "seq": 1}
+{"time": 88589.5332447, "event": "write", "block": 22, "bytes": 1024}
+{"time": 88589.5333798, "event": "ack", "block": 22, "seq": 0}
+{"time": 88589.5341981, "event": "write", "block": 23, "bytes": 1024}
+{"time": 88589.5342986, "event": "ack", "block": 23, "seq": 1}
+{"time": 88590.0467636, "event": "duplicate", "block": 23}
+{"time": 88590.0468595, "event": "ack", "block": 23, "seq": 1}
+{"time": 88590.0481775, "event": "write", "block": 24, "bytes": 1024}
+{"time": 88590.0482279, "event": "ack", "block": 24, "seq": 0}
+{"time": 88590.0779232, "event": "write", "block": 25, "bytes": 1024}
+{"time": 88590.0780157, "event": "ack", "block": 25, "seq": 1}
+{"time": 88590.0793884, "event": "write", "block": 26, "bytes": 1024}
+{"time": 88590.0794431, "event": "ack", "block": 26, "seq": 0}
+{"time": 88590.1725163, "event": "write", "block": 27, "bytes": 1024}
+{"time": 88590.1726003, "event": "ack", "block": 27, "seq": 1}
+{"time": 88590.1740361, "event": "write", "block": 28, "bytes": 1024}
+{"time": 88590.1756009, "event": "ack", "block": 28, "seq": 0}
+{"time": 88590.3743472, "event": "write", "block": 29, "bytes": 1024}
+{"time": 88590.3744103, "event": "ack", "block": 29, "seq": 1}
+{"time": 88590.375034, "event": "write", "block": 30, "bytes": 1024}
+{"time": 88590.3750785, "event": "ack", "block": 30, "seq": 0}
+{"time": 88590.3765687, "event": "write", "block": 31, "bytes": 1024}
+{"time": 88590.3767035, "event": "ack", "block": 31, "seq": 1}
+{"time": 88590.8904779, "event": "write", "block": 32, "bytes": 1024}
+{"time": 88590.8905941, "event": "ack", "block": 32, "seq": 0}
+{"time": 88590.8908441, "event": "duplicate", "block": 32}
+{"time": 88590.8910807, "event": "ack", "block": 32, "seq": 0}
+{"time": 88592.2970666, "event": "write", "block": 33, "bytes": 1024}
+{"time": 88592.2972358, "event": "ack", "block": 33, "seq": 1}
+{"time": 88592.9338409, "event": "invalid"}
+{"time": 88593.4492574, "event": "duplicate", "block": 33}
+{"time": 88593.4493382, "event": "ack", "block": 33, "seq": 1}
+{"time": 88593.9631243, "event": "invalid"}
+{"time": 88594.4648757, "event": "write", "block": 34, "bytes": 1024}
+{"time": 88594.4650213, "event": "ack", "block": 34, "seq": 0}
+{"time": 88594.4662285, "event": "write", "block": 35, "bytes": 1024}
+{"time": 88594.4662892, "event": "ack", "block": 35, "seq": 1}
+{"time": 88594.9795133, "event": "write", "block": 36, "bytes": 1024}
+{"time": 88594.9795628, "event": "ack", "block": 36, "seq": 0}
+{"time": 88595.0263503, "event": "duplicate", "block": 36}
+{"time": 88595.0264582, "event": "ack", "block": 36, "seq": 0}
+{"time": 88595.3238204, "event": "write", "block": 37, "bytes": 1024}
+{"time": 88595.3238798, "event": "ack", "block": 37, "seq": 1}
+{"time": 88595.49548, "event": "write", "block": 38, "bytes": 1024}
+{"time": 88595.4955261, "event": "ack", "block": 38, "seq": 0}
+{"time": 88596.5256885, "event": "write", "block": 39, "bytes": 1024}
+{"time": 88596.525766, "event": "ack", "block": 39, "seq": 1}
+{"time": 88596.5261109, "event": "invalid"}
+{"time": 88596.6971268, "event": "duplicate", "block": 38}
+{"time": 88596.697172, "event": "ack", "block": 38, "seq": 0}
+{"time": 88597.0394821, "event": "write", "block": 40, "bytes": 1024}
+{"time": 88597.0395532, "event": "ack", "block": 40, "seq": 0}
+{"time": 88597.0405055, "event": "write", "block": 41, "bytes": 1024}
+{"time": 88597.0405674, "event": "ack", "block": 41, "seq": 1}
+{"time": 88597.0416825, "event": "write", "block": 42, "bytes": 1024}
+{"time": 88597.0417287, "event": "ack", "block": 42, "seq": 0}
+{"time": 88597.0431486, "event": "write", "block": 43, "bytes": 1024}
+{"time": 88597.0432078, "event": "ack", "block": 43, "seq": 1}
+{"time": 88597.0445799, "event": "write", "block": 44, "bytes": 1024}
+{"time": 88597.0446174, "event": "ack", "block": 44, "seq": 0}
+{"time": 88597.5548433, "event": "duplicate", "block": 44}
+{"time": 88597.5549261, "event": "ack", "block": 44, "seq": 0}
+{"time": 88598.0552742, "event": "duplicate", "block": 44}
+{"time": 88598.0553563, "event": "ack", "block": 44, "seq": 0}
+{"time": 88598.2903103, "event": "write", "block": 45, "bytes": 1024}
+{"time": 88598.2903725, "event": "ack", "block": 45, "seq": 1}
+{"time": 88599.0873316, "event": "duplicate", "block": 45}
+{"time": 88599.0874191, "event": "ack", "block": 45, "seq": 1}
+{"time": 88599.5894652, "event": "write", "block": 46, "bytes": 1024}
+{"time": 88599.5895196, "event": "ack", "block": 46, "seq": 0}
+{"time": 88599.5905624, "event": "write", "block": 47, "bytes": 1024}
+{"time": 88599.5906905, "event": "ack", "block": 47, "seq": 1}
+{"time": 88599.6355313, "event": "duplicate", "block": 46}
+{"time": 88599.6360918, "event": "ack", "block": 46, "seq": 0}
+{"time": 88599.7775426, "event": "write", "block": 48, "bytes": 1024}
+{"time": 88599.777625, "event": "ack", "block": 48, "seq": 0}
+{"time": 88599.7782294, "event": "write", "block": 49, "bytes": 1024}
+{"time": 88599.7783018, "event": "ack", "block": 49, "seq": 1}
+{"time": 88600.2912982, "event": "duplicate", "block": 49}
+{"time": 88600.2913764, "event": "ack", "block": 49, "seq": 1}
+{"time": 88600.478851, "event": "write", "block": 50, "bytes": 1024}
+{"time": 88600.4788948, "event": "ack", "block": 50, "seq": 0}
+{"time": 88600.9828081, "event": "write", "block": 51, "bytes": 1024}
+{"time": 88600.9828474, "event": "ack", "block": 51, "seq": 1}
+{"time": 88601.1232358, "event": "duplicate", "block": 51}
+{"time": 88601.1233197, "event": "ack", "block": 51, "seq": 1}
+{"time": 88601.1237063, "event": "write", "block": 52, "bytes": 1024}
+{"time": 88601.1237441, "event": "ack", "block": 52, "seq": 0}
+{"time": 88601.1701021, "event": "write", "block": 53, "bytes": 1024}
+{"time": 88601.1701535, "event": "ack", "block": 53, "seq": 1}
+{"time": 88601.6066796, "event": "write", "block": 54, "bytes": 1024}
+{"time": 88601.606857, "event": "ack", "block": 54, "seq": 0}
+{"time": 88601.6866711, "event": "invalid"}
+{"time": 88602.6998104, "event": "duplicate", "block": 54}
+{"time": 88602.6998962, "event": "ack", "block": 54, "seq": 0}
+{"time": 88602.7006574, "event": "write", "block": 55, "bytes": 1024}
+{"time": 88602.7006864, "event": "ack", "block": 55, "seq": 1}
+{"time": 88602.7022922, "event": "write", "block": 56, "bytes": 1024}
+{"time": 88602.7023252, "event": "ack", "block": 56, "seq": 0}
+{"time": 88602.8385195, "event": "duplicate", "block": 54}
+{"time": 88602.8387001, "event": "ack", "block": 54, "seq": 0}
+{"time": 88603.0430989, "event": "write", "block": 57, "bytes": 1024}
+{"time": 88603.0433206, "event": "ack", "block": 57, "seq": 1}
+{"time": 88603.0437416, "event": "write", "block": 58, "bytes": 1024}
+{"time": 88603.043776, "event": "ack", "block": 58, "seq": 0}
+{"time": 88603.5727068, "event": "write", "block": 59, "bytes": 1024}
+{"time": 88603.5728771, "event": "ack", "block": 59, "seq": 1}
+{"time": 88603.5735045, "event": "invalid"}
+{"time": 88603.6976163, "event": "invalid"}
+{"time": 88604.0879796, "event": "write", "block": 60, "bytes": 1024}
+{"time": 88604.0880363, "event": "ack", "block": 60, "seq": 0}
+{"time": 88604.0896539, "event": "write", "block": 61, "bytes": 1024}
+{"time": 88604.0897718, "event": "ack", "block": 61, "seq": 1}
+{"time": 88604.4455484, "event": "write", "block": 62, "bytes": 1024}
+{"time": 88604.4456995, "event": "ack", "block": 62, "seq": 0}
+{"time": 88604.4467349, "event": "write", "block": 63, "bytes": 1024}
+{"time": 88604.4467914, "event": "ack", "block": 63, "seq": 1}
+{"time": 88604.4480188, "event": "write", "block": 64, "bytes": 1024}
+{"time": 88604.4480938, "event": "ack", "block": 64, "seq": 0}
+{"time": 88604.6997275, "event": "complete", "md5": "dff1028d07da5d23eb06bdcceab9d833"}
+{"time": 88604.6999013, "event": "ack", "block": 65, "seq": 1}
+{"time": 88604.9640796, "event": "invalid"}
+{"time": 88605.4768493, "event": "ack", "block": 65, "seq": 1}
+{"time": 88605.5683496, "event": "result", "success": true, "received_bytes": 65536, "written_blocks": 64, "duplicates": 21, "invalid_packets": 10, "rejected_packets": 0, "ack_bytes": 2088, "error": ""}

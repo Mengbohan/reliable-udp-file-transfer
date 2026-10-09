@@ -1,11 +1,18 @@
 {
-  "unit_and_integration_tests": 14,
+  "unit_and_integration_tests": 18,
   "tests_passed": true,
   "full_experiment_rounds": 110,
   "reliable_rounds": 55,
   "reliable_rounds_byte_identical": 55,
+  "raw_rounds_byte_identical": 25,
   "write_order_verified": true,
   "retransmission_log_counts_verified": true,
+  "raw_send_receive_logs_verified": true,
   "summary_failure_denominator_checked": true,
-  "scope": "本机UDP开发验证；见 docs/当前进度.md"
+  "separate_success_failure_times_verified": true,
+  "failures_recorded": 30,
+  "source_fingerprints_match": true,
+  "results": "results/20261009-review",
+  "test_log": "review-test-results.txt",
+  "scope": "本机UDP顺序复核；采集期间未同时运行项目测试，其他系统负载未隔离"
 }

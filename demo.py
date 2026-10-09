@@ -18,7 +18,7 @@ def main():
     for mode in ["raw", "reliable"]:
         result = run_case(source, folder / mode, mode, Link(loss=0.3), Link(loss=0.1), seed=8, rto=0.1)
         rows.append(dict(scenario="demo", repeat=1, case=mode, **result))
-        print(f"\n{mode}: 完整={result['success']}，耗时={result['elapsed_seconds']:.3f}s，"
+        print(f"\n{mode}: 完整={result['file_complete']}，流程成功={result['success']}，耗时={result['elapsed_seconds']:.3f}s，"
               f"重传={result['retransmissions']}次", flush=True)
         print(f"源文件 MD5: {result['source_md5']}\n接收端 MD5: {result['received_md5']}", flush=True)
     with (folder / "raw.csv").open("w", encoding="utf-8-sig", newline="") as file:

@@ -3,6 +3,7 @@ import argparse
 import csv
 from dataclasses import asdict
 from datetime import datetime
+import hashlib
 import json
 from pathlib import Path
 import platform
@@ -49,7 +50,7 @@ def run_case(source, folder, mode="reliable", forward=None, backward=None, seed=
     if mode not in ("raw", "reliable"):
         raise ValueError("mode 必须为 raw 或 reliable")
     receiver = (Receiver(output, ("127.0.0.1", 0), log=folder / "receiver.jsonl")
-                if mode == "reliable" else RawReceiver(output))
+                if mode == "reliable" else RawReceiver(output, log=folder / "receiver.jsonl"))
     proxy = Channel(receiver.address, ("127.0.0.1", 0), forward=forward, backward=backward,
                     seed=seed, log=folder / "channel.jsonl", fault=fault)
     threads = [threading.Thread(target=receiver.run), threading.Thread(target=proxy.run)]
@@ -60,7 +61,7 @@ def run_case(source, folder, mode="reliable", forward=None, backward=None, seed=
             sent = send_file(source, proxy.address, rto=rto, retries=retries,
                              interval=interval, timeout=timeout, log=folder / "sender.jsonl")
         else:
-            sent = send_raw(source, proxy.address, interval=interval)
+            sent = send_raw(source, proxy.address, interval=interval, log=folder / "sender.jsonl")
         drained = proxy.drain(sent["sent_packets"], timeout=max(5, forward.delay +
                               backward.delay + forward.max_extra_delay + backward.max_extra_delay + 1))
         # 代理清空之后等待接收线程消费内核缓冲；其开销不算传输时间。
@@ -86,12 +87,19 @@ def run_case(source, folder, mode="reliable", forward=None, backward=None, seed=
     source_md5 = md5_file(source)
     identical = equal_files(source, output)
     stats = receiver.stats if mode == "reliable" else {}
-    complete = bool(sent["success"] and identical and received_md5 == source_md5 and drained)
+    file_complete = bool(identical and received_md5 == source_md5)
+    complete = bool(sent["success"] and file_complete and drained)
+    error = sent["error"] or stats.get("error", "")
+    if not error and not drained:
+        error = "代理未在收尾时限内排空"
+    if not error and not file_complete:
+        error = "接收文件未通过长度、MD5或逐字节检查"
     result = dict(mode=mode, seed=seed, file_bytes=size, rto_seconds=rto,
                   retries_limit=retries, interval_seconds=interval,
                   **{f"forward_{k}": v for k, v in asdict(forward).items()},
                   **{f"backward_{k}": v for k, v in asdict(backward).items()},
-                  success=complete, sender_success=sent["success"], bytes_equal=identical,
+                  success=complete, file_complete=file_complete,
+                  sender_success=sent["success"], bytes_equal=identical,
                   source_md5=source_md5, received_md5=received_md5,
                   received_bytes=output.stat().st_size if output.exists() else 0,
                   elapsed_seconds=sent["elapsed_seconds"],
@@ -104,7 +112,7 @@ def run_case(source, folder, mode="reliable", forward=None, backward=None, seed=
                   receiver_invalid=stats.get("invalid_packets", 0),
                   receiver_written_blocks=stats.get("written_blocks", 0),
                   ack_bytes=stats.get("ack_bytes", 0), channel_drained=drained,
-                  error=sent["error"] or stats.get("error", ""))
+                  error=error)
     for direction in ("f", "b"):
         for metric in ("received", "forwarded", "dropped", "corrupted", "delayed"):
             key = direction + "_" + metric
@@ -148,6 +156,8 @@ def main():
                        repeats=args.repeats, size=args.size, rto=args.rto,
                        started=datetime.now().astimezone().isoformat(),
                        clock="time.perf_counter", source_md5=md5_file(source),
+                       code_sha256={p.name: hashlib.sha256(p.read_bytes()).hexdigest()
+                                    for p in sorted(Path(__file__).parent.glob("*.py"))},
                        note="顺序运行；每轮为独立真实 UDP sockets；种子不代表不同协议逐包故障完全相同")
     (out / "environment.json").write_text(json.dumps(environment, ensure_ascii=False, indent=2), encoding="utf-8")
     with (out / "raw.csv").open("w", newline="", encoding="utf-8-sig") as file:
@@ -165,7 +175,8 @@ def main():
                         writer.writeheader()
                     writer.writerow(row)
                     file.flush()
-                    print(f"{name}: complete={result['success']} time={result['elapsed_seconds']:.3f}s "
+                    print(f"{name}: complete={result['file_complete']} success={result['success']} "
+                          f"time={result['elapsed_seconds']:.3f}s "
                           f"retries={result['retransmissions']}", flush=True)
     from summarize import summarize
     summarize(out)

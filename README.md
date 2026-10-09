@@ -6,7 +6,7 @@
 
 本项目在真实 UDP socket 上实现停等可靠文件传输。发送端、双向弱网代理、接收端可以独立启动，也可以由实验脚本自动启动。提供裸 UDP 对照、自动测试、逐轮原始数据和 SVG 图表。代码只用 Python 标准库，不需要 pip 安装依赖。
 
-[当前进度与实测结论](docs/当前进度.md) · [协议与实验说明](docs/协议与实验说明.md) · [成员上手与演示](docs/成员上手与演示.md)
+[报告要求逐项复核](docs/报告要求复核.md) · [当前进度与实测结论](docs/当前进度.md) · [协议与实验说明](docs/协议与实验说明.md) · [成员上手与演示](docs/成员上手与演示.md)
 
 ## 在 VS Code 中运行
 
@@ -36,7 +36,7 @@ git commit -m "说明这次修改了什么"
 git log --oneline
 ```
 
-Git 保存源码、VS Code 配置、说明文档和 `results/20261009-full/` 这批已验收的原始实验记录。`.venv`、Python 缓存、临时文件、一键演示输出和后续新实验目录已加入忽略规则。
+Git 保存源码、VS Code 配置、说明文档，以及 `results/20261009-full/` 和 `results/20261009-review/` 两批实验记录。`.venv`、Python 缓存、临时文件、一键演示输出和后续新实验目录已加入忽略规则。
 
 如果要把一批后续实验数据纳入版本记录，先检查数据内容，再按需显式加入：
 
@@ -131,16 +131,21 @@ python experiment.py --suite full --out results/my-full-run
 
 本次完整矩阵的初步实测保存在 `results/20261009-full/`，可直接阅读[结果汇总](results/20261009-full/summary.md)。采集期间还运行过项目自检，因此这批数据用于开发验证；期末性能定稿前应在稳定负载下按同一配置复跑。
 
-- `environment.json`：Python与系统版本、文件大小、超时、轮数、源文件MD5等。
+复核版本的独立完整复跑保存在 `results/20261009-review/`，见[复核结果汇总](results/20261009-review/summary.md)。该次采集未同时运行项目测试；其他系统负载没有做专门隔离。两批记录独立保留，不混合求均值。
+
+- `environment.json`：Python与系统版本、文件大小、超时、轮数、源文件MD5等；新实验还记录Python源码SHA-256。
 - `raw.csv`：每轮指标，包含失败轮次、两个方向的实际故障数量。
 - `summary.csv`、`summary.md`：按条件和方案汇总，成功耗时与失败轮次分开。
 - `completeness.svg`、`duration.svg`、`retries.svg`、`ack-wait.svg`：浏览器可打开的矢量图。
-- 每轮目录：`result.json`、接收文件、代理事件；可靠组另外提供发送/接收事件日志。
+- `failures.csv`：新汇总生成的失败轮次、停止时间和原因；成功/失败耗时的均值及范围分开保存。
+- 每轮目录：`result.json`、接收文件、代理事件及发送/接收事件日志；最初开发数据的裸UDP组仅有代理日志。
+
+`file_complete`表示文件长度、MD5和逐字节比较均通过；`success`还要求发送流程成功和代理排空。最终ACK全部丢失时，可能出现“文件完整=True、流程成功=False”，属于需要如实记录的结果。
 
 重新从已有数据生成汇总和图表：
 
 ```powershell
-python summarize.py results/20261009-full
+python summarize.py results/20261009-review
 ```
 
 **阅读耗时图时先看完整率。** 裸 UDP 在丢包时很快结束，并不表示完整文件传得更快。`success_seconds_mean` 仅统计成功轮次；耗时图明确标为“观测时长”，包括失败轮次。详细定义见 `docs/协议与实验说明.md`。

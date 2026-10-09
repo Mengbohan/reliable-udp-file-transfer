@@ -88,6 +88,18 @@ class TransferTests(unittest.TestCase):
         self.assertEqual(result["retransmissions"], 2)
         self.assertEqual(result["receiver_duplicates"], 2)
 
+    def test_all_final_acks_lost_preserves_file_completeness(self):
+        def fault(direction, packet, occurrence):
+            if direction == "b" and packet.kind == ACK and packet.block == 9:
+                return {"drop": True}
+        result, _ = self.run_transfer(fault=fault)
+        self.assertFalse(result["success"])
+        self.assertFalse(result["sender_success"])
+        self.assertTrue(result["bytes_equal"])
+        self.assertTrue(result["file_complete"])
+        self.assertEqual(result["retransmissions"], 20)
+        self.assertTrue(result["error"])
+
     def test_delayed_old_data_and_ack_after_sequence_wrap(self):
         def fault(direction, packet, occurrence):
             if packet.block == 1 and occurrence == 1:
@@ -139,10 +151,16 @@ class TransferTests(unittest.TestCase):
         for size in [0, 65536]:
             result, _ = self.run_transfer(size, mode="raw")
             self.assertTrue(result["success"], result)
-        result, _ = self.run_transfer(65536, mode="raw", forward=Link(loss=0.3), seed=8)
+        result, folder = self.run_transfer(65536, mode="raw", forward=Link(loss=0.3), seed=8)
         self.assertFalse(result["success"])
+        self.assertFalse(result["file_complete"])
+        self.assertTrue(result["error"])
         self.assertEqual(result["retransmissions"], 0)
         self.assertLess(result["received_bytes"], result["file_bytes"])
+        sent = [json.loads(line) for line in (folder / "sender.jsonl").read_text(encoding="utf-8").splitlines()]
+        received = [json.loads(line) for line in (folder / "receiver.jsonl").read_text(encoding="utf-8").splitlines()]
+        self.assertEqual(sum(e["event"] == "send" for e in sent), result["sent_packets"])
+        self.assertEqual(sum(e["event"] == "receive" for e in received), result["f_forwarded"])
 
 
 if __name__ == "__main__":
