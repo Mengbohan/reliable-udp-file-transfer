@@ -38,6 +38,8 @@ class Receiver:
         self.metadata = None
         self.completed_at = None
         self.linger = 0
+        self.first_received_at = None
+        self.last_received_at = None
 
     def ack(self, packet):
         wire = Packet(ACK, packet.session, packet.block).encode()
@@ -138,6 +140,9 @@ class Receiver:
                 except socket.timeout:
                     continue
                 last_activity = time.perf_counter()
+                self.last_received_at = last_activity
+                if self.first_received_at is None:
+                    self.first_received_at = last_activity
                 self.process(wire, peer)
         except OSError as exc:
             self.stats["error"] = str(exc)

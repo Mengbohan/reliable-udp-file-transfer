@@ -2,6 +2,28 @@
   "version": "0.2.0",
   "configurations": [
     {
+      "name": "双机：接收电脑（持续等待）",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/lan.py",
+      "args": ["receive"],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "env": { "PYTHONIOENCODING": "utf-8" },
+      "justMyCode": true
+    },
+    {
+      "name": "双机：发送电脑（按提示输入IP）",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/lan.py",
+      "args": ["send"],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "env": { "PYTHONIOENCODING": "utf-8" },
+      "justMyCode": true
+    },
+    {
       "name": "一键弱网对照演示",
       "type": "debugpy",
       "request": "launch",

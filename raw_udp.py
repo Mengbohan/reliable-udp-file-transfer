@@ -9,16 +9,17 @@ from protocol import DATA, HEADER, Packet, EventLog
 
 
 class RawReceiver:
-    def __init__(self, output, *, log=None):
+    def __init__(self, output, bind=("127.0.0.1", 0), *, log=None):
         self.output = Path(output)
         self.sock = socket.socket(socket.AF_INET, socket.SOCK_DGRAM)
         self.sock.setsockopt(socket.SOL_SOCKET, socket.SO_RCVBUF, 1024 * 1024)
-        self.sock.bind(("127.0.0.1", 0))
+        self.sock.bind(bind)
         self.sock.settimeout(0.02)
         self.address = self.sock.getsockname()
         self.stop = threading.Event()
         self.received_packets = 0
         self.last_received_at = None
+        self.first_received_at = None
         self.error = None
         self.events = EventLog(log)
 
@@ -34,6 +35,8 @@ class RawReceiver:
                     file.write(wire[HEADER.size:])
                     self.received_packets += 1
                     self.last_received_at = time.perf_counter()
+                    if self.first_received_at is None:
+                        self.first_received_at = self.last_received_at
                     self.events.write("receive", arrival=self.received_packets,
                                       bytes=len(wire), payload_bytes=len(wire[HEADER.size:]))
         except OSError as exc:

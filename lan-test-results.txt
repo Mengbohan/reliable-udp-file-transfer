@@ -1,0 +1,62 @@
+test_three_process_transfer (test_cli.CliTests.test_three_process_transfer) ... ok
+test_both_modes_two_rounds_in_independent_processes (test_lan.LanTests.test_both_modes_two_rounds_in_independent_processes) ... ok
+test_control_disconnect_releases_udp_receiver (test_lan.LanTests.test_control_disconnect_releases_udp_receiver) ... ok
+正在连接 127.0.0.1:55133；结果将保存到 C:\Users\LSR\Downloads\弱网可靠文件传输项目\tests\rft-test-lan-6w5bgrav\sender
+提示：当前是本机回环自检，不能作为真实Wi-Fi测试结果。
+第1/1轮 raw，UDP目标 127.0.0.1:56120……
+  完整=True，流程成功=True，重传=0次；MD5 d41d8cd98f00b204e9800998ecf8427e / d41d8cd98f00b204e9800998ecf8427e
+第1/1轮 reliable，UDP目标 127.0.0.1:56121……
+  完整=True，流程成功=True，重传=0次；MD5 d41d8cd98f00b204e9800998ecf8427e / d41d8cd98f00b204e9800998ecf8427e
+实验完成：C:\Users\LSR\Downloads\弱网可靠文件传输项目\tests\rft-test-lan-6w5bgrav\sender
+打开 summary.md 查看汇总，raw.csv 查看逐轮数据。
+test_empty_file_in_both_modes (test_lan.LanTests.test_empty_file_in_both_modes) ... ok
+正在连接 127.0.0.1:55136；结果将保存到 C:\Users\LSR\Downloads\弱网可靠文件传输项目\tests\rft-test-lan-breeypxm\sender
+提示：当前是本机回环自检，不能作为真实Wi-Fi测试结果。
+第1/1轮 reliable，UDP目标 127.0.0.1:56123……
+  完整=True，流程成功=False，重传=2次；MD5 f756671ffbf07bcb3c4e097dd2a773ac / f756671ffbf07bcb3c4e097dd2a773ac
+实验完成：C:\Users\LSR\Downloads\弱网可靠文件传输项目\tests\rft-test-lan-breeypxm\sender
+打开 summary.md 查看汇总，raw.csv 查看逐轮数据。
+test_final_ack_loss_is_not_hidden_by_tcp_result (test_lan.LanTests.test_final_ack_loss_is_not_hidden_by_tcp_result) ... ok
+test_invalid_input_does_not_create_output (test_lan.LanTests.test_invalid_input_does_not_create_output) ... ok
+正在连接 127.0.0.1:55138；结果将保存到 C:\Users\LSR\Downloads\弱网可靠文件传输项目\tests\rft-test-lan-0wd1z3xv\sender-1
+提示：当前是本机回环自检，不能作为真实Wi-Fi测试结果。
+第1/1轮 raw，UDP目标 127.0.0.1:56126……
+  完整=True，流程成功=True，重传=0次；MD5 9fe0f7244a7da1d3f5b3d21f9b1e1ea8 / 9fe0f7244a7da1d3f5b3d21f9b1e1ea8
+实验完成：C:\Users\LSR\Downloads\弱网可靠文件传输项目\tests\rft-test-lan-0wd1z3xv\sender-1
+打开 summary.md 查看汇总，raw.csv 查看逐轮数据。
+正在连接 127.0.0.1:55138；结果将保存到 C:\Users\LSR\Downloads\弱网可靠文件传输项目\tests\rft-test-lan-0wd1z3xv\sender-2
+提示：当前是本机回环自检，不能作为真实Wi-Fi测试结果。
+第1/1轮 raw，UDP目标 127.0.0.1:56128……
+  完整=True，流程成功=True，重传=0次；MD5 9fe0f7244a7da1d3f5b3d21f9b1e1ea8 / 9fe0f7244a7da1d3f5b3d21f9b1e1ea8
+实验完成：C:\Users\LSR\Downloads\弱网可靠文件传输项目\tests\rft-test-lan-0wd1z3xv\sender-2
+打开 summary.md 查看汇总，raw.csv 查看逐轮数据。
+test_receiver_accepts_another_batch_without_restart (test_lan.LanTests.test_receiver_accepts_another_batch_without_restart) ... ok
+正在连接 127.0.0.1:55141；结果将保存到 C:\Users\LSR\Downloads\弱网可靠文件传输项目\tests\rft-test-lan-gctpy5rd\sender
+提示：当前是本机回环自检，不能作为真实Wi-Fi测试结果。
+第1/1轮 raw，UDP目标 127.0.0.1:56130……
+  完整=False，流程成功=False，重传=0次；MD5 f756671ffbf07bcb3c4e097dd2a773ac / bfd4156b47c30066744b491769b8fb9b
+实验完成：C:\Users\LSR\Downloads\弱网可靠文件传输项目\tests\rft-test-lan-gctpy5rd\sender
+打开 summary.md 查看汇总，raw.csv 查看逐轮数据。
+test_tcp_audit_does_not_repair_raw_udp_loss (test_lan.LanTests.test_tcp_audit_does_not_repair_raw_udp_loss) ... ok
+test_complete_file_with_failed_confirmation_is_counted_separately (test_summary.SummaryTests.test_complete_file_with_failed_confirmation_is_counted_separately) ... ok
+test_historical_csv_uses_saved_file_checks (test_summary.SummaryTests.test_historical_csv_uses_saved_file_checks) ... ok
+test_partial_experiment_with_only_one_mode_can_be_summarized (test_summary.SummaryTests.test_partial_experiment_with_only_one_mode_can_be_summarized) ... ok
+test_checksum_known_vector (test_transfer.ProtocolTests.test_checksum_known_vector) ... ok
+test_every_single_bit_corruption_is_detected (test_transfer.ProtocolTests.test_every_single_bit_corruption_is_detected) ... ok
+test_packet_roundtrip_even_and_odd (test_transfer.ProtocolTests.test_packet_roundtrip_even_and_odd) ... ok
+test_truncated_and_oversized (test_transfer.ProtocolTests.test_truncated_and_oversized) ... ok
+test_all_final_acks_lost_preserves_file_completeness (test_transfer.TransferTests.test_all_final_acks_lost_preserves_file_completeness) ... ok
+test_bad_fin_md5_does_not_publish_file (test_transfer.TransferTests.test_bad_fin_md5_does_not_publish_file) ... ok
+test_boundary_sizes_and_one_mib (test_transfer.TransferTests.test_boundary_sizes_and_one_mib) ... ok
+test_combined_faults (test_transfer.TransferTests.test_combined_faults) ... ok
+test_data_and_ack_corruption (test_transfer.TransferTests.test_data_and_ack_corruption) ... ok
+test_data_and_ack_loss (test_transfer.TransferTests.test_data_and_ack_loss) ... ok
+test_delayed_old_data_and_ack_after_sequence_wrap (test_transfer.TransferTests.test_delayed_old_data_and_ack_after_sequence_wrap) ... ok
+test_lost_start_and_final_ack (test_transfer.TransferTests.test_lost_start_and_final_ack) ... ok
+test_raw_baseline_and_failure_under_loss (test_transfer.TransferTests.test_raw_baseline_and_failure_under_loss) ... ok
+test_retry_limit_reports_failure (test_transfer.TransferTests.test_retry_limit_reports_failure) ... ok
+
+----------------------------------------------------------------------
+Ran 25 tests in 18.391s
+
+OK
