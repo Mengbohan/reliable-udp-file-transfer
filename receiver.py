@@ -47,6 +47,10 @@ class Receiver:
         self.stats["ack_bytes"] += len(wire)
         self.events.write("ack", block=packet.block, seq=packet.seq)
 
+    def reject(self, reason, kind=None, block=None):
+        self.stats["rejected_packets"] += 1
+        self.events.write("reject", reason=reason, kind=kind, block=block)
+
     def process(self, wire, peer):
         try:
             packet = Packet.decode(wire)
@@ -56,29 +60,43 @@ class Receiver:
             return
         if self.session is None:
             if packet.kind != START or packet.block != 0:
-                self.stats["rejected_packets"] += 1
+                self.reject("before_start", packet.kind, packet.block)
                 return
             try:
                 metadata = json.loads(packet.payload)
                 size, block_size = metadata["size"], metadata["block_size"]
                 rto, retries = metadata["rto"], metadata["retries"]
+                adaptive = metadata.get("adaptive_rto", False)
                 if (type(size) is not int or size < 0 or type(block_size) is not int
                         or not 1 <= block_size <= MAX_PAYLOAD or type(retries) is not int
-                        or not 0 <= retries <= 1000 or not isinstance(rto, (int, float))
-                        or not math.isfinite(rto) or not 0 < rto <= 60):
+                        or not 0 <= retries <= 1000 or isinstance(rto, bool)
+                        or not isinstance(rto, (int, float))
+                        or not math.isfinite(rto) or not 0 < rto <= 60
+                        or type(adaptive) is not bool):
                     raise ValueError("不合法的 START 元数据")
+                if adaptive:
+                    max_rto = metadata["max_rto"]
+                    backoff = metadata.get("backoff", 2.0)
+                    if (isinstance(max_rto, bool) or not isinstance(max_rto, (int, float))
+                            or not math.isfinite(max_rto) or not 0 < max_rto <= 60
+                            or isinstance(backoff, bool) or not isinstance(backoff, (int, float))
+                            or not math.isfinite(backoff) or not 1 <= backoff <= 10):
+                        raise ValueError("不合法的自适应 RTO 元数据")
             except (ValueError, KeyError, TypeError):
-                self.stats["rejected_packets"] += 1
+                self.reject("bad_start_metadata", packet.kind, packet.block)
                 return
             self.metadata = metadata
             self.session, self.peer = packet.session, peer
             self.file = self.partial.open("wb")
-            self.linger = rto * (retries + 1) + 2
+            if adaptive:
+                self.linger = min(120.0, max(rto, metadata["max_rto"]) * (retries + 1) + 2)
+            else:
+                self.linger = rto * (retries + 1) + 2
             self.events.write("start", session=self.session, **metadata)
             self.ack(packet)
             return
         if packet.session != self.session or peer != self.peer:
-            self.stats["rejected_packets"] += 1
+            self.reject("session_or_peer_mismatch", packet.kind, packet.block)
             return
         if packet.kind == START and packet.block == 0:
             self.stats["duplicates"] += 1
@@ -92,7 +110,7 @@ class Receiver:
                 needed = min(self.metadata["block_size"],
                              self.metadata["size"] - self.stats["received_bytes"])
                 if needed <= 0 or len(packet.payload) != needed:
-                    self.stats["rejected_packets"] += 1
+                    self.reject("bad_payload_length", packet.kind, packet.block)
                     return
                 self.file.write(packet.payload)
                 self.digest.update(packet.payload)
@@ -102,7 +120,7 @@ class Receiver:
                 self.events.write("write", block=packet.block, bytes=len(packet.payload))
                 self.ack(packet)
             else:
-                self.stats["rejected_packets"] += 1
+                self.reject("unexpected_data_block", packet.kind, packet.block)
         elif packet.kind == FIN and packet.block == self.expected:
             if self.stats["success"]:
                 if packet.payload == self.digest.hexdigest().encode():
@@ -119,10 +137,10 @@ class Receiver:
                 self.events.write("complete", md5=self.digest.hexdigest())
                 self.ack(packet)
             else:
-                self.stats["rejected_packets"] += 1
+                self.reject("fin_integrity_failed", packet.kind, packet.block)
                 self.events.write("integrity_failed")
         else:
-            self.stats["rejected_packets"] += 1
+            self.reject("unexpected_packet", packet.kind, packet.block)
 
     def run(self):
         last_activity = time.perf_counter()
