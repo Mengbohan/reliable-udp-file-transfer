@@ -13,7 +13,7 @@ import unittest
 from unittest.mock import patch
 
 from channel import Channel, Link
-from lan import read_json, run_client, send_json
+from lan import diagnose_client, read_json, run_client, save_summary, send_json
 from raw_udp import send_raw
 from sender import send_file
 from protocol import ACK
@@ -155,3 +155,55 @@ class LanTests(unittest.TestCase):
             with self.subTest(options=options), self.assertRaises(ValueError):
                 run_client("127.0.0.1", out=self.root / "invalid", **options)
         self.assertFalse((self.root / "invalid").exists())
+
+    def test_udp_probe_diagnose_does_not_create_case_rows(self):
+        server, port = self.start_server()
+        info = diagnose_client("127.0.0.1", port=port)
+        server.communicate(timeout=5)
+        self.assertTrue(info["udp_reachable"])
+        self.assertEqual(info["received_probes"], 3)
+        self.assertEqual(info["echo_replies"], 3)
+        self.assertEqual(list((self.root / "receiver").glob("*/case-*")), [])
+        self.assertEqual(list((self.root / "receiver").glob("*/raw.csv")), [])
+
+    def test_udp_probe_blocked_records_diagnostic_in_environment(self):
+        server, port = self.start_server()
+        real_sendto = socket.socket.sendto
+
+        def drop_probe(sock_self, data, addr):
+            if isinstance(data, (bytes, bytearray)) and data.startswith(b"RFT1-PROBE:"):
+                return len(data)
+            return real_sendto(sock_self, data, addr)
+
+        with patch.object(socket.socket, "sendto", new=drop_probe):
+            folder, rows = run_client("127.0.0.1", port=port, size=64, repeats=1,
+                                      mode="raw", out=self.root / "sender-blocked")
+        server.communicate(timeout=5)
+        env = json.loads((folder / "environment.json").read_text(encoding="utf-8"))
+        self.assertFalse(env["udp_probe"]["udp_reachable"])
+        self.assertEqual(env["udp_probe"]["received_probes"], 0)
+        self.assertTrue(rows[0]["file_complete"])
+
+    def test_lan_save_summary_separates_success_and_failure_and_draws_svg(self):
+        out_dir = self.root / "lan-sum"
+        out_dir.mkdir()
+        rows = [
+            dict(scenario="Wi-Fi", mode="reliable", repeat=1, file_bytes=1024,
+                 file_complete=True, success=True, sender_elapsed_seconds=0.5,
+                 receiver_active_seconds=0.4, retransmissions=0, retransmitted_bytes=0,
+                 ack_wait_seconds=0.2, rtt_samples=2, rtt_mean_seconds=0.01, error=""),
+            dict(scenario="Wi-Fi", mode="reliable", repeat=2, file_bytes=1024,
+                 file_complete=True, success=False, sender_elapsed_seconds=5.0,
+                 receiver_active_seconds=0.4, retransmissions=10, retransmitted_bytes=5000,
+                 ack_wait_seconds=4.9, rtt_samples=1, rtt_mean_seconds=0.01, error="最终ACK超时"),
+        ]
+        save_summary(out_dir, rows)
+        with (out_dir / "summary.csv").open(encoding="utf-8-sig", newline="") as file:
+            summary_rows = list(csv.DictReader(file))
+        self.assertEqual(float(summary_rows[0]["success_seconds_mean"]), 0.5)
+        self.assertEqual(float(summary_rows[0]["failure_seconds_mean"]), 5.0)
+        with (out_dir / "failures.csv").open(encoding="utf-8-sig", newline="") as file:
+            failures = list(csv.DictReader(file))
+        self.assertEqual(len(failures), 1)
+        for name in ("completeness.svg", "duration.svg", "retries.svg"):
+            self.assertTrue((out_dir / name).exists())

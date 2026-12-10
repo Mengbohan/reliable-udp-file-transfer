@@ -57,3 +57,32 @@ class SummaryTests(unittest.TestCase):
         reliable = next(row for row in groups if row["mode"] == "reliable")
         self.assertEqual(reliable["complete_rate"], 1)
         self.assertEqual(reliable["success_rate"], 0)
+
+    def test_multi_strategy_rto_summary_and_goodput_chart(self):
+        rows = []
+        for mode, secs, retries in [
+            ("rto_100ms", 1.2, 6),
+            ("rto_500ms", 3.5, 4),
+            ("rto_1000ms", 6.0, 4),
+            ("adaptive_rto", 0.9, 2),
+        ]:
+            r = self.row(mode=mode, success=True, complete=True, seconds=secs)
+            r["file_bytes"] = 65536
+            r["sent_bytes"] = 67000 + retries * 1048
+            r["ack_bytes"] = 1600
+            r["retransmissions"] = retries
+            r["retransmitted_bytes"] = retries * 1048
+            r["goodput_bytes_per_second"] = 65536 / secs
+            r["rtt_samples"] = 60
+            r["rtt_mean_seconds"] = 0.015
+            rows.append(r)
+        groups = self.summarize_rows(rows)
+        self.assertEqual(len(groups), 4)
+        self.assertTrue((self.folder / "goodput.svg").exists())
+        svg = (self.folder / "completeness.svg").read_text(encoding="utf-8")
+        self.assertNotIn("未采集", svg)
+        for label in ("RTO 100ms", "RTO 500ms", "RTO 1000ms", "自适应 RTO"):
+            self.assertIn(label, svg)
+        md = (self.folder / "summary.md").read_text(encoding="utf-8")
+        self.assertIn("有效吞吐、开销比例与停等空闲占比", md)
+        self.assertIn("goodput.svg", md)

@@ -5,10 +5,12 @@ from pathlib import Path
 import socket
 import tempfile
 import unittest
+from unittest.mock import patch
 
 from channel import Link
 from experiment import make_file, run_case
 from protocol import ACK, DATA, FIN, START, HEADER, Packet, checksum
+from sender import send_file
 
 
 class ProtocolTests(unittest.TestCase):
@@ -161,6 +163,97 @@ class TransferTests(unittest.TestCase):
         received = [json.loads(line) for line in (folder / "receiver.jsonl").read_text(encoding="utf-8").splitlines()]
         self.assertEqual(sum(e["event"] == "send" for e in sent), result["sent_packets"])
         self.assertEqual(sum(e["event"] == "receive" for e in received), result["f_forwarded"])
+
+    def test_rtt_sampling_karn_rule_and_adaptive_rto(self):
+        # 丢包场景验证 Karn 规则：仅首传成功块采样 RTT
+        result, folder = self.run_transfer(
+            size=4096, forward=Link(loss=0.25), backward=Link(loss=0.2), seed=8,
+            adaptive_rto=True, min_rto=0.02, max_rto=0.5,
+        )
+        self.assert_complete(result)
+        sender_events = [json.loads(line) for line in (folder / "sender.jsonl").read_text(encoding="utf-8").splitlines()]
+        ack_events = [e for e in sender_events if e["event"] == "ack"]
+        first_try_acks = [e for e in ack_events if e["attempt"] == 0]
+        retry_acks = [e for e in ack_events if e["attempt"] > 0]
+        self.assertEqual(result["rtt_samples"], len(first_try_acks))
+        self.assertTrue(all(e["rtt"] is not None for e in first_try_acks))
+        self.assertTrue(all(e["rtt"] is None for e in retry_acks))
+        self.assertGreater(result["rtt_mean_seconds"], 0.0)
+
+        # 固定双向延迟 50ms 下，初始小 RTO (0.04s) 应自适应抬升到 > 0.1s 并稳定完成
+        source = self.root / "adaptive-delay.bin"
+        make_file(source, 4096)
+        delayed = run_case(
+            source, self.root / "adaptive-delay",
+            forward=Link(delay=0.05), backward=Link(delay=0.05),
+            rto=0.04, retries=15, adaptive_rto=True, min_rto=0.02, max_rto=1.0,
+        )
+        self.assert_complete(delayed)
+        self.assertGreater(delayed["final_rto_seconds"], 0.10)
+        self.assertGreater(delayed["rtt_mean_seconds"], 0.08)
+
+    def test_windows_connection_reset_does_not_abort_transfer(self):
+        from receiver import Receiver
+        source = self.root / "icmp-source.bin"
+        make_file(source, 2048)
+        output = self.root / "icmp-out.bin"
+        receiver = Receiver(output, ("127.0.0.1", 0), log=self.root / "icmp-recv.jsonl")
+        import threading
+        worker = threading.Thread(target=receiver.run)
+        worker.start()
+        real_socket_cls = socket.socket
+        calls = {"count": 0}
+
+        class ResetOnceSocket:
+            def __init__(self, *args, **kwargs):
+                self._inner = real_socket_cls(*args, **kwargs)
+
+            def recv(self, bufsize):
+                calls["count"] += 1
+                if calls["count"] <= 2:
+                    raise ConnectionResetError("模拟 WinError 10054")
+                return self._inner.recv(bufsize)
+
+            def __getattr__(self, name):
+                return getattr(self._inner, name)
+
+        try:
+            with patch("sender.socket.socket", side_effect=lambda *a, **kw: ResetOnceSocket(*a, **kw)):
+                stats = send_file(source, receiver.address, rto=0.04, retries=8,
+                                  log=self.root / "icmp-send.jsonl")
+        finally:
+            receiver.stop.set()
+            worker.join(3)
+        self.assertTrue(stats["success"], stats)
+        self.assertEqual(stats["icmp_unreachable"], 2)
+        self.assertEqual(source.read_bytes(), output.read_bytes())
+        send_events = [json.loads(line) for line in (self.root / "icmp-send.jsonl").read_text(encoding="utf-8").splitlines()]
+        self.assertEqual(sum(e["event"] == "icmp_unreachable" for e in send_events), 2)
+
+    def test_event_logs_record_invalid_stale_reject_and_actual_delay(self):
+        def fault(direction, packet, occurrence):
+            if direction == "b" and packet.kind == ACK and packet.block == 1 and occurrence == 1:
+                return {"corrupt": True}
+            if direction == "f" and packet.kind == DATA and packet.block == 2 and occurrence == 1:
+                return {"delay": 0.08}
+        result, folder = self.run_transfer(size=2048, fault=fault)
+        self.assert_complete(result)
+        send_events = [json.loads(line) for line in (folder / "sender.jsonl").read_text(encoding="utf-8").splitlines()]
+        chan_events = [json.loads(line) for line in (folder / "channel.jsonl").read_text(encoding="utf-8").splitlines()]
+        self.assertTrue(any(e["event"] == "invalid_ack" for e in send_events))
+        fwd = [e for e in chan_events if e["event"] == "forward"]
+        self.assertTrue(all("target_delay" in e and "actual_delay" in e for e in fwd))
+
+        # 直接向接收端投递未建会话的 DATA，验证 reject 事件记录
+        from receiver import Receiver
+        recv = Receiver(self.root / "rej.bin", ("127.0.0.1", 0), log=self.root / "rej.jsonl")
+        try:
+            recv.process(Packet(DATA, 99, 1, b"abc").encode(), ("127.0.0.1", 12345))
+        finally:
+            recv.events.close()
+            recv.sock.close()
+        rej_events = [json.loads(line) for line in (self.root / "rej.jsonl").read_text(encoding="utf-8").splitlines()]
+        self.assertTrue(any(e["event"] == "reject" and e["reason"] == "before_start" for e in rej_events))
 
 
 if __name__ == "__main__":
