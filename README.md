@@ -6,9 +6,13 @@
 
 本项目在真实 UDP socket 上实现停等可靠文件传输。发送端、双向弱网代理、接收端可以独立启动，也可以由实验脚本自动启动。提供裸 UDP 对照、自动测试、逐轮原始数据和 SVG 图表。代码只用 Python 标准库，不需要 pip 安装依赖。
 
-[报告要求逐项复核](docs/报告要求复核.md) · [当前进度与实测结论](docs/当前进度.md) · [协议与实验说明](docs/协议与实验说明.md) · [成员上手与演示](docs/成员上手与演示.md)
+[报告要求逐项复核](docs/报告要求复核.md) · [v2升级改进详尽说明](docs/升级改进说明_v2.md) · [当前进度与实测结论](docs/当前进度.md) · [协议与实验说明](docs/协议与实验说明.md) · [成员上手与演示](docs/成员上手与演示.md)
 
-接手整个项目请先阅读[项目交接文档](项目交接文档.md)，其中汇总了项目目标、代码结构、实现思路、验证记录、现有边界和后续改进方向。
+接手整个项目请先阅读[项目交接文档](项目交接文档.md)与[v2升级改进详尽说明](docs/升级改进说明_v2.md)，其中汇总了项目目标、代码结构、v2 改进原理、新实测数据与四位成员分工要点。
+
+- **GitHub 仓库**：https://github.com/loushurui93-art/reliable-udp-file-transfer
+- **最初原版存档**：标签 `v1.0-initial`（分支 `v1-initial`，对应提交 `a9d307d`）
+- **最新改进版**：`main` 分支 / 标签 `v2.0-improved`（[逐行代码对比](https://github.com/loushurui93-art/reliable-udp-file-transfer/compare/v1.0-initial...v2.0-improved)）
 
 ## 两台电脑通过Wi-Fi测试
 
@@ -44,7 +48,7 @@ git commit -m "说明这次修改了什么"
 git log --oneline
 ```
 
-Git 保存源码、VS Code 配置、说明文档，以及 `results/20261009-full/` 和 `results/20261009-review/` 两批实验记录。`.venv`、Python 缓存、临时文件、一键演示输出和后续新实验目录已加入忽略规则。
+Git 保存源码、VS Code 配置、说明文档，以及 `results/20261009-full/`、`results/20261009-review/`、`results/20261210-full-v2/`、`results/20261210-rto-compare/` 与 `results/20261210-boundary/` 五批实验记录。`.venv`、Python 缓存、临时文件、一键演示输出和后续新实验目录已加入忽略规则。
 
 如果要把一批后续实验数据纳入版本记录，先检查数据内容，再按需显式加入：
 
@@ -104,16 +108,27 @@ python sender.py example.txt --to 127.0.0.1:9001 --rto 0.5 --retries 20 --log re
 
 ## 批量对照实验
 
-核心三档丢包实验（默认每种方案每档5轮、文件64 KiB）：
-
 ```powershell
+# 核心三档丢包实验（默认每种方案每档5轮、文件64 KiB）
 python experiment.py --suite core
-```
 
-完整实验矩阵（11种条件 × 两种方案 × 5轮，共110轮，可能需要十几分钟）：
-
-```powershell
+# 完整实验矩阵（11种条件 × 两种方案 × 5轮，共110轮）
 python experiment.py --suite full --repeats 5 --size 65536 --rto 0.5
+
+# RTO 四策略对照实验（固定 100/500/1000ms 与自适应 RTO，推荐 3～5 轮）
+python experiment.py --suite rto --repeats 3 --size 65536
+
+# 文件边界、512B/1024B 分块利用率与极限失败实验
+python experiment.py --suite boundary --repeats 3
+
+# 单独指定自适应 RTO 与自定义分块大小
+python sender.py example.txt --to 127.0.0.1:9001 --adaptive-rto --block-size 512
+
+# 双机连通性秒级诊断（先排查 TCP 9003 与入站 UDP）
+python lan.py diagnose --host 192.168.1.20
+
+# 可选扩展：RFC 1350 TFTP 512字节分块服务与收发
+python tftp.py serve ./tftp_root --bind 127.0.0.1:6969
 ```
 
 默认自动生成新的结果目录，不覆盖以前的实验。也可以指定一个尚不存在的目录：
@@ -172,4 +187,4 @@ python summarize.py results/20261009-review
 
 ## 当前范围
 
-已实现必做的停等可靠传输、双向弱网模拟、裸 UDP 对照、自动测试和统计，并增加可信局域网内的双机对照入口。未实现可选的标准 TFTP 兼容、滑动窗口、GUI、断点续传和加密。本程序面向课程实验，不提供身份认证、多用户并发或公网拥塞控制。
+已实现必做的停等可靠传输（含可选 RFC 6298 自适应 RTO + 指数退避 + Karn 采样）、双向弱网模拟（精确到毫秒级定时调度）、裸 UDP 对照、自动测试（36 项通过）和吞吐/开销统计，并增加可信局域网内的双机对照与 UDP 预检诊断入口，以及可选扩展 RFC 1350 TFTP 模块（`tftp.py`）。未实现滑动窗口、GUI、断点续传和加密。本程序面向课程实验，不提供身份认证、多用户并发或公网拥塞控制。

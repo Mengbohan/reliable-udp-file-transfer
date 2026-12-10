@@ -39,6 +39,24 @@
       "presentation": { "reveal": "always", "panel": "dedicated" }
     },
     {
+      "label": "项目：RTO四策略对照实验",
+      "type": "process",
+      "command": "${command:python.interpreterPath}",
+      "args": ["experiment.py", "--suite", "rto", "--repeats", "3"],
+      "options": { "cwd": "${workspaceFolder}", "env": { "PYTHONIOENCODING": "utf-8" } },
+      "problemMatcher": [],
+      "presentation": { "reveal": "always", "panel": "dedicated" }
+    },
+    {
+      "label": "项目：边界与分块对照实验",
+      "type": "process",
+      "command": "${command:python.interpreterPath}",
+      "args": ["experiment.py", "--suite", "boundary", "--repeats", "3"],
+      "options": { "cwd": "${workspaceFolder}", "env": { "PYTHONIOENCODING": "utf-8" } },
+      "problemMatcher": [],
+      "presentation": { "reveal": "always", "panel": "dedicated" }
+    },
+    {
       "label": "项目：重新生成已有结果图表",
       "type": "process",
       "command": "${command:python.interpreterPath}",

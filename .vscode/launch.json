@@ -24,6 +24,17 @@
       "justMyCode": true
     },
     {
+      "name": "双机：连通性自检（输入目标IP后改args）",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/lan.py",
+      "args": ["diagnose", "--host", "127.0.0.1"],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "env": { "PYTHONIOENCODING": "utf-8" },
+      "justMyCode": true
+    },
+    {
       "name": "一键弱网对照演示",
       "type": "debugpy",
       "request": "launch",
@@ -62,6 +73,28 @@
       "request": "launch",
       "program": "${workspaceFolder}/experiment.py",
       "args": ["--suite", "full", "--repeats", "5"],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "env": { "PYTHONIOENCODING": "utf-8" },
+      "justMyCode": true
+    },
+    {
+      "name": "RTO四策略对照实验（3轮）",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/experiment.py",
+      "args": ["--suite", "rto", "--repeats", "3"],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "env": { "PYTHONIOENCODING": "utf-8" },
+      "justMyCode": true
+    },
+    {
+      "name": "边界与分块对照实验（3轮）",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/experiment.py",
+      "args": ["--suite", "boundary", "--repeats", "3"],
       "cwd": "${workspaceFolder}",
       "console": "integratedTerminal",
       "env": { "PYTHONIOENCODING": "utf-8" },
