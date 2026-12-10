@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="755" viewBox="0 0 1120 755">
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="Arial,Microsoft YaHei,sans-serif" fill="#172033">
+<text x="20" y="30" font-size="20">平均重传次数</text>
+<rect x="560" y="15" width="14" height="14" fill="#cc7137"/>
+<text x="580" y="28" font-size="13">RTO 100ms</text>
+<rect x="695" y="15" width="14" height="14" fill="#2868a9"/>
+<text x="715" y="28" font-size="13">RTO 500ms</text>
+<rect x="830" y="15" width="14" height="14" fill="#7b4ea3"/>
+<text x="850" y="28" font-size="13">RTO 1000ms</text>
+<rect x="965" y="15" width="14" height="14" fill="#2e8b57"/>
+<text x="985" y="28" font-size="13">自适应 RTO</text>
+<path d="M210.0 60 V720" stroke="#e1e5ea"/>
+<text x="210.0" y="55" text-anchor="middle" font-size="11">0.00</text>
+<path d="M390.0 60 V720" stroke="#e1e5ea"/>
+<text x="390.0" y="55" text-anchor="middle" font-size="11">18.83</text>
+<path d="M570.0 60 V720" stroke="#e1e5ea"/>
+<text x="570.0" y="55" text-anchor="middle" font-size="11">37.67</text>
+<path d="M750.0 60 V720" stroke="#e1e5ea"/>
+<text x="750.0" y="55" text-anchor="middle" font-size="11">56.50</text>
+<path d="M930.0 60 V720" stroke="#e1e5ea"/>
+<text x="930.0" y="55" text-anchor="middle" font-size="11">75.33</text>
+<text x="195" y="93" text-anchor="end" font-size="13">baseline</text>
+<rect x="210" y="73" width="0.00" height="17" fill="#cc7137"/>
+<text x="217.00" y="86" font-size="11">0.000</text>
+<rect x="210" y="95" width="0.00" height="17" fill="#2868a9"/>
+<text x="217.00" y="108" font-size="11">0.000</text>
+<rect x="210" y="117" width="0.00" height="17" fill="#7b4ea3"/>
+<text x="217.00" y="130" font-size="11">0.000</text>
+<rect x="210" y="139" width="0.00" height="17" fill="#2e8b57"/>
+<text x="217.00" y="152" font-size="11">0.000</text>
+<text x="195" y="203" text-anchor="end" font-size="13">data_loss_10</text>
+<rect x="210" y="183" width="41.42" height="17" fill="#cc7137"/>
+<text x="258.42" y="196" font-size="11">4.333</text>
+<rect x="210" y="205" width="41.42" height="17" fill="#2868a9"/>
+<text x="258.42" y="218" font-size="11">4.333</text>
+<rect x="210" y="227" width="41.42" height="17" fill="#7b4ea3"/>
+<text x="258.42" y="240" font-size="11">4.333</text>
+<rect x="210" y="249" width="41.42" height="17" fill="#2e8b57"/>
+<text x="258.42" y="262" font-size="11">4.333</text>
+<text x="195" y="313" text-anchor="end" font-size="13">data_loss_30</text>
+<rect x="210" y="293" width="197.52" height="17" fill="#cc7137"/>
+<text x="414.52" y="306" font-size="11">20.667</text>
+<rect x="210" y="315" width="197.52" height="17" fill="#2868a9"/>
+<text x="414.52" y="328" font-size="11">20.667</text>
+<rect x="210" y="337" width="197.52" height="17" fill="#7b4ea3"/>
+<text x="414.52" y="350" font-size="11">20.667</text>
+<rect x="210" y="359" width="197.52" height="17" fill="#2e8b57"/>
+<text x="414.52" y="372" font-size="11">20.667</text>
+<text x="195" y="423" text-anchor="end" font-size="13">delay_50ms</text>
+<rect x="210" y="403" width="12.74" height="17" fill="#cc7137"/>
+<text x="229.74" y="416" font-size="11">1.333</text>
+<rect x="210" y="425" width="0.00" height="17" fill="#2868a9"/>
+<text x="217.00" y="438" font-size="11">0.000</text>
+<rect x="210" y="447" width="0.00" height="17" fill="#7b4ea3"/>
+<text x="217.00" y="460" font-size="11">0.000</text>
+<rect x="210" y="469" width="0.00" height="17" fill="#2e8b57"/>
+<text x="217.00" y="482" font-size="11">0.000</text>
+<text x="195" y="533" text-anchor="end" font-size="13">reorder</text>
+<rect x="210" y="513" width="293.10" height="17" fill="#cc7137"/>
+<text x="510.10" y="526" font-size="11">30.667</text>
+<rect x="210" y="535" width="105.13" height="17" fill="#2868a9"/>
+<text x="322.13" y="548" font-size="11">11.000</text>
+<rect x="210" y="557" width="6.37" height="17" fill="#7b4ea3"/>
+<text x="223.37" y="570" font-size="11">0.667</text>
+<rect x="210" y="579" width="133.81" height="17" fill="#2e8b57"/>
+<text x="350.81" y="592" font-size="11">14.000</text>
+<text x="195" y="643" text-anchor="end" font-size="13">combined</text>
+<rect x="210" y="623" width="720.00" height="17" fill="#cc7137"/>
+<text x="937.00" y="636" font-size="11">75.333</text>
+<rect x="210" y="645" width="388.67" height="17" fill="#2868a9"/>
+<text x="605.67" y="658" font-size="11">40.667</text>
+<rect x="210" y="667" width="312.21" height="17" fill="#7b4ea3"/>
+<text x="529.21" y="680" font-size="11">32.667</text>
+<rect x="210" y="689" width="417.35" height="17" fill="#2e8b57"/>
+<text x="634.35" y="702" font-size="11">43.667</text>
+<text x="210" y="745" font-size="12">次；包括 START、DATA 和 FIN 的重传</text></g></svg>

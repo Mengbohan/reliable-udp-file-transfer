@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="1525" viewBox="0 0 1120 1525">
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="Arial,Microsoft YaHei,sans-serif" fill="#172033">
+<text x="20" y="30" font-size="20">成功传输有效吞吐（Goodput）</text>
+<rect x="560" y="15" width="14" height="14" fill="#cc7137"/>
+<text x="580" y="28" font-size="13">裸 UDP</text>
+<rect x="695" y="15" width="14" height="14" fill="#2868a9"/>
+<text x="715" y="28" font-size="13">可靠协议</text>
+<rect x="830" y="15" width="14" height="14" fill="#cc7137"/>
+<text x="850" y="28" font-size="13">分块 512B</text>
+<rect x="965" y="15" width="14" height="14" fill="#2868a9"/>
+<text x="985" y="28" font-size="13">分块 1024B</text>
+<path d="M210.0 60 V1490" stroke="#e1e5ea"/>
+<text x="210.0" y="55" text-anchor="middle" font-size="11">0.00</text>
+<path d="M390.0 60 V1490" stroke="#e1e5ea"/>
+<text x="390.0" y="55" text-anchor="middle" font-size="11">148.46</text>
+<path d="M570.0 60 V1490" stroke="#e1e5ea"/>
+<text x="570.0" y="55" text-anchor="middle" font-size="11">296.91</text>
+<path d="M750.0 60 V1490" stroke="#e1e5ea"/>
+<text x="750.0" y="55" text-anchor="middle" font-size="11">445.37</text>
+<path d="M930.0 60 V1490" stroke="#e1e5ea"/>
+<text x="930.0" y="55" text-anchor="middle" font-size="11">593.83</text>
+<text x="195" y="93" text-anchor="end" font-size="13">size_0B_baseline</text>
+<rect x="210" y="73" width="0.00" height="17" fill="#cc7137"/>
+<text x="217.00" y="86" font-size="11">0.000</text>
+<rect x="210" y="95" width="0.00" height="17" fill="#2868a9"/>
+<text x="217.00" y="108" font-size="11">0.000</text>
+<text x="210" y="130" font-size="11">未采集</text>
+<text x="210" y="152" font-size="11">未采集</text>
+<text x="195" y="203" text-anchor="end" font-size="13">size_1B_baseline</text>
+<rect x="210" y="183" width="0.55" height="17" fill="#cc7137"/>
+<text x="217.55" y="196" font-size="11">0.453</text>
+<rect x="210" y="205" width="0.26" height="17" fill="#2868a9"/>
+<text x="217.26" y="218" font-size="11">0.214</text>
+<text x="210" y="240" font-size="11">未采集</text>
+<text x="210" y="262" font-size="11">未采集</text>
+<text x="195" y="313" text-anchor="end" font-size="13">size_1023B_baseline</text>
+<rect x="210" y="293" width="448.64" height="17" fill="#cc7137"/>
+<text x="665.64" y="306" font-size="11">370.022</text>
+<rect x="210" y="315" width="229.53" height="17" fill="#2868a9"/>
+<text x="446.53" y="328" font-size="11">189.312</text>
+<text x="210" y="350" font-size="11">未采集</text>
+<text x="210" y="372" font-size="11">未采集</text>
+<text x="195" y="423" text-anchor="end" font-size="13">size_1024B_baseline</text>
+<rect x="210" y="403" width="265.63" height="17" fill="#cc7137"/>
+<text x="482.63" y="416" font-size="11">219.082</text>
+<rect x="210" y="425" width="246.20" height="17" fill="#2868a9"/>
+<text x="463.20" y="438" font-size="11">203.054</text>
+<text x="210" y="460" font-size="11">未采集</text>
+<text x="210" y="482" font-size="11">未采集</text>
+<text x="195" y="533" text-anchor="end" font-size="13">size_1025B_baseline</text>
+<rect x="210" y="513" width="186.65" height="17" fill="#cc7137"/>
+<text x="403.65" y="526" font-size="11">153.944</text>
+<rect x="210" y="535" width="145.61" height="17" fill="#2868a9"/>
+<text x="362.61" y="548" font-size="11">120.096</text>
+<text x="210" y="570" font-size="11">未采集</text>
+<text x="210" y="592" font-size="11">未采集</text>
+<text x="195" y="643" text-anchor="end" font-size="13">size_1MiB_baseline</text>
+<rect x="210" y="623" width="710.42" height="17" fill="#cc7137"/>
+<text x="927.42" y="636" font-size="11">585.928</text>
+<rect x="210" y="645" width="720.00" height="17" fill="#2868a9"/>
+<text x="937.00" y="658" font-size="11">593.829</text>
+<text x="210" y="680" font-size="11">未采集</text>
+<text x="210" y="702" font-size="11">未采集</text>
+<text x="195" y="753" text-anchor="end" font-size="13">size_1B_loss10</text>
+<rect x="210" y="733" width="0.43" height="17" fill="#cc7137"/>
+<text x="217.43" y="746" font-size="11">0.358</text>
+<rect x="210" y="755" width="0.25" height="17" fill="#2868a9"/>
+<text x="217.25" y="768" font-size="11">0.208</text>
+<text x="210" y="790" font-size="11">未采集</text>
+<text x="210" y="812" font-size="11">未采集</text>
+<text x="195" y="863" text-anchor="end" font-size="13">size_1025B_loss10</text>
+<rect x="210" y="843" width="283.19" height="17" fill="#cc7137"/>
+<text x="500.19" y="856" font-size="11">233.567</text>
+<rect x="210" y="865" width="64.01" height="17" fill="#2868a9"/>
+<text x="281.01" y="878" font-size="11">52.791</text>
+<text x="210" y="900" font-size="11">未采集</text>
+<text x="210" y="922" font-size="11">未采集</text>
+<text x="195" y="973" text-anchor="end" font-size="13">size_1MiB_loss10</text>
+<rect x="210" y="953" width="0.00" height="17" fill="#cc7137"/>
+<text x="217.00" y="966" font-size="11">0.000</text>
+<rect x="210" y="975" width="20.18" height="17" fill="#2868a9"/>
+<text x="237.18" y="988" font-size="11">16.640</text>
+<text x="210" y="1010" font-size="11">未采集</text>
+<text x="210" y="1032" font-size="11">未采集</text>
+<text x="195" y="1083" text-anchor="end" font-size="13">block_compare_delay20ms</text>
+<text x="210" y="1076" font-size="11">未采集</text>
+<text x="210" y="1098" font-size="11">未采集</text>
+<rect x="210" y="1107" width="14.59" height="17" fill="#cc7137"/>
+<text x="231.59" y="1120" font-size="11">12.035</text>
+<rect x="210" y="1129" width="28.67" height="17" fill="#2868a9"/>
+<text x="245.67" y="1142" font-size="11">23.647</text>
+<text x="195" y="1193" text-anchor="end" font-size="13">block_compare_delay50ms</text>
+<text x="210" y="1186" font-size="11">未采集</text>
+<text x="210" y="1208" font-size="11">未采集</text>
+<rect x="210" y="1217" width="5.91" height="17" fill="#cc7137"/>
+<text x="222.91" y="1230" font-size="11">4.876</text>
+<rect x="210" y="1239" width="11.65" height="17" fill="#2868a9"/>
+<text x="228.65" y="1252" font-size="11">9.606</text>
+<text x="195" y="1303" text-anchor="end" font-size="13">extreme_loss100_retry3</text>
+<text x="210" y="1296" font-size="11">未采集</text>
+<rect x="210" y="1305" width="0.00" height="17" fill="#2868a9"/>
+<text x="217.00" y="1318" font-size="11">0.000</text>
+<text x="210" y="1340" font-size="11">未采集</text>
+<text x="210" y="1362" font-size="11">未采集</text>
+<text x="195" y="1413" text-anchor="end" font-size="13">final_ack_all_lost_retry3</text>
+<text x="210" y="1406" font-size="11">未采集</text>
+<rect x="210" y="1415" width="0.00" height="17" fill="#2868a9"/>
+<text x="217.00" y="1428" font-size="11">0.000</text>
+<text x="210" y="1450" font-size="11">未采集</text>
+<text x="210" y="1472" font-size="11">未采集</text>
+<text x="210" y="1515" font-size="12">KiB/s；仅统计文件完整且流程成功的轮次，未成功组记为 0</text></g></svg>

@@ -1,0 +1,266 @@
+{"time": 19037.1287241, "event": "config", "seed": 20261003, "forward": {"loss": 0.0, "corrupt": 0.0, "delay": 0.05, "reorder": 0.0, "max_extra_delay": 0.8}, "backward": {"loss": 0.0, "corrupt": 0.0, "delay": 0.05, "reorder": 0.0, "max_extra_delay": 0.8}}
+{"time": 19037.1331839, "event": "schedule", "delay": 0.05, "direction": "f", "kind": 1, "block": 0, "occurrence": 1, "bytes": 140}
+{"time": 19037.183466, "event": "forward", "target_delay": 0.05, "actual_delay": 0.050246, "direction": "f", "kind": 1, "block": 0, "occurrence": 1, "bytes": 140}
+{"time": 19037.1853127, "event": "schedule", "delay": 0.05, "direction": "b", "kind": 3, "block": 0, "occurrence": 1, "bytes": 24}
+{"time": 19037.2354351, "event": "forward", "target_delay": 0.05, "actual_delay": 0.050097, "direction": "b", "kind": 3, "block": 0, "occurrence": 1, "bytes": 24}
+{"time": 19037.2368651, "event": "schedule", "delay": 0.05, "direction": "f", "kind": 2, "block": 1, "occurrence": 1, "bytes": 1048}
+{"time": 19037.2870068, "event": "forward", "target_delay": 0.05, "actual_delay": 0.050116, "direction": "f", "kind": 2, "block": 1, "occurrence": 1, "bytes": 1048}
+{"time": 19037.2875399, "event": "schedule", "delay": 0.05, "direction": "b", "kind": 3, "block": 1, "occurrence": 1, "bytes": 24}
+{"time": 19037.3376405, "event": "forward", "target_delay": 0.05, "actual_delay": 0.05008, "direction": "b", "kind": 3, "block": 1, "occurrence": 1, "bytes": 24}
+{"time": 19037.3381312, "event": "schedule", "delay": 0.05, "direction": "f", "kind": 2, "block": 2, "occurrence": 1, "bytes": 1048}
+{"time": 19037.3882483, "event": "forward", "target_delay": 0.05, "actual_delay": 0.050095, "direction": "f", "kind": 2, "block": 2, "occurrence": 1, "bytes": 1048}
+{"time": 19037.3886105, "event": "schedule", "delay": 0.05, "direction": "b", "kind": 3, "block": 2, "occurrence": 1, "bytes": 24}
+{"time": 19037.4387158, "event": "forward", "target_delay": 0.05, "actual_delay": 0.050083, "direction": "b", "kind": 3, "block": 2, "occurrence": 1, "bytes": 24}
+{"time": 19037.4390757, "event": "schedule", "delay": 0.05, "direction": "f", "kind": 2, "block": 3, "occurrence": 1, "bytes": 1048}
+{"time": 19037.4891543, "event": "forward", "target_delay": 0.05, "actual_delay": 0.050064, "direction": "f", "kind": 2, "block": 3, "occurrence": 1, "bytes": 1048}
+{"time": 19037.4893745, "event": "schedule", "delay": 0.05, "direction": "b", "kind": 3, "block": 3, "occurrence": 1, "bytes": 24}
+{"time": 19037.5394566, "event": "forward", "target_delay": 0.05, "actual_delay": 0.050064, "direction": "b", "kind": 3, "block": 3, "occurrence": 1, "bytes": 24}
+{"time": 19037.5398269, "event": "schedule", "delay": 0.05, "direction": "f", "kind": 2, "block": 4, "occurrence": 1, "bytes": 1048}
+{"time": 19037.5899564, "event": "forward", "target_delay": 0.05, "actual_delay": 0.050105, "direction": "f", "kind": 2, "block": 4, "occurrence": 1, "bytes": 1048}
+{"time": 19037.5903905, "event": "schedule", "delay": 0.05, "direction": "b", "kind": 3, "block": 4, "occurrence": 1, "bytes": 24}
+{"time": 19037.6404623, "event": "forward", "target_delay": 0.05, "actual_delay": 0.050059, "direction": "b", "kind": 3, "block": 4, "occurrence": 1, "bytes": 24}
+{"time": 19037.640747, "event": "schedule", "delay": 0.05, "direction": "f", "kind": 2, "block": 5, "occurrence": 1, "bytes": 1048}
+{"time": 19037.6908966, "event": "forward", "target_delay": 0.05, "actual_delay": 0.05013, "direction": "f", "kind": 2, "block": 5, "occurrence": 1, "bytes": 1048}
+{"time": 19037.691259, "event": "schedule", "delay": 0.05, "direction": "b", "kind": 3, "block": 5, "occurrence": 1, "bytes": 24}
+{"time": 19037.7413306, "event": "forward", "target_delay": 0.05, "actual_delay": 0.050061, "direction": "b", "kind": 3, "block": 5, "occurrence": 1, "bytes": 24}
+{"time": 19037.7415898, "event": "schedule", "delay": 0.05, "direction": "f", "kind": 2, "block": 6, "occurrence": 1, "bytes": 1048}
+{"time": 19037.7918249, "event": "forward", "target_delay": 0.05, "actual_delay": 0.050221, "direction": "f", "kind": 2, "block": 6, "occurrence": 1, "bytes": 1048}
+{"time": 19037.7919493, "event": "schedule", "delay": 0.05, "direction": "b", "kind": 3, "block": 6, "occurrence": 1, "bytes": 24}
+{"time": 19037.8420137, "event": "forward", "target_delay": 0.05, "actual_delay": 0.05005, "direction": "b", "kind": 3, "block": 6, "occurrence": 1, "bytes": 24}
+{"time": 19037.8422822, "event": "schedule", "delay": 0.05, "direction": "f", "kind": 2, "block": 7, "occurrence": 1, "bytes": 1048}
+{"time": 19037.892417, "event": "forward", "target_delay": 0.05, "actual_delay": 0.050101, "direction": "f", "kind": 2, "block": 7, "occurrence": 1, "bytes": 1048}
+{"time": 19037.8928449, "event": "schedule", "delay": 0.05, "direction": "b", "kind": 3, "block": 7, "occurrence": 1, "bytes": 24}
+{"time": 19037.9429238, "event": "forward", "target_delay": 0.05, "actual_delay": 0.050065, "direction": "b", "kind": 3, "block": 7, "occurrence": 1, "bytes": 24}
+{"time": 19037.9432722, "event": "schedule", "delay": 0.05, "direction": "f", "kind": 2, "block": 8, "occurrence": 1, "bytes": 1048}
+{"time": 19037.9934192, "event": "forward", "target_delay": 0.05, "actual_delay": 0.050119, "direction": "f", "kind": 2, "block": 8, "occurrence": 1, "bytes": 1048}
+{"time": 19037.9938701, "event": "schedule", "delay": 0.05, "direction": "b", "kind": 3, "block": 8, "occurrence": 1, "bytes": 24}
+{"time": 19038.0440289, "event": "forward", "target_delay": 0.05, "actual_delay": 0.050128, "direction": "b", "kind": 3, "block": 8, "occurrence": 1, "bytes": 24}
+{"time": 19038.0447843, "event": "schedule", "delay": 0.05, "direction": "f", "kind": 2, "block": 9, "occurrence": 1, "bytes": 1048}
+{"time": 19038.0948376, "event": "forward", "target_delay": 0.05, "actual_delay": 0.050047, "direction": "f", "kind": 2, "block": 9, "occurrence": 1, "bytes": 1048}
+{"time": 19038.0952687, "event": "schedule", "delay": 0.05, "direction": "b", "kind": 3, "block": 9, "occurrence": 1, "bytes": 24}
+{"time": 19038.1453712, "event": "forward", "target_delay": 0.05, "actual_delay": 0.050081, "direction": "b", "kind": 3, "block": 9, "occurrence": 1, "bytes": 24}
+{"time": 19038.1455814, "event": "schedule", "delay": 0.05, "direction": "f", "kind": 2, "block": 10, "occurrence": 1, "bytes": 1048}
+{"time": 19038.1957423, "event": "forward", "target_delay": 0.05, "actual_delay": 0.050126, "direction": "f", "kind": 2, "block": 10, "occurrence": 1, "bytes": 1048}
+{"time": 19038.1962174, "event": "schedule", "delay": 0.05, "direction": "b", "kind": 3, "block": 10, "occurrence": 1, "bytes": 24}
+{"time": 19038.2463983, "event": "forward", "target_delay": 0.05, "actual_delay": 0.050147, "direction": "b", "kind": 3, "block": 10, "occurrence": 1, "bytes": 24}
+{"time": 19038.2472952, "event": "schedule", "delay": 0.05, "direction": "f", "kind": 2, "block": 11, "occurrence": 1, "bytes": 1048}
+{"time": 19038.297379, "event": "forward", "target_delay": 0.05, "actual_delay": 0.050068, "direction": "f", "kind": 2, "block": 11, "occurrence": 1, "bytes": 1048}
+{"time": 19038.2975867, "event": "schedule", "delay": 0.05, "direction": "b", "kind": 3, "block": 11, "occurrence": 1, "bytes": 24}
+{"time": 19038.3477135, "event": "forward", "target_delay": 0.05, "actual_delay": 0.050112, "direction": "b", "kind": 3, "block": 11, "occurrence": 1, "bytes": 24}
+{"time": 19038.3478891, "event": "schedule", "delay": 0.05, "direction": "f", "kind": 2, "block": 12, "occurrence": 1, "bytes": 1048}
+{"time": 19038.3980278, "event": "forward", "target_delay": 0.05, "actual_delay": 0.050108, "direction": "f", "kind": 2, "block": 12, "occurrence": 1, "bytes": 1048}
+{"time": 19038.3985339, "event": "schedule", "delay": 0.05, "direction": "b", "kind": 3, "block": 12, "occurrence": 1, "bytes": 24}
+{"time": 19038.4485844, "event": "forward", "target_delay": 0.05, "actual_delay": 0.050044, "direction": "b", "kind": 3, "block": 12, "occurrence": 1, "bytes": 24}
+{"time": 19038.4488371, "event": "schedule", "delay": 0.05, "direction": "f", "kind": 2, "block": 13, "occurrence": 1, "bytes": 1048}
+{"time": 19038.4989138, "event": "forward", "target_delay": 0.05, "actual_delay": 0.050061, "direction": "f", "kind": 2, "block": 13, "occurrence": 1, "bytes": 1048}
+{"time": 19038.4991671, "event": "schedule", "delay": 0.05, "direction": "b", "kind": 3, "block": 13, "occurrence": 1, "bytes": 24}
+{"time": 19038.5492396, "event": "forward", "target_delay": 0.05, "actual_delay": 0.050055, "direction": "b", "kind": 3, "block": 13, "occurrence": 1, "bytes": 24}
+{"time": 19038.5494285, "event": "schedule", "delay": 0.05, "direction": "f", "kind": 2, "block": 14, "occurrence": 1, "bytes": 1048}
+{"time": 19038.5994797, "event": "forward", "target_delay": 0.05, "actual_delay": 0.050037, "direction": "f", "kind": 2, "block": 14, "occurrence": 1, "bytes": 1048}
+{"time": 19038.599649, "event": "schedule", "delay": 0.05, "direction": "b", "kind": 3, "block": 14, "occurrence": 1, "bytes": 24}
+{"time": 19038.6497278, "event": "forward", "target_delay": 0.05, "actual_delay": 0.050062, "direction": "b", "kind": 3, "block": 14, "occurrence": 1, "bytes": 24}
+{"time": 19038.649922, "event": "schedule", "delay": 0.05, "direction": "f", "kind": 2, "block": 15, "occurrence": 1, "bytes": 1048}
+{"time": 19038.6999742, "event": "forward", "target_delay": 0.05, "actual_delay": 0.050039, "direction": "f", "kind": 2, "block": 15, "occurrence": 1, "bytes": 1048}
+{"time": 19038.7001411, "event": "schedule", "delay": 0.05, "direction": "b", "kind": 3, "block": 15, "occurrence": 1, "bytes": 24}
+{"time": 19038.7502691, "event": "forward", "target_delay": 0.05, "actual_delay": 0.050099, "direction": "b", "kind": 3, "block": 15, "occurrence": 1, "bytes": 24}
+{"time": 19038.7508842, "event": "schedule", "delay": 0.05, "direction": "f", "kind": 2, "block": 16, "occurrence": 1, "bytes": 1048}
+{"time": 19038.8009861, "event": "forward", "target_delay": 0.05, "actual_delay": 0.050083, "direction": "f", "kind": 2, "block": 16, "occurrence": 1, "bytes": 1048}
+{"time": 19038.8013306, "event": "schedule", "delay": 0.05, "direction": "b", "kind": 3, "block": 16, "occurrence": 1, "bytes": 24}
+{"time": 19038.8515041, "event": "forward", "target_delay": 0.05, "actual_delay": 0.050137, "direction": "b", "kind": 3, "block": 16, "occurrence": 1, "bytes": 24}
+{"time": 19038.8521801, "event": "schedule", "delay": 0.05, "direction": "f", "kind": 2, "block": 17, "occurrence": 1, "bytes": 1048}
+{"time": 19038.9022374, "event": "forward", "target_delay": 0.05, "actual_delay": 0.050048, "direction": "f", "kind": 2, "block": 17, "occurrence": 1, "bytes": 1048}
+{"time": 19038.9025884, "event": "schedule", "delay": 0.05, "direction": "b", "kind": 3, "block": 17, "occurrence": 1, "bytes": 24}
+{"time": 19038.9526778, "event": "forward", "target_delay": 0.05, "actual_delay": 0.05007, "direction": "b", "kind": 3, "block": 17, "occurrence": 1, "bytes": 24}
+{"time": 19038.9530452, "event": "schedule", "delay": 0.05, "direction": "f", "kind": 2, "block": 18, "occurrence": 1, "bytes": 1048}
+{"time": 19039.0031256, "event": "forward", "target_delay": 0.05, "actual_delay": 0.050066, "direction": "f", "kind": 2, "block": 18, "occurrence": 1, "bytes": 1048}
+{"time": 19039.0033401, "event": "schedule", "delay": 0.05, "direction": "b", "kind": 3, "block": 18, "occurrence": 1, "bytes": 24}
+{"time": 19039.053423, "event": "forward", "target_delay": 0.05, "actual_delay": 0.050067, "direction": "b", "kind": 3, "block": 18, "occurrence": 1, "bytes": 24}
+{"time": 19039.0536339, "event": "schedule", "delay": 0.05, "direction": "f", "kind": 2, "block": 19, "occurrence": 1, "bytes": 1048}
+{"time": 19039.1036941, "event": "forward", "target_delay": 0.05, "actual_delay": 0.050046, "direction": "f", "kind": 2, "block": 19, "occurrence": 1, "bytes": 1048}
+{"time": 19039.1039144, "event": "schedule", "delay": 0.05, "direction": "b", "kind": 3, "block": 19, "occurrence": 1, "bytes": 24}
+{"time": 19039.1539863, "event": "forward", "target_delay": 0.05, "actual_delay": 0.050057, "direction": "b", "kind": 3, "block": 19, "occurrence": 1, "bytes": 24}
+{"time": 19039.1541468, "event": "schedule", "delay": 0.05, "direction": "f", "kind": 2, "block": 20, "occurrence": 1, "bytes": 1048}
+{"time": 19039.204211, "event": "forward", "target_delay": 0.05, "actual_delay": 0.050049, "direction": "f", "kind": 2, "block": 20, "occurrence": 1, "bytes": 1048}
+{"time": 19039.2043417, "event": "schedule", "delay": 0.05, "direction": "b", "kind": 3, "block": 20, "occurrence": 1, "bytes": 24}
+{"time": 19039.2544829, "event": "forward", "target_delay": 0.05, "actual_delay": 0.050112, "direction": "b", "kind": 3, "block": 20, "occurrence": 1, "bytes": 24}
+{"time": 19039.2549837, "event": "schedule", "delay": 0.05, "direction": "f", "kind": 2, "block": 21, "occurrence": 1, "bytes": 1048}
+{"time": 19039.3051151, "event": "forward", "target_delay": 0.05, "actual_delay": 0.050073, "direction": "f", "kind": 2, "block": 21, "occurrence": 1, "bytes": 1048}
+{"time": 19039.3054014, "event": "schedule", "delay": 0.05, "direction": "b", "kind": 3, "block": 21, "occurrence": 1, "bytes": 24}
+{"time": 19039.3558142, "event": "forward", "target_delay": 0.05, "actual_delay": 0.050407, "direction": "b", "kind": 3, "block": 21, "occurrence": 1, "bytes": 24}
+{"time": 19039.3558839, "event": "schedule", "delay": 0.05, "direction": "f", "kind": 2, "block": 22, "occurrence": 1, "bytes": 1048}
+{"time": 19039.4059735, "event": "forward", "target_delay": 0.05, "actual_delay": 0.05007, "direction": "f", "kind": 2, "block": 22, "occurrence": 1, "bytes": 1048}
+{"time": 19039.406204, "event": "schedule", "delay": 0.05, "direction": "b", "kind": 3, "block": 22, "occurrence": 1, "bytes": 24}
+{"time": 19039.4562754, "event": "forward", "target_delay": 0.05, "actual_delay": 0.050058, "direction": "b", "kind": 3, "block": 22, "occurrence": 1, "bytes": 24}
+{"time": 19039.4565561, "event": "schedule", "delay": 0.05, "direction": "f", "kind": 2, "block": 23, "occurrence": 1, "bytes": 1048}
+{"time": 19039.5066345, "event": "forward", "target_delay": 0.05, "actual_delay": 0.050061, "direction": "f", "kind": 2, "block": 23, "occurrence": 1, "bytes": 1048}
+{"time": 19039.5068872, "event": "schedule", "delay": 0.05, "direction": "b", "kind": 3, "block": 23, "occurrence": 1, "bytes": 24}
+{"time": 19039.5569893, "event": "forward", "target_delay": 0.05, "actual_delay": 0.050084, "direction": "b", "kind": 3, "block": 23, "occurrence": 1, "bytes": 24}
+{"time": 19039.5572316, "event": "schedule", "delay": 0.05, "direction": "f", "kind": 2, "block": 24, "occurrence": 1, "bytes": 1048}
+{"time": 19039.6072865, "event": "forward", "target_delay": 0.05, "actual_delay": 0.050042, "direction": "f", "kind": 2, "block": 24, "occurrence": 1, "bytes": 1048}
+{"time": 19039.6074863, "event": "schedule", "delay": 0.05, "direction": "b", "kind": 3, "block": 24, "occurrence": 1, "bytes": 24}
+{"time": 19039.6575681, "event": "forward", "target_delay": 0.05, "actual_delay": 0.050068, "direction": "b", "kind": 3, "block": 24, "occurrence": 1, "bytes": 24}
+{"time": 19039.6584093, "event": "schedule", "delay": 0.05, "direction": "f", "kind": 2, "block": 25, "occurrence": 1, "bytes": 1048}
+{"time": 19039.7084932, "event": "forward", "target_delay": 0.05, "actual_delay": 0.050068, "direction": "f", "kind": 2, "block": 25, "occurrence": 1, "bytes": 1048}
+{"time": 19039.708917, "event": "schedule", "delay": 0.05, "direction": "b", "kind": 3, "block": 25, "occurrence": 1, "bytes": 24}
+{"time": 19039.7589903, "event": "forward", "target_delay": 0.05, "actual_delay": 0.050055, "direction": "b", "kind": 3, "block": 25, "occurrence": 1, "bytes": 24}
+{"time": 19039.759211, "event": "schedule", "delay": 0.05, "direction": "f", "kind": 2, "block": 26, "occurrence": 1, "bytes": 1048}
+{"time": 19039.8093568, "event": "forward", "target_delay": 0.05, "actual_delay": 0.050112, "direction": "f", "kind": 2, "block": 26, "occurrence": 1, "bytes": 1048}
+{"time": 19039.8098759, "event": "schedule", "delay": 0.05, "direction": "b", "kind": 3, "block": 26, "occurrence": 1, "bytes": 24}
+{"time": 19039.8600093, "event": "forward", "target_delay": 0.05, "actual_delay": 0.050103, "direction": "b", "kind": 3, "block": 26, "occurrence": 1, "bytes": 24}
+{"time": 19039.8605869, "event": "schedule", "delay": 0.05, "direction": "f", "kind": 2, "block": 27, "occurrence": 1, "bytes": 1048}
+{"time": 19039.9106536, "event": "forward", "target_delay": 0.05, "actual_delay": 0.050059, "direction": "f", "kind": 2, "block": 27, "occurrence": 1, "bytes": 1048}
+{"time": 19039.9109945, "event": "schedule", "delay": 0.05, "direction": "b", "kind": 3, "block": 27, "occurrence": 1, "bytes": 24}
+{"time": 19039.961054, "event": "forward", "target_delay": 0.05, "actual_delay": 0.050049, "direction": "b", "kind": 3, "block": 27, "occurrence": 1, "bytes": 24}
+{"time": 19039.961306, "event": "schedule", "delay": 0.05, "direction": "f", "kind": 2, "block": 28, "occurrence": 1, "bytes": 1048}
+{"time": 19040.0113768, "event": "forward", "target_delay": 0.05, "actual_delay": 0.050058, "direction": "f", "kind": 2, "block": 28, "occurrence": 1, "bytes": 1048}
+{"time": 19040.0115507, "event": "schedule", "delay": 0.05, "direction": "b", "kind": 3, "block": 28, "occurrence": 1, "bytes": 24}
+{"time": 19040.0616238, "event": "forward", "target_delay": 0.05, "actual_delay": 0.050057, "direction": "b", "kind": 3, "block": 28, "occurrence": 1, "bytes": 24}
+{"time": 19040.0618395, "event": "schedule", "delay": 0.05, "direction": "f", "kind": 2, "block": 29, "occurrence": 1, "bytes": 1048}
+{"time": 19040.1119074, "event": "forward", "target_delay": 0.05, "actual_delay": 0.05005, "direction": "f", "kind": 2, "block": 29, "occurrence": 1, "bytes": 1048}
+{"time": 19040.1121565, "event": "schedule", "delay": 0.05, "direction": "b", "kind": 3, "block": 29, "occurrence": 1, "bytes": 24}
+{"time": 19040.1622402, "event": "forward", "target_delay": 0.05, "actual_delay": 0.050064, "direction": "b", "kind": 3, "block": 29, "occurrence": 1, "bytes": 24}
+{"time": 19040.1624369, "event": "schedule", "delay": 0.05, "direction": "f", "kind": 2, "block": 30, "occurrence": 1, "bytes": 1048}
+{"time": 19040.2125862, "event": "forward", "target_delay": 0.05, "actual_delay": 0.050116, "direction": "f", "kind": 2, "block": 30, "occurrence": 1, "bytes": 1048}
+{"time": 19040.2129452, "event": "schedule", "delay": 0.05, "direction": "b", "kind": 3, "block": 30, "occurrence": 1, "bytes": 24}
+{"time": 19040.2630916, "event": "forward", "target_delay": 0.05, "actual_delay": 0.050124, "direction": "b", "kind": 3, "block": 30, "occurrence": 1, "bytes": 24}
+{"time": 19040.2635462, "event": "schedule", "delay": 0.05, "direction": "f", "kind": 2, "block": 31, "occurrence": 1, "bytes": 1048}
+{"time": 19040.3136317, "event": "forward", "target_delay": 0.05, "actual_delay": 0.050071, "direction": "f", "kind": 2, "block": 31, "occurrence": 1, "bytes": 1048}
+{"time": 19040.313899, "event": "schedule", "delay": 0.05, "direction": "b", "kind": 3, "block": 31, "occurrence": 1, "bytes": 24}
+{"time": 19040.364043, "event": "forward", "target_delay": 0.05, "actual_delay": 0.050108, "direction": "b", "kind": 3, "block": 31, "occurrence": 1, "bytes": 24}
+{"time": 19040.3647329, "event": "schedule", "delay": 0.05, "direction": "f", "kind": 2, "block": 32, "occurrence": 1, "bytes": 1048}
+{"time": 19040.4147945, "event": "forward", "target_delay": 0.05, "actual_delay": 0.050051, "direction": "f", "kind": 2, "block": 32, "occurrence": 1, "bytes": 1048}
+{"time": 19040.4150678, "event": "schedule", "delay": 0.05, "direction": "b", "kind": 3, "block": 32, "occurrence": 1, "bytes": 24}
+{"time": 19040.4651458, "event": "forward", "target_delay": 0.05, "actual_delay": 0.050063, "direction": "b", "kind": 3, "block": 32, "occurrence": 1, "bytes": 24}
+{"time": 19040.4655473, "event": "schedule", "delay": 0.05, "direction": "f", "kind": 2, "block": 33, "occurrence": 1, "bytes": 1048}
+{"time": 19040.5156373, "event": "forward", "target_delay": 0.05, "actual_delay": 0.050073, "direction": "f", "kind": 2, "block": 33, "occurrence": 1, "bytes": 1048}
+{"time": 19040.5160522, "event": "schedule", "delay": 0.05, "direction": "b", "kind": 3, "block": 33, "occurrence": 1, "bytes": 24}
+{"time": 19040.566123, "event": "forward", "target_delay": 0.05, "actual_delay": 0.050055, "direction": "b", "kind": 3, "block": 33, "occurrence": 1, "bytes": 24}
+{"time": 19040.5663838, "event": "schedule", "delay": 0.05, "direction": "f", "kind": 2, "block": 34, "occurrence": 1, "bytes": 1048}
+{"time": 19040.6164456, "event": "forward", "target_delay": 0.05, "actual_delay": 0.050048, "direction": "f", "kind": 2, "block": 34, "occurrence": 1, "bytes": 1048}
+{"time": 19040.6166659, "event": "schedule", "delay": 0.05, "direction": "b", "kind": 3, "block": 34, "occurrence": 1, "bytes": 24}
+{"time": 19040.6667974, "event": "forward", "target_delay": 0.05, "actual_delay": 0.050118, "direction": "b", "kind": 3, "block": 34, "occurrence": 1, "bytes": 24}
+{"time": 19040.6670345, "event": "schedule", "delay": 0.05, "direction": "f", "kind": 2, "block": 35, "occurrence": 1, "bytes": 1048}
+{"time": 19040.7171083, "event": "forward", "target_delay": 0.05, "actual_delay": 0.05006, "direction": "f", "kind": 2, "block": 35, "occurrence": 1, "bytes": 1048}
+{"time": 19040.7173251, "event": "schedule", "delay": 0.05, "direction": "b", "kind": 3, "block": 35, "occurrence": 1, "bytes": 24}
+{"time": 19040.7674176, "event": "forward", "target_delay": 0.05, "actual_delay": 0.050072, "direction": "b", "kind": 3, "block": 35, "occurrence": 1, "bytes": 24}
+{"time": 19040.7677218, "event": "schedule", "delay": 0.05, "direction": "f", "kind": 2, "block": 36, "occurrence": 1, "bytes": 1048}
+{"time": 19040.817871, "event": "forward", "target_delay": 0.05, "actual_delay": 0.050122, "direction": "f", "kind": 2, "block": 36, "occurrence": 1, "bytes": 1048}
+{"time": 19040.8183626, "event": "schedule", "delay": 0.05, "direction": "b", "kind": 3, "block": 36, "occurrence": 1, "bytes": 24}
+{"time": 19040.8685011, "event": "forward", "target_delay": 0.05, "actual_delay": 0.050112, "direction": "b", "kind": 3, "block": 36, "occurrence": 1, "bytes": 24}
+{"time": 19040.8689545, "event": "schedule", "delay": 0.05, "direction": "f", "kind": 2, "block": 37, "occurrence": 1, "bytes": 1048}
+{"time": 19040.9191395, "event": "forward", "target_delay": 0.05, "actual_delay": 0.050149, "direction": "f", "kind": 2, "block": 37, "occurrence": 1, "bytes": 1048}
+{"time": 19040.9198593, "event": "schedule", "delay": 0.05, "direction": "b", "kind": 3, "block": 37, "occurrence": 1, "bytes": 24}
+{"time": 19040.9699424, "event": "forward", "target_delay": 0.05, "actual_delay": 0.05007, "direction": "b", "kind": 3, "block": 37, "occurrence": 1, "bytes": 24}
+{"time": 19040.97011, "event": "schedule", "delay": 0.05, "direction": "f", "kind": 2, "block": 38, "occurrence": 1, "bytes": 1048}
+{"time": 19041.0202267, "event": "forward", "target_delay": 0.05, "actual_delay": 0.050089, "direction": "f", "kind": 2, "block": 38, "occurrence": 1, "bytes": 1048}
+{"time": 19041.0206933, "event": "schedule", "delay": 0.05, "direction": "b", "kind": 3, "block": 38, "occurrence": 1, "bytes": 24}
+{"time": 19041.070767, "event": "forward", "target_delay": 0.05, "actual_delay": 0.050059, "direction": "b", "kind": 3, "block": 38, "occurrence": 1, "bytes": 24}
+{"time": 19041.0709825, "event": "schedule", "delay": 0.05, "direction": "f", "kind": 2, "block": 39, "occurrence": 1, "bytes": 1048}
+{"time": 19041.1211143, "event": "forward", "target_delay": 0.05, "actual_delay": 0.050105, "direction": "f", "kind": 2, "block": 39, "occurrence": 1, "bytes": 1048}
+{"time": 19041.1215415, "event": "schedule", "delay": 0.05, "direction": "b", "kind": 3, "block": 39, "occurrence": 1, "bytes": 24}
+{"time": 19041.1716347, "event": "forward", "target_delay": 0.05, "actual_delay": 0.050081, "direction": "b", "kind": 3, "block": 39, "occurrence": 1, "bytes": 24}
+{"time": 19041.1719269, "event": "schedule", "delay": 0.05, "direction": "f", "kind": 2, "block": 40, "occurrence": 1, "bytes": 1048}
+{"time": 19041.2219957, "event": "forward", "target_delay": 0.05, "actual_delay": 0.050053, "direction": "f", "kind": 2, "block": 40, "occurrence": 1, "bytes": 1048}
+{"time": 19041.2222383, "event": "schedule", "delay": 0.05, "direction": "b", "kind": 3, "block": 40, "occurrence": 1, "bytes": 24}
+{"time": 19041.272425, "event": "forward", "target_delay": 0.05, "actual_delay": 0.05015, "direction": "b", "kind": 3, "block": 40, "occurrence": 1, "bytes": 24}
+{"time": 19041.2731534, "event": "schedule", "delay": 0.05, "direction": "f", "kind": 2, "block": 41, "occurrence": 1, "bytes": 1048}
+{"time": 19041.3232134, "event": "forward", "target_delay": 0.05, "actual_delay": 0.050054, "direction": "f", "kind": 2, "block": 41, "occurrence": 1, "bytes": 1048}
+{"time": 19041.3234583, "event": "schedule", "delay": 0.05, "direction": "b", "kind": 3, "block": 41, "occurrence": 1, "bytes": 24}
+{"time": 19041.3735963, "event": "forward", "target_delay": 0.05, "actual_delay": 0.050098, "direction": "b", "kind": 3, "block": 41, "occurrence": 1, "bytes": 24}
+{"time": 19041.374025, "event": "schedule", "delay": 0.05, "direction": "f", "kind": 2, "block": 42, "occurrence": 1, "bytes": 1048}
+{"time": 19041.4240929, "event": "forward", "target_delay": 0.05, "actual_delay": 0.050056, "direction": "f", "kind": 2, "block": 42, "occurrence": 1, "bytes": 1048}
+{"time": 19041.4243337, "event": "schedule", "delay": 0.05, "direction": "b", "kind": 3, "block": 42, "occurrence": 1, "bytes": 24}
+{"time": 19041.4744681, "event": "forward", "target_delay": 0.05, "actual_delay": 0.050105, "direction": "b", "kind": 3, "block": 42, "occurrence": 1, "bytes": 24}
+{"time": 19041.4750187, "event": "schedule", "delay": 0.05, "direction": "f", "kind": 2, "block": 43, "occurrence": 1, "bytes": 1048}
+{"time": 19041.5250972, "event": "forward", "target_delay": 0.05, "actual_delay": 0.050064, "direction": "f", "kind": 2, "block": 43, "occurrence": 1, "bytes": 1048}
+{"time": 19041.5253176, "event": "schedule", "delay": 0.05, "direction": "b", "kind": 3, "block": 43, "occurrence": 1, "bytes": 24}
+{"time": 19041.5754836, "event": "forward", "target_delay": 0.05, "actual_delay": 0.05013, "direction": "b", "kind": 3, "block": 43, "occurrence": 1, "bytes": 24}
+{"time": 19041.5760029, "event": "schedule", "delay": 0.05, "direction": "f", "kind": 2, "block": 44, "occurrence": 1, "bytes": 1048}
+{"time": 19041.6260908, "event": "forward", "target_delay": 0.05, "actual_delay": 0.05007, "direction": "f", "kind": 2, "block": 44, "occurrence": 1, "bytes": 1048}
+{"time": 19041.6263818, "event": "schedule", "delay": 0.05, "direction": "b", "kind": 3, "block": 44, "occurrence": 1, "bytes": 24}
+{"time": 19041.6764583, "event": "forward", "target_delay": 0.05, "actual_delay": 0.050061, "direction": "b", "kind": 3, "block": 44, "occurrence": 1, "bytes": 24}
+{"time": 19041.6767939, "event": "schedule", "delay": 0.05, "direction": "f", "kind": 2, "block": 45, "occurrence": 1, "bytes": 1048}
+{"time": 19041.7269023, "event": "forward", "target_delay": 0.05, "actual_delay": 0.050088, "direction": "f", "kind": 2, "block": 45, "occurrence": 1, "bytes": 1048}
+{"time": 19041.7272126, "event": "schedule", "delay": 0.05, "direction": "b", "kind": 3, "block": 45, "occurrence": 1, "bytes": 24}
+{"time": 19041.7773264, "event": "forward", "target_delay": 0.05, "actual_delay": 0.050092, "direction": "b", "kind": 3, "block": 45, "occurrence": 1, "bytes": 24}
+{"time": 19041.7776322, "event": "schedule", "delay": 0.05, "direction": "f", "kind": 2, "block": 46, "occurrence": 1, "bytes": 1048}
+{"time": 19041.8277452, "event": "forward", "target_delay": 0.05, "actual_delay": 0.050086, "direction": "f", "kind": 2, "block": 46, "occurrence": 1, "bytes": 1048}
+{"time": 19041.8280556, "event": "schedule", "delay": 0.05, "direction": "b", "kind": 3, "block": 46, "occurrence": 1, "bytes": 24}
+{"time": 19041.8781355, "event": "forward", "target_delay": 0.05, "actual_delay": 0.05006, "direction": "b", "kind": 3, "block": 46, "occurrence": 1, "bytes": 24}
+{"time": 19041.8784046, "event": "schedule", "delay": 0.05, "direction": "f", "kind": 2, "block": 47, "occurrence": 1, "bytes": 1048}
+{"time": 19041.9285464, "event": "forward", "target_delay": 0.05, "actual_delay": 0.050112, "direction": "f", "kind": 2, "block": 47, "occurrence": 1, "bytes": 1048}
+{"time": 19041.9290179, "event": "schedule", "delay": 0.05, "direction": "b", "kind": 3, "block": 47, "occurrence": 1, "bytes": 24}
+{"time": 19041.9790888, "event": "forward", "target_delay": 0.05, "actual_delay": 0.050059, "direction": "b", "kind": 3, "block": 47, "occurrence": 1, "bytes": 24}
+{"time": 19041.9793233, "event": "schedule", "delay": 0.05, "direction": "f", "kind": 2, "block": 48, "occurrence": 1, "bytes": 1048}
+{"time": 19042.0294306, "event": "forward", "target_delay": 0.05, "actual_delay": 0.050083, "direction": "f", "kind": 2, "block": 48, "occurrence": 1, "bytes": 1048}
+{"time": 19042.0300808, "event": "schedule", "delay": 0.05, "direction": "b", "kind": 3, "block": 48, "occurrence": 1, "bytes": 24}
+{"time": 19042.0801907, "event": "forward", "target_delay": 0.05, "actual_delay": 0.050086, "direction": "b", "kind": 3, "block": 48, "occurrence": 1, "bytes": 24}
+{"time": 19042.0806878, "event": "schedule", "delay": 0.05, "direction": "f", "kind": 2, "block": 49, "occurrence": 1, "bytes": 1048}
+{"time": 19042.1308273, "event": "forward", "target_delay": 0.05, "actual_delay": 0.050113, "direction": "f", "kind": 2, "block": 49, "occurrence": 1, "bytes": 1048}
+{"time": 19042.1313826, "event": "schedule", "delay": 0.05, "direction": "b", "kind": 3, "block": 49, "occurrence": 1, "bytes": 24}
+{"time": 19042.1815871, "event": "forward", "target_delay": 0.05, "actual_delay": 0.05017, "direction": "b", "kind": 3, "block": 49, "occurrence": 1, "bytes": 24}
+{"time": 19042.1823305, "event": "schedule", "delay": 0.05, "direction": "f", "kind": 2, "block": 50, "occurrence": 1, "bytes": 1048}
+{"time": 19042.2324899, "event": "forward", "target_delay": 0.05, "actual_delay": 0.050135, "direction": "f", "kind": 2, "block": 50, "occurrence": 1, "bytes": 1048}
+{"time": 19042.2328994, "event": "schedule", "delay": 0.05, "direction": "b", "kind": 3, "block": 50, "occurrence": 1, "bytes": 24}
+{"time": 19042.2829733, "event": "forward", "target_delay": 0.05, "actual_delay": 0.050058, "direction": "b", "kind": 3, "block": 50, "occurrence": 1, "bytes": 24}
+{"time": 19042.2833416, "event": "schedule", "delay": 0.05, "direction": "f", "kind": 2, "block": 51, "occurrence": 1, "bytes": 1048}
+{"time": 19042.3334781, "event": "forward", "target_delay": 0.05, "actual_delay": 0.050109, "direction": "f", "kind": 2, "block": 51, "occurrence": 1, "bytes": 1048}
+{"time": 19042.3338436, "event": "schedule", "delay": 0.05, "direction": "b", "kind": 3, "block": 51, "occurrence": 1, "bytes": 24}
+{"time": 19042.3839159, "event": "forward", "target_delay": 0.05, "actual_delay": 0.050059, "direction": "b", "kind": 3, "block": 51, "occurrence": 1, "bytes": 24}
+{"time": 19042.3841381, "event": "schedule", "delay": 0.05, "direction": "f", "kind": 2, "block": 52, "occurrence": 1, "bytes": 1048}
+{"time": 19042.4342161, "event": "forward", "target_delay": 0.05, "actual_delay": 0.050059, "direction": "f", "kind": 2, "block": 52, "occurrence": 1, "bytes": 1048}
+{"time": 19042.4344792, "event": "schedule", "delay": 0.05, "direction": "b", "kind": 3, "block": 52, "occurrence": 1, "bytes": 24}
+{"time": 19042.4845532, "event": "forward", "target_delay": 0.05, "actual_delay": 0.050058, "direction": "b", "kind": 3, "block": 52, "occurrence": 1, "bytes": 24}
+{"time": 19042.4851744, "event": "schedule", "delay": 0.05, "direction": "f", "kind": 2, "block": 53, "occurrence": 1, "bytes": 1048}
+{"time": 19042.5356305, "event": "forward", "target_delay": 0.05, "actual_delay": 0.050441, "direction": "f", "kind": 2, "block": 53, "occurrence": 1, "bytes": 1048}
+{"time": 19042.5358067, "event": "schedule", "delay": 0.05, "direction": "b", "kind": 3, "block": 53, "occurrence": 1, "bytes": 24}
+{"time": 19042.5858765, "event": "forward", "target_delay": 0.05, "actual_delay": 0.050052, "direction": "b", "kind": 3, "block": 53, "occurrence": 1, "bytes": 24}
+{"time": 19042.5861539, "event": "schedule", "delay": 0.05, "direction": "f", "kind": 2, "block": 54, "occurrence": 1, "bytes": 1048}
+{"time": 19042.6362185, "event": "forward", "target_delay": 0.05, "actual_delay": 0.050052, "direction": "f", "kind": 2, "block": 54, "occurrence": 1, "bytes": 1048}
+{"time": 19042.636419, "event": "schedule", "delay": 0.05, "direction": "b", "kind": 3, "block": 54, "occurrence": 1, "bytes": 24}
+{"time": 19042.6864787, "event": "forward", "target_delay": 0.05, "actual_delay": 0.050048, "direction": "b", "kind": 3, "block": 54, "occurrence": 1, "bytes": 24}
+{"time": 19042.6866724, "event": "schedule", "delay": 0.05, "direction": "f", "kind": 2, "block": 55, "occurrence": 1, "bytes": 1048}
+{"time": 19042.7367723, "event": "forward", "target_delay": 0.05, "actual_delay": 0.050076, "direction": "f", "kind": 2, "block": 55, "occurrence": 1, "bytes": 1048}
+{"time": 19042.7370209, "event": "schedule", "delay": 0.05, "direction": "b", "kind": 3, "block": 55, "occurrence": 1, "bytes": 24}
+{"time": 19042.7871403, "event": "forward", "target_delay": 0.05, "actual_delay": 0.050093, "direction": "b", "kind": 3, "block": 55, "occurrence": 1, "bytes": 24}
+{"time": 19042.7881959, "event": "schedule", "delay": 0.05, "direction": "f", "kind": 2, "block": 56, "occurrence": 1, "bytes": 1048}
+{"time": 19042.8382949, "event": "forward", "target_delay": 0.05, "actual_delay": 0.050078, "direction": "f", "kind": 2, "block": 56, "occurrence": 1, "bytes": 1048}
+{"time": 19042.8386944, "event": "schedule", "delay": 0.05, "direction": "b", "kind": 3, "block": 56, "occurrence": 1, "bytes": 24}
+{"time": 19042.8887672, "event": "forward", "target_delay": 0.05, "actual_delay": 0.050059, "direction": "b", "kind": 3, "block": 56, "occurrence": 1, "bytes": 24}
+{"time": 19042.8890233, "event": "schedule", "delay": 0.05, "direction": "f", "kind": 2, "block": 57, "occurrence": 1, "bytes": 1048}
+{"time": 19042.939182, "event": "forward", "target_delay": 0.05, "actual_delay": 0.050124, "direction": "f", "kind": 2, "block": 57, "occurrence": 1, "bytes": 1048}
+{"time": 19042.9397694, "event": "schedule", "delay": 0.05, "direction": "b", "kind": 3, "block": 57, "occurrence": 1, "bytes": 24}
+{"time": 19042.9898534, "event": "forward", "target_delay": 0.05, "actual_delay": 0.050075, "direction": "b", "kind": 3, "block": 57, "occurrence": 1, "bytes": 24}
+{"time": 19042.9901707, "event": "schedule", "delay": 0.05, "direction": "f", "kind": 2, "block": 58, "occurrence": 1, "bytes": 1048}
+{"time": 19043.0402417, "event": "forward", "target_delay": 0.05, "actual_delay": 0.050056, "direction": "f", "kind": 2, "block": 58, "occurrence": 1, "bytes": 1048}
+{"time": 19043.0405636, "event": "schedule", "delay": 0.05, "direction": "b", "kind": 3, "block": 58, "occurrence": 1, "bytes": 24}
+{"time": 19043.0906291, "event": "forward", "target_delay": 0.05, "actual_delay": 0.050054, "direction": "b", "kind": 3, "block": 58, "occurrence": 1, "bytes": 24}
+{"time": 19043.0908259, "event": "schedule", "delay": 0.05, "direction": "f", "kind": 2, "block": 59, "occurrence": 1, "bytes": 1048}
+{"time": 19043.1408869, "event": "forward", "target_delay": 0.05, "actual_delay": 0.050046, "direction": "f", "kind": 2, "block": 59, "occurrence": 1, "bytes": 1048}
+{"time": 19043.1410694, "event": "schedule", "delay": 0.05, "direction": "b", "kind": 3, "block": 59, "occurrence": 1, "bytes": 24}
+{"time": 19043.1911433, "event": "forward", "target_delay": 0.05, "actual_delay": 0.050054, "direction": "b", "kind": 3, "block": 59, "occurrence": 1, "bytes": 24}
+{"time": 19043.191378, "event": "schedule", "delay": 0.05, "direction": "f", "kind": 2, "block": 60, "occurrence": 1, "bytes": 1048}
+{"time": 19043.2414591, "event": "forward", "target_delay": 0.05, "actual_delay": 0.050058, "direction": "f", "kind": 2, "block": 60, "occurrence": 1, "bytes": 1048}
+{"time": 19043.2420973, "event": "schedule", "delay": 0.05, "direction": "b", "kind": 3, "block": 60, "occurrence": 1, "bytes": 24}
+{"time": 19043.2922674, "event": "forward", "target_delay": 0.05, "actual_delay": 0.050145, "direction": "b", "kind": 3, "block": 60, "occurrence": 1, "bytes": 24}
+{"time": 19043.2927611, "event": "schedule", "delay": 0.05, "direction": "f", "kind": 2, "block": 61, "occurrence": 1, "bytes": 1048}
+{"time": 19043.3428353, "event": "forward", "target_delay": 0.05, "actual_delay": 0.050058, "direction": "f", "kind": 2, "block": 61, "occurrence": 1, "bytes": 1048}
+{"time": 19043.3430238, "event": "schedule", "delay": 0.05, "direction": "b", "kind": 3, "block": 61, "occurrence": 1, "bytes": 24}
+{"time": 19043.3932754, "event": "forward", "target_delay": 0.05, "actual_delay": 0.050157, "direction": "b", "kind": 3, "block": 61, "occurrence": 1, "bytes": 24}
+{"time": 19043.3939308, "event": "schedule", "delay": 0.05, "direction": "f", "kind": 2, "block": 62, "occurrence": 1, "bytes": 1048}
+{"time": 19043.4440862, "event": "forward", "target_delay": 0.05, "actual_delay": 0.050125, "direction": "f", "kind": 2, "block": 62, "occurrence": 1, "bytes": 1048}
+{"time": 19043.4445932, "event": "schedule", "delay": 0.05, "direction": "b", "kind": 3, "block": 62, "occurrence": 1, "bytes": 24}
+{"time": 19043.4949083, "event": "forward", "target_delay": 0.05, "actual_delay": 0.050147, "direction": "b", "kind": 3, "block": 62, "occurrence": 1, "bytes": 24}
+{"time": 19043.4956699, "event": "schedule", "delay": 0.05, "direction": "f", "kind": 2, "block": 63, "occurrence": 1, "bytes": 1048}
+{"time": 19043.5457417, "event": "forward", "target_delay": 0.05, "actual_delay": 0.050066, "direction": "f", "kind": 2, "block": 63, "occurrence": 1, "bytes": 1048}
+{"time": 19043.546014, "event": "schedule", "delay": 0.05, "direction": "b", "kind": 3, "block": 63, "occurrence": 1, "bytes": 24}
+{"time": 19043.5961062, "event": "forward", "target_delay": 0.05, "actual_delay": 0.050074, "direction": "b", "kind": 3, "block": 63, "occurrence": 1, "bytes": 24}
+{"time": 19043.5964101, "event": "schedule", "delay": 0.05, "direction": "f", "kind": 2, "block": 64, "occurrence": 1, "bytes": 1048}
+{"time": 19043.6464823, "event": "forward", "target_delay": 0.05, "actual_delay": 0.050055, "direction": "f", "kind": 2, "block": 64, "occurrence": 1, "bytes": 1048}
+{"time": 19043.6466958, "event": "schedule", "delay": 0.05, "direction": "b", "kind": 3, "block": 64, "occurrence": 1, "bytes": 24}
+{"time": 19043.6967845, "event": "forward", "target_delay": 0.05, "actual_delay": 0.050072, "direction": "b", "kind": 3, "block": 64, "occurrence": 1, "bytes": 24}
+{"time": 19043.6971216, "event": "schedule", "delay": 0.05, "direction": "f", "kind": 4, "block": 65, "occurrence": 1, "bytes": 56}
+{"time": 19043.7471926, "event": "forward", "target_delay": 0.05, "actual_delay": 0.050055, "direction": "f", "kind": 4, "block": 65, "occurrence": 1, "bytes": 56}
+{"time": 19043.7482702, "event": "schedule", "delay": 0.05, "direction": "b", "kind": 3, "block": 65, "occurrence": 1, "bytes": 24}
+{"time": 19043.7983355, "event": "forward", "target_delay": 0.05, "actual_delay": 0.050049, "direction": "b", "kind": 3, "block": 65, "occurrence": 1, "bytes": 24}
+{"time": 19043.818691, "event": "result", "f_received": 66, "f_delayed": 66, "f_forwarded": 66, "b_received": 66, "b_delayed": 66, "b_forwarded": 66, "error": null}

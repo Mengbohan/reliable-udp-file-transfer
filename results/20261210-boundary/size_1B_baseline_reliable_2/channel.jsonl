@@ -1,0 +1,14 @@
+{"time": 17958.4440763, "event": "config", "seed": 20261002, "forward": {"loss": 0.0, "corrupt": 0.0, "delay": 0.0, "reorder": 0.0, "max_extra_delay": 0.8}, "backward": {"loss": 0.0, "corrupt": 0.0, "delay": 0.0, "reorder": 0.0, "max_extra_delay": 0.8}}
+{"time": 17958.4468817, "event": "schedule", "delay": 0.0, "direction": "f", "kind": 1, "block": 0, "occurrence": 1, "bytes": 82}
+{"time": 17958.4469906, "event": "forward", "target_delay": 0.0, "actual_delay": 0.000107, "direction": "f", "kind": 1, "block": 0, "occurrence": 1, "bytes": 82}
+{"time": 17958.4476517, "event": "schedule", "delay": 0.0, "direction": "b", "kind": 3, "block": 0, "occurrence": 1, "bytes": 24}
+{"time": 17958.4477033, "event": "forward", "target_delay": 0.0, "actual_delay": 5.5e-05, "direction": "b", "kind": 3, "block": 0, "occurrence": 1, "bytes": 24}
+{"time": 17958.4480782, "event": "schedule", "delay": 0.0, "direction": "f", "kind": 2, "block": 1, "occurrence": 1, "bytes": 25}
+{"time": 17958.4481277, "event": "forward", "target_delay": 0.0, "actual_delay": 4.8e-05, "direction": "f", "kind": 2, "block": 1, "occurrence": 1, "bytes": 25}
+{"time": 17958.4482081, "event": "schedule", "delay": 0.0, "direction": "b", "kind": 3, "block": 1, "occurrence": 1, "bytes": 24}
+{"time": 17958.4482303, "event": "forward", "target_delay": 0.0, "actual_delay": 2e-05, "direction": "b", "kind": 3, "block": 1, "occurrence": 1, "bytes": 24}
+{"time": 17958.4494827, "event": "schedule", "delay": 0.0, "direction": "f", "kind": 4, "block": 2, "occurrence": 1, "bytes": 56}
+{"time": 17958.4495339, "event": "forward", "target_delay": 0.0, "actual_delay": 5e-05, "direction": "f", "kind": 4, "block": 2, "occurrence": 1, "bytes": 56}
+{"time": 17958.4505713, "event": "schedule", "delay": 0.0, "direction": "b", "kind": 3, "block": 2, "occurrence": 1, "bytes": 24}
+{"time": 17958.4506306, "event": "forward", "target_delay": 0.0, "actual_delay": 5.8e-05, "direction": "b", "kind": 3, "block": 2, "occurrence": 1, "bytes": 24}
+{"time": 17958.5277933, "event": "result", "f_received": 3, "f_forwarded": 3, "b_received": 3, "b_forwarded": 3, "error": null}

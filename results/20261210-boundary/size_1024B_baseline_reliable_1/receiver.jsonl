@@ -1,0 +1,7 @@
+{"time": 17959.5776214, "event": "start", "session": 18220431542193809791, "size": 1024, "block_size": 1024, "rto": 0.5, "retries": 20}
+{"time": 17959.5776955, "event": "ack", "block": 0, "seq": 0}
+{"time": 17959.5785751, "event": "write", "block": 1, "bytes": 1024}
+{"time": 17959.5786027, "event": "ack", "block": 1, "seq": 1}
+{"time": 17959.581725, "event": "complete", "md5": "758f91cb85c445ef4f4cd3df64f3676a"}
+{"time": 17959.5817896, "event": "ack", "block": 2, "seq": 0}
+{"time": 17959.6709892, "event": "result", "success": true, "received_bytes": 1024, "written_blocks": 1, "duplicates": 0, "invalid_packets": 0, "rejected_packets": 0, "ack_bytes": 72, "error": ""}

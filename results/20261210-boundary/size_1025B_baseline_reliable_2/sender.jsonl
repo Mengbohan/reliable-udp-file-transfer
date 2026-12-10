@@ -1,0 +1,9 @@
+{"time": 17960.30352, "event": "send", "kind": 1, "block": 0, "seq": 0, "attempt": 0, "bytes": 85, "rto": 0.5}
+{"time": 17960.3049447, "event": "ack", "block": 0, "seq": 0, "attempt": 0, "rtt": 0.001425, "rto": 0.5}
+{"time": 17960.3055036, "event": "send", "kind": 2, "block": 1, "seq": 1, "attempt": 0, "bytes": 1048, "rto": 0.5}
+{"time": 17960.3058173, "event": "ack", "block": 1, "seq": 1, "attempt": 0, "rtt": 0.000314, "rto": 0.5}
+{"time": 17960.3074249, "event": "send", "kind": 2, "block": 2, "seq": 0, "attempt": 0, "bytes": 25, "rto": 0.5}
+{"time": 17960.3080409, "event": "ack", "block": 2, "seq": 0, "attempt": 0, "rtt": 0.000649, "rto": 0.5}
+{"time": 17960.3094076, "event": "send", "kind": 4, "block": 3, "seq": 1, "attempt": 0, "bytes": 56, "rto": 0.5}
+{"time": 17960.3117797, "event": "ack", "block": 3, "seq": 1, "attempt": 0, "rtt": 0.002379, "rto": 0.5}
+{"time": 17960.3117912, "event": "result", "success": true, "file_bytes": 1025, "source_md5": "e35adeacc4524c736b673844836a6b10", "session": 112364062442679359, "rto_mode": "fixed", "initial_rto_seconds": 0.5, "final_rto_seconds": 0.5, "rtt_samples": 4, "rtt_min_seconds": 0.00031400000079884194, "rtt_mean_seconds": 0.0011919250000573811, "rtt_max_seconds": 0.002379300000029616, "icmp_unreachable": 0, "sent_packets": 4, "sent_bytes": 1214, "retransmissions": 0, "retransmitted_bytes": 0, "timeouts": 0, "invalid_acks": 0, "stale_acks": 0, "ack_wait_seconds": 0.004840199999307515, "elapsed_seconds": 0.008479699998133583, "error": ""}

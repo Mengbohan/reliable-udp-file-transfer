@@ -1,0 +1,10 @@
+{"time": 17958.1351139, "event": "config", "seed": 20261003, "forward": {"loss": 0.0, "corrupt": 0.0, "delay": 0.0, "reorder": 0.0, "max_extra_delay": 0.8}, "backward": {"loss": 0.0, "corrupt": 0.0, "delay": 0.0, "reorder": 0.0, "max_extra_delay": 0.8}}
+{"time": 17958.1393666, "event": "schedule", "delay": 0.0, "direction": "f", "kind": 1, "block": 0, "occurrence": 1, "bytes": 82}
+{"time": 17958.1404223, "event": "forward", "target_delay": 0.0, "actual_delay": 0.001051, "direction": "f", "kind": 1, "block": 0, "occurrence": 1, "bytes": 82}
+{"time": 17958.140485, "event": "schedule", "delay": 0.0, "direction": "b", "kind": 3, "block": 0, "occurrence": 1, "bytes": 24}
+{"time": 17958.1418846, "event": "forward", "target_delay": 0.0, "actual_delay": 0.001396, "direction": "b", "kind": 3, "block": 0, "occurrence": 1, "bytes": 24}
+{"time": 17958.1419255, "event": "schedule", "delay": 0.0, "direction": "f", "kind": 4, "block": 1, "occurrence": 1, "bytes": 56}
+{"time": 17958.1419579, "event": "forward", "target_delay": 0.0, "actual_delay": 3.1e-05, "direction": "f", "kind": 4, "block": 1, "occurrence": 1, "bytes": 56}
+{"time": 17958.1436336, "event": "schedule", "delay": 0.0, "direction": "b", "kind": 3, "block": 1, "occurrence": 1, "bytes": 24}
+{"time": 17958.1436844, "event": "forward", "target_delay": 0.0, "actual_delay": 4.9e-05, "direction": "b", "kind": 3, "block": 1, "occurrence": 1, "bytes": 24}
+{"time": 17958.2198527, "event": "result", "f_received": 2, "f_forwarded": 2, "b_received": 2, "b_forwarded": 2, "error": null}

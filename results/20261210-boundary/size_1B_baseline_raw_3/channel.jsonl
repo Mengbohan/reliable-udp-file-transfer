@@ -1,0 +1,4 @@
+{"time": 17958.6472707, "event": "config", "seed": 20261003, "forward": {"loss": 0.0, "corrupt": 0.0, "delay": 0.0, "reorder": 0.0, "max_extra_delay": 0.8}, "backward": {"loss": 0.0, "corrupt": 0.0, "delay": 0.0, "reorder": 0.0, "max_extra_delay": 0.8}}
+{"time": 17958.6501319, "event": "schedule", "delay": 0.0, "direction": "f", "kind": 2, "block": 1, "occurrence": 1, "bytes": 25}
+{"time": 17958.6502306, "event": "forward", "target_delay": 0.0, "actual_delay": 9.6e-05, "direction": "f", "kind": 2, "block": 1, "occurrence": 1, "bytes": 25}
+{"time": 17958.7144745, "event": "result", "f_received": 1, "f_forwarded": 1, "error": null}

@@ -1,0 +1,26 @@
+{
+  "python": "3.13.15 (tags/v3.13.15:4061bc4, Aug  5 2026, 13:05:39) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "suite": "rto",
+  "repeats": 3,
+  "size": 65536,
+  "block_size": 1024,
+  "rto": 0.5,
+  "adaptive_rto": false,
+  "started": "2026-12-10T23:04:51.493680+08:00",
+  "clock": "time.perf_counter",
+  "source_md5": "dff1028d07da5d23eb06bdcceab9d833",
+  "code_sha256": {
+    "channel.py": "ac3a6ccfb033cedbed90a074dee4d28a03c67569c0e091f602a91f8eeb597942",
+    "demo.py": "08bd5dc872e8640e05b4b538a14d8abe447d86ee7b5239c370914188d581477e",
+    "experiment.py": "604d6040d79dfb8ba69ef56ab16d717844db418b392d84c5675a670c96f24ae4",
+    "lan.py": "41c3b61e363e0dab1b0967fb2f189a680dbbcb78600a3a691ae1eb09f284b585",
+    "protocol.py": "f68964524d66fdb6fda1236c867cad3e37f9798a3141d324782761d657f20dfa",
+    "raw_udp.py": "8fd26ec81beddb9dccee62cac28256d1f6e3b29bde5341d6711b234ce23e10c6",
+    "receiver.py": "0549d2b05e7024d6e4b1756fe1caa397ea3bbf01011e3fde224108f4d73a5679",
+    "sender.py": "3ec279d1b2fdbdbc0603e8ca04cd4e7513f7354692035bd0a793e71cfd909363",
+    "summarize.py": "9acfeb2270312b239744582e5748c4345f9a80490f829fe83f80255ad5d01918",
+    "tftp.py": "9741e9c2fa78fb92acbab689f586cc2c0c6bc680b99b00d52614e355d93428b8"
+  },
+  "note": "顺序运行；每轮为独立真实 UDP sockets；种子不代表不同协议逐包故障完全相同"
+}

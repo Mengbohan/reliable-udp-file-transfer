@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="821" viewBox="0 0 1120 821">
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="Arial,Microsoft YaHei,sans-serif" fill="#172033">
+<text x="20" y="30" font-size="20">文件完整率</text>
+<rect x="830" y="15" width="14" height="14" fill="#cc7137"/>
+<text x="850" y="28" font-size="13">裸 UDP</text>
+<rect x="965" y="15" width="14" height="14" fill="#2868a9"/>
+<text x="985" y="28" font-size="13">可靠协议</text>
+<path d="M210.0 60 V786" stroke="#e1e5ea"/>
+<text x="210.0" y="55" text-anchor="middle" font-size="11">0.00</text>
+<path d="M390.0 60 V786" stroke="#e1e5ea"/>
+<text x="390.0" y="55" text-anchor="middle" font-size="11">0.25</text>
+<path d="M570.0 60 V786" stroke="#e1e5ea"/>
+<text x="570.0" y="55" text-anchor="middle" font-size="11">0.50</text>
+<path d="M750.0 60 V786" stroke="#e1e5ea"/>
+<text x="750.0" y="55" text-anchor="middle" font-size="11">0.75</text>
+<path d="M930.0 60 V786" stroke="#e1e5ea"/>
+<text x="930.0" y="55" text-anchor="middle" font-size="11">1.00</text>
+<text x="195" y="93" text-anchor="end" font-size="13">baseline</text>
+<rect x="210" y="73" width="720.00" height="17" fill="#cc7137"/>
+<text x="937.00" y="86" font-size="11">100%</text>
+<rect x="210" y="95" width="720.00" height="17" fill="#2868a9"/>
+<text x="937.00" y="108" font-size="11">100%</text>
+<text x="195" y="159" text-anchor="end" font-size="13">data_loss_10</text>
+<rect x="210" y="139" width="0.00" height="17" fill="#cc7137"/>
+<text x="217.00" y="152" font-size="11">0%</text>
+<rect x="210" y="161" width="720.00" height="17" fill="#2868a9"/>
+<text x="937.00" y="174" font-size="11">100%</text>
+<text x="195" y="225" text-anchor="end" font-size="13">data_loss_30</text>
+<rect x="210" y="205" width="0.00" height="17" fill="#cc7137"/>
+<text x="217.00" y="218" font-size="11">0%</text>
+<rect x="210" y="227" width="720.00" height="17" fill="#2868a9"/>
+<text x="937.00" y="240" font-size="11">100%</text>
+<text x="195" y="291" text-anchor="end" font-size="13">data_corrupt_10</text>
+<rect x="210" y="271" width="0.00" height="17" fill="#cc7137"/>
+<text x="217.00" y="284" font-size="11">0%</text>
+<rect x="210" y="293" width="720.00" height="17" fill="#2868a9"/>
+<text x="937.00" y="306" font-size="11">100%</text>
+<text x="195" y="357" text-anchor="end" font-size="13">data_corrupt_30</text>
+<rect x="210" y="337" width="0.00" height="17" fill="#cc7137"/>
+<text x="217.00" y="350" font-size="11">0%</text>
+<rect x="210" y="359" width="720.00" height="17" fill="#2868a9"/>
+<text x="937.00" y="372" font-size="11">100%</text>
+<text x="195" y="423" text-anchor="end" font-size="13">ack_loss_30</text>
+<rect x="210" y="403" width="720.00" height="17" fill="#cc7137"/>
+<text x="937.00" y="416" font-size="11">100%</text>
+<rect x="210" y="425" width="720.00" height="17" fill="#2868a9"/>
+<text x="937.00" y="438" font-size="11">100%</text>
+<text x="195" y="489" text-anchor="end" font-size="13">ack_corrupt_30</text>
+<rect x="210" y="469" width="720.00" height="17" fill="#cc7137"/>
+<text x="937.00" y="482" font-size="11">100%</text>
+<rect x="210" y="491" width="720.00" height="17" fill="#2868a9"/>
+<text x="937.00" y="504" font-size="11">100%</text>
+<text x="195" y="555" text-anchor="end" font-size="13">delay_20ms</text>
+<rect x="210" y="535" width="720.00" height="17" fill="#cc7137"/>
+<text x="937.00" y="548" font-size="11">100%</text>
+<rect x="210" y="557" width="720.00" height="17" fill="#2868a9"/>
+<text x="937.00" y="570" font-size="11">100%</text>
+<text x="195" y="621" text-anchor="end" font-size="13">delay_50ms</text>
+<rect x="210" y="601" width="720.00" height="17" fill="#cc7137"/>
+<text x="937.00" y="614" font-size="11">100%</text>
+<rect x="210" y="623" width="720.00" height="17" fill="#2868a9"/>
+<text x="937.00" y="636" font-size="11">100%</text>
+<text x="195" y="687" text-anchor="end" font-size="13">reorder</text>
+<rect x="210" y="667" width="0.00" height="17" fill="#cc7137"/>
+<text x="217.00" y="680" font-size="11">0%</text>
+<rect x="210" y="689" width="720.00" height="17" fill="#2868a9"/>
+<text x="937.00" y="702" font-size="11">100%</text>
+<text x="195" y="753" text-anchor="end" font-size="13">combined</text>
+<rect x="210" y="733" width="0.00" height="17" fill="#cc7137"/>
+<text x="217.00" y="746" font-size="11">0%</text>
+<rect x="210" y="755" width="720.00" height="17" fill="#2868a9"/>
+<text x="937.00" y="768" font-size="11">100%</text>
+<text x="210" y="811" font-size="12">长度、MD5、逐字节比较全部通过的轮数 / 总轮数；流程成功率另见 summary.csv</text></g></svg>

@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="755" viewBox="0 0 1120 755">
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="Arial,Microsoft YaHei,sans-serif" fill="#172033">
+<text x="20" y="30" font-size="20">平均等待确认时间</text>
+<rect x="560" y="15" width="14" height="14" fill="#cc7137"/>
+<text x="580" y="28" font-size="13">RTO 100ms</text>
+<rect x="695" y="15" width="14" height="14" fill="#2868a9"/>
+<text x="715" y="28" font-size="13">RTO 500ms</text>
+<rect x="830" y="15" width="14" height="14" fill="#7b4ea3"/>
+<text x="850" y="28" font-size="13">RTO 1000ms</text>
+<rect x="965" y="15" width="14" height="14" fill="#2e8b57"/>
+<text x="985" y="28" font-size="13">自适应 RTO</text>
+<path d="M210.0 60 V720" stroke="#e1e5ea"/>
+<text x="210.0" y="55" text-anchor="middle" font-size="11">0.00</text>
+<path d="M390.0 60 V720" stroke="#e1e5ea"/>
+<text x="390.0" y="55" text-anchor="middle" font-size="11">10.83</text>
+<path d="M570.0 60 V720" stroke="#e1e5ea"/>
+<text x="570.0" y="55" text-anchor="middle" font-size="11">21.67</text>
+<path d="M750.0 60 V720" stroke="#e1e5ea"/>
+<text x="750.0" y="55" text-anchor="middle" font-size="11">32.50</text>
+<path d="M930.0 60 V720" stroke="#e1e5ea"/>
+<text x="930.0" y="55" text-anchor="middle" font-size="11">43.34</text>
+<text x="195" y="93" text-anchor="end" font-size="13">baseline</text>
+<rect x="210" y="73" width="0.54" height="17" fill="#cc7137"/>
+<text x="217.54" y="86" font-size="11">0.033</text>
+<rect x="210" y="95" width="0.51" height="17" fill="#2868a9"/>
+<text x="217.51" y="108" font-size="11">0.031</text>
+<rect x="210" y="117" width="0.65" height="17" fill="#7b4ea3"/>
+<text x="217.65" y="130" font-size="11">0.039</text>
+<rect x="210" y="139" width="0.54" height="17" fill="#2e8b57"/>
+<text x="217.54" y="152" font-size="11">0.033</text>
+<text x="195" y="203" text-anchor="end" font-size="13">data_loss_10</text>
+<rect x="210" y="183" width="8.40" height="17" fill="#cc7137"/>
+<text x="225.40" y="196" font-size="11">0.505</text>
+<rect x="210" y="205" width="37.04" height="17" fill="#2868a9"/>
+<text x="254.04" y="218" font-size="11">2.230</text>
+<rect x="210" y="227" width="73.17" height="17" fill="#7b4ea3"/>
+<text x="290.17" y="240" font-size="11">4.405</text>
+<rect x="210" y="249" width="4.87" height="17" fill="#2e8b57"/>
+<text x="221.87" y="262" font-size="11">0.293</text>
+<text x="195" y="313" text-anchor="end" font-size="13">data_loss_30</text>
+<rect x="210" y="293" width="37.13" height="17" fill="#cc7137"/>
+<text x="254.13" y="306" font-size="11">2.235</text>
+<rect x="210" y="315" width="175.24" height="17" fill="#2868a9"/>
+<text x="392.24" y="328" font-size="11">10.548</text>
+<rect x="210" y="337" width="346.34" height="17" fill="#7b4ea3"/>
+<text x="563.34" y="350" font-size="11">20.848</text>
+<rect x="210" y="359" width="57.19" height="17" fill="#2e8b57"/>
+<text x="274.19" y="372" font-size="11">3.443</text>
+<text x="195" y="423" text-anchor="end" font-size="13">delay_50ms</text>
+<rect x="210" y="403" width="110.61" height="17" fill="#cc7137"/>
+<text x="327.61" y="416" font-size="11">6.658</text>
+<rect x="210" y="425" width="110.63" height="17" fill="#2868a9"/>
+<text x="327.63" y="438" font-size="11">6.659</text>
+<rect x="210" y="447" width="110.58" height="17" fill="#7b4ea3"/>
+<text x="327.58" y="460" font-size="11">6.656</text>
+<rect x="210" y="469" width="110.56" height="17" fill="#2e8b57"/>
+<text x="327.56" y="482" font-size="11">6.655</text>
+<text x="195" y="533" text-anchor="end" font-size="13">reorder</text>
+<rect x="210" y="513" width="61.91" height="17" fill="#cc7137"/>
+<text x="278.91" y="526" font-size="11">3.726</text>
+<rect x="210" y="535" width="155.21" height="17" fill="#2868a9"/>
+<text x="372.21" y="548" font-size="11">9.342</text>
+<rect x="210" y="557" width="194.05" height="17" fill="#7b4ea3"/>
+<text x="411.05" y="570" font-size="11">11.680</text>
+<rect x="210" y="579" width="128.84" height="17" fill="#2e8b57"/>
+<text x="345.84" y="592" font-size="11">7.755</text>
+<text x="195" y="643" text-anchor="end" font-size="13">combined</text>
+<rect x="210" y="623" width="140.87" height="17" fill="#cc7137"/>
+<text x="357.87" y="636" font-size="11">8.479</text>
+<rect x="210" y="645" width="425.26" height="17" fill="#2868a9"/>
+<text x="642.26" y="658" font-size="11">25.598</text>
+<rect x="210" y="667" width="720.00" height="17" fill="#7b4ea3"/>
+<text x="937.00" y="680" font-size="11">43.339</text>
+<rect x="210" y="689" width="663.05" height="17" fill="#2e8b57"/>
+<text x="880.05" y="702" font-size="11">39.911</text>
+<text x="210" y="745" font-size="12">秒；包括超时前的等待，裸 UDP 不等待 ACK</text></g></svg>

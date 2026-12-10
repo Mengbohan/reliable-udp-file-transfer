@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="821" viewBox="0 0 1120 821">
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="Arial,Microsoft YaHei,sans-serif" fill="#172033">
+<text x="20" y="30" font-size="20">每轮观测时长（含失败轮次，浅色为完整率 0%）</text>
+<rect x="830" y="15" width="14" height="14" fill="#cc7137"/>
+<text x="850" y="28" font-size="13">裸 UDP</text>
+<rect x="965" y="15" width="14" height="14" fill="#2868a9"/>
+<text x="985" y="28" font-size="13">可靠协议</text>
+<path d="M210.0 60 V786" stroke="#e1e5ea"/>
+<text x="210.0" y="55" text-anchor="middle" font-size="11">0.00</text>
+<path d="M390.0 60 V786" stroke="#e1e5ea"/>
+<text x="390.0" y="55" text-anchor="middle" font-size="11">6.88</text>
+<path d="M570.0 60 V786" stroke="#e1e5ea"/>
+<text x="570.0" y="55" text-anchor="middle" font-size="11">13.77</text>
+<path d="M750.0 60 V786" stroke="#e1e5ea"/>
+<text x="750.0" y="55" text-anchor="middle" font-size="11">20.65</text>
+<path d="M930.0 60 V786" stroke="#e1e5ea"/>
+<text x="930.0" y="55" text-anchor="middle" font-size="11">27.53</text>
+<text x="195" y="93" text-anchor="end" font-size="13">baseline</text>
+<rect x="210" y="73" width="2.67" height="17" fill="#cc7137"/>
+<text x="219.67" y="86" font-size="11">0.102</text>
+<rect x="210" y="95" width="2.72" height="17" fill="#2868a9"/>
+<text x="219.72" y="108" font-size="11">0.104</text>
+<text x="195" y="159" text-anchor="end" font-size="13">data_loss_10</text>
+<rect x="210" y="139" width="2.73" height="17" fill="#cc7137" fill-opacity="0.45"/>
+<text x="219.73" y="152" font-size="11">0.104 (完整 0/5)</text>
+<rect x="210" y="161" width="71.92" height="17" fill="#2868a9"/>
+<text x="288.92" y="174" font-size="11">2.750</text>
+<text x="195" y="225" text-anchor="end" font-size="13">data_loss_30</text>
+<rect x="210" y="205" width="2.62" height="17" fill="#cc7137" fill-opacity="0.45"/>
+<text x="219.62" y="218" font-size="11">0.100 (完整 0/5)</text>
+<rect x="210" y="227" width="343.48" height="17" fill="#2868a9"/>
+<text x="560.48" y="240" font-size="11">13.134</text>
+<text x="195" y="291" text-anchor="end" font-size="13">data_corrupt_10</text>
+<rect x="210" y="271" width="2.59" height="17" fill="#cc7137" fill-opacity="0.45"/>
+<text x="219.59" y="284" font-size="11">0.099 (完整 0/5)</text>
+<rect x="210" y="293" width="106.30" height="17" fill="#2868a9"/>
+<text x="323.30" y="306" font-size="11">4.065</text>
+<text x="195" y="357" text-anchor="end" font-size="13">data_corrupt_30</text>
+<rect x="210" y="337" width="2.58" height="17" fill="#cc7137" fill-opacity="0.45"/>
+<text x="219.58" y="350" font-size="11">0.099 (完整 0/5)</text>
+<rect x="210" y="359" width="385.80" height="17" fill="#2868a9"/>
+<text x="602.80" y="372" font-size="11">14.753</text>
+<text x="195" y="423" text-anchor="end" font-size="13">ack_loss_30</text>
+<rect x="210" y="403" width="2.64" height="17" fill="#cc7137"/>
+<text x="219.64" y="416" font-size="11">0.101</text>
+<rect x="210" y="425" width="324.68" height="17" fill="#2868a9"/>
+<text x="541.68" y="438" font-size="11">12.415</text>
+<text x="195" y="489" text-anchor="end" font-size="13">ack_corrupt_30</text>
+<rect x="210" y="469" width="2.62" height="17" fill="#cc7137"/>
+<text x="219.62" y="482" font-size="11">0.100</text>
+<rect x="210" y="491" width="409.94" height="17" fill="#2868a9"/>
+<text x="626.94" y="504" font-size="11">15.676</text>
+<text x="195" y="555" text-anchor="end" font-size="13">delay_20ms</text>
+<rect x="210" y="535" width="3.28" height="17" fill="#cc7137"/>
+<text x="220.28" y="548" font-size="11">0.125</text>
+<rect x="210" y="557" width="70.63" height="17" fill="#2868a9"/>
+<text x="287.63" y="570" font-size="11">2.701</text>
+<text x="195" y="621" text-anchor="end" font-size="13">delay_50ms</text>
+<rect x="210" y="601" width="4.46" height="17" fill="#cc7137"/>
+<text x="221.46" y="614" font-size="11">0.171</text>
+<rect x="210" y="623" width="174.39" height="17" fill="#2868a9"/>
+<text x="391.39" y="636" font-size="11">6.668</text>
+<text x="195" y="687" text-anchor="end" font-size="13">reorder</text>
+<rect x="210" y="667" width="19.47" height="17" fill="#cc7137" fill-opacity="0.45"/>
+<text x="236.47" y="680" font-size="11">0.745 (完整 0/5)</text>
+<rect x="210" y="689" width="230.72" height="17" fill="#2868a9"/>
+<text x="447.72" y="702" font-size="11">8.823</text>
+<text x="195" y="753" text-anchor="end" font-size="13">combined</text>
+<rect x="210" y="733" width="19.72" height="17" fill="#cc7137" fill-opacity="0.45"/>
+<text x="236.72" y="746" font-size="11">0.754 (完整 0/5)</text>
+<rect x="210" y="755" width="720.00" height="17" fill="#2868a9"/>
+<text x="937.00" y="768" font-size="11">27.532</text>
+<text x="210" y="811" font-size="12">秒；裸 UDP 的短耗时不表示完整文件成功传输，成功传输均值见 summary.csv</text></g></svg>

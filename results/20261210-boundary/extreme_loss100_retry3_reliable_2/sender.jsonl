@@ -1,0 +1,10 @@
+{"time": 18249.5688407, "event": "send", "kind": 1, "block": 0, "seq": 0, "attempt": 0, "bytes": 84, "rto": 0.1}
+{"time": 18249.6805512, "event": "timeout", "block": 0, "attempt": 0, "rto": 0.1}
+{"time": 18249.6807412, "event": "send", "kind": 1, "block": 0, "seq": 0, "attempt": 1, "bytes": 84, "rto": 0.1}
+{"time": 18249.7897189, "event": "timeout", "block": 0, "attempt": 1, "rto": 0.1}
+{"time": 18249.7898162, "event": "send", "kind": 1, "block": 0, "seq": 0, "attempt": 2, "bytes": 84, "rto": 0.1}
+{"time": 18249.8983526, "event": "timeout", "block": 0, "attempt": 2, "rto": 0.1}
+{"time": 18249.8984455, "event": "send", "kind": 1, "block": 0, "seq": 0, "attempt": 3, "bytes": 84, "rto": 0.1}
+{"time": 18250.0070397, "event": "timeout", "block": 0, "attempt": 3, "rto": 0.1}
+{"time": 18250.0071214, "event": "failed", "reason": "块 0 在 3 次重传后仍未获得确认"}
+{"time": 18250.0071566, "event": "result", "success": false, "file_bytes": 8192, "source_md5": "9e248eac411aed8bba0e24c0c9072709", "session": 4053260238826592302, "rto_mode": "fixed", "initial_rto_seconds": 0.1, "final_rto_seconds": 0.1, "rtt_samples": 0, "rtt_min_seconds": 0.0, "rtt_mean_seconds": 0.0, "rtt_max_seconds": 0.0, "icmp_unreachable": 0, "sent_packets": 4, "sent_bytes": 336, "retransmissions": 3, "retransmitted_bytes": 252, "timeouts": 4, "invalid_acks": 0, "stale_acks": 0, "ack_wait_seconds": 0.4377167999955418, "elapsed_seconds": 0.43850449999808916, "error": "块 0 在 3 次重传后仍未获得确认"}

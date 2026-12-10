@@ -1,0 +1,24 @@
+{"time": 18249.0921809, "event": "start", "session": 7551276426380080255, "size": 8192, "block_size": 1024, "rto": 0.1, "retries": 3}
+{"time": 18249.0923059, "event": "ack", "block": 0, "seq": 0}
+{"time": 18249.0933714, "event": "write", "block": 1, "bytes": 1024}
+{"time": 18249.0934127, "event": "ack", "block": 1, "seq": 1}
+{"time": 18249.0946219, "event": "write", "block": 2, "bytes": 1024}
+{"time": 18249.0946875, "event": "ack", "block": 2, "seq": 0}
+{"time": 18249.0968702, "event": "write", "block": 3, "bytes": 1024}
+{"time": 18249.0971431, "event": "ack", "block": 3, "seq": 1}
+{"time": 18249.0981329, "event": "write", "block": 4, "bytes": 1024}
+{"time": 18249.0982858, "event": "ack", "block": 4, "seq": 0}
+{"time": 18249.0992999, "event": "write", "block": 5, "bytes": 1024}
+{"time": 18249.0994505, "event": "ack", "block": 5, "seq": 1}
+{"time": 18249.10014, "event": "write", "block": 6, "bytes": 1024}
+{"time": 18249.1001957, "event": "ack", "block": 6, "seq": 0}
+{"time": 18249.1015622, "event": "write", "block": 7, "bytes": 1024}
+{"time": 18249.101606, "event": "ack", "block": 7, "seq": 1}
+{"time": 18249.1029541, "event": "write", "block": 8, "bytes": 1024}
+{"time": 18249.1030014, "event": "ack", "block": 8, "seq": 0}
+{"time": 18249.1049824, "event": "complete", "md5": "9e248eac411aed8bba0e24c0c9072709"}
+{"time": 18249.1050272, "event": "ack", "block": 9, "seq": 1}
+{"time": 18249.2162165, "event": "ack", "block": 9, "seq": 1}
+{"time": 18249.3243394, "event": "ack", "block": 9, "seq": 1}
+{"time": 18249.4322015, "event": "ack", "block": 9, "seq": 1}
+{"time": 18249.5563331, "event": "result", "success": true, "received_bytes": 8192, "written_blocks": 8, "duplicates": 3, "invalid_packets": 0, "rejected_packets": 0, "ack_bytes": 312, "error": ""}

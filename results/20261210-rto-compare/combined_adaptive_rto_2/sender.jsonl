@@ -1,0 +1,257 @@
+{"time": 19362.242184, "event": "send", "kind": 1, "block": 0, "seq": 0, "attempt": 0, "bytes": 140, "rto": 0.5}
+{"time": 19362.2430474, "event": "ack", "block": 0, "seq": 0, "attempt": 0, "rtt": 0.000868, "rto": 0.05}
+{"time": 19362.2432967, "event": "send", "kind": 2, "block": 1, "seq": 1, "attempt": 0, "bytes": 1048, "rto": 0.05}
+{"time": 19362.3000244, "event": "timeout", "block": 1, "attempt": 0, "rto": 0.05}
+{"time": 19362.300329, "event": "send", "kind": 2, "block": 1, "seq": 1, "attempt": 1, "bytes": 1048, "rto": 0.1}
+{"time": 19362.4082437, "event": "timeout", "block": 1, "attempt": 1, "rto": 0.1}
+{"time": 19362.4083919, "event": "send", "kind": 2, "block": 1, "seq": 1, "attempt": 2, "bytes": 1048, "rto": 0.2}
+{"time": 19362.4086551, "event": "ack", "block": 1, "seq": 1, "attempt": 2, "rtt": null, "rto": 0.2}
+{"time": 19362.4097275, "event": "send", "kind": 2, "block": 2, "seq": 0, "attempt": 0, "bytes": 1048, "rto": 0.2}
+{"time": 19362.4100182, "event": "ack", "block": 2, "seq": 0, "attempt": 0, "rtt": 0.000292, "rto": 0.05}
+{"time": 19362.4112058, "event": "send", "kind": 2, "block": 3, "seq": 1, "attempt": 0, "bytes": 1048, "rto": 0.05}
+{"time": 19362.4715429, "event": "timeout", "block": 3, "attempt": 0, "rto": 0.05}
+{"time": 19362.4716409, "event": "send", "kind": 2, "block": 3, "seq": 1, "attempt": 1, "bytes": 1048, "rto": 0.1}
+{"time": 19362.5038599, "event": "ack", "block": 3, "seq": 1, "attempt": 1, "rtt": null, "rto": 0.1}
+{"time": 19362.503909, "event": "send", "kind": 2, "block": 4, "seq": 0, "attempt": 0, "bytes": 1048, "rto": 0.1}
+{"time": 19362.6092653, "event": "timeout", "block": 4, "attempt": 0, "rto": 0.1}
+{"time": 19362.609389, "event": "send", "kind": 2, "block": 4, "seq": 0, "attempt": 1, "bytes": 1048, "rto": 0.2}
+{"time": 19362.737969, "event": "stale_ack", "expected_block": 4, "got_kind": 3, "got_block": 1, "attempt": 1}
+{"time": 19362.8108267, "event": "timeout", "block": 4, "attempt": 1, "rto": 0.2}
+{"time": 19362.8109477, "event": "send", "kind": 2, "block": 4, "seq": 0, "attempt": 2, "bytes": 1048, "rto": 0.4}
+{"time": 19362.8115532, "event": "ack", "block": 4, "seq": 0, "attempt": 2, "rtt": null, "rto": 0.4}
+{"time": 19362.8129831, "event": "send", "kind": 2, "block": 5, "seq": 1, "attempt": 0, "bytes": 1048, "rto": 0.4}
+{"time": 19362.8133146, "event": "ack", "block": 5, "seq": 1, "attempt": 0, "rtt": 0.000332, "rto": 0.05}
+{"time": 19362.8145179, "event": "send", "kind": 2, "block": 6, "seq": 0, "attempt": 0, "bytes": 1048, "rto": 0.05}
+{"time": 19362.8722487, "event": "timeout", "block": 6, "attempt": 0, "rto": 0.05}
+{"time": 19362.8723586, "event": "send", "kind": 2, "block": 6, "seq": 0, "attempt": 1, "bytes": 1048, "rto": 0.1}
+{"time": 19362.8729042, "event": "ack", "block": 6, "seq": 0, "attempt": 1, "rtt": null, "rto": 0.1}
+{"time": 19362.8737226, "event": "send", "kind": 2, "block": 7, "seq": 1, "attempt": 0, "bytes": 1048, "rto": 0.1}
+{"time": 19362.9266528, "event": "stale_ack", "expected_block": 7, "got_kind": 3, "got_block": 4, "attempt": 0}
+{"time": 19362.9807162, "event": "timeout", "block": 7, "attempt": 0, "rto": 0.1}
+{"time": 19362.9808872, "event": "send", "kind": 2, "block": 7, "seq": 1, "attempt": 1, "bytes": 1048, "rto": 0.2}
+{"time": 19363.1824818, "event": "timeout", "block": 7, "attempt": 1, "rto": 0.2}
+{"time": 19363.1825655, "event": "send", "kind": 2, "block": 7, "seq": 1, "attempt": 2, "bytes": 1048, "rto": 0.4}
+{"time": 19363.1829394, "event": "ack", "block": 7, "seq": 1, "attempt": 2, "rtt": null, "rto": 0.4}
+{"time": 19363.18411, "event": "send", "kind": 2, "block": 8, "seq": 0, "attempt": 0, "bytes": 1048, "rto": 0.4}
+{"time": 19363.1846758, "event": "invalid_ack", "expected_block": 8, "attempt": 0}
+{"time": 19363.2664996, "event": "stale_ack", "expected_block": 8, "got_kind": 3, "got_block": 3, "attempt": 0}
+{"time": 19363.5827545, "event": "stale_ack", "expected_block": 8, "got_kind": 3, "got_block": 7, "attempt": 0}
+{"time": 19363.5991885, "event": "timeout", "block": 8, "attempt": 0, "rto": 0.4}
+{"time": 19363.59932, "event": "send", "kind": 2, "block": 8, "seq": 0, "attempt": 1, "bytes": 1048, "rto": 0.8}
+{"time": 19364.4042108, "event": "timeout", "block": 8, "attempt": 1, "rto": 0.8}
+{"time": 19364.4043311, "event": "send", "kind": 2, "block": 8, "seq": 0, "attempt": 2, "bytes": 1048, "rto": 1.6}
+{"time": 19364.404658, "event": "ack", "block": 8, "seq": 0, "attempt": 2, "rtt": null, "rto": 1.6}
+{"time": 19364.4059092, "event": "send", "kind": 2, "block": 9, "seq": 1, "attempt": 0, "bytes": 1048, "rto": 1.6}
+{"time": 19364.4071779, "event": "ack", "block": 9, "seq": 1, "attempt": 0, "rtt": 0.001269, "rto": 0.05}
+{"time": 19364.4072675, "event": "send", "kind": 2, "block": 10, "seq": 0, "attempt": 0, "bytes": 1048, "rto": 0.05}
+{"time": 19364.4658183, "event": "timeout", "block": 10, "attempt": 0, "rto": 0.05}
+{"time": 19364.4660762, "event": "send", "kind": 2, "block": 10, "seq": 0, "attempt": 1, "bytes": 1048, "rto": 0.1}
+{"time": 19364.4664546, "event": "ack", "block": 10, "seq": 0, "attempt": 1, "rtt": null, "rto": 0.1}
+{"time": 19364.4672408, "event": "send", "kind": 2, "block": 11, "seq": 1, "attempt": 0, "bytes": 1048, "rto": 0.1}
+{"time": 19364.5742968, "event": "timeout", "block": 11, "attempt": 0, "rto": 0.1}
+{"time": 19364.5744368, "event": "send", "kind": 2, "block": 11, "seq": 1, "attempt": 1, "bytes": 1048, "rto": 0.2}
+{"time": 19364.5802314, "event": "ack", "block": 11, "seq": 1, "attempt": 1, "rtt": null, "rto": 0.2}
+{"time": 19364.5803396, "event": "send", "kind": 2, "block": 12, "seq": 0, "attempt": 0, "bytes": 1048, "rto": 0.2}
+{"time": 19364.5808662, "event": "ack", "block": 12, "seq": 0, "attempt": 0, "rtt": 0.000526, "rto": 0.05}
+{"time": 19364.5824437, "event": "send", "kind": 2, "block": 13, "seq": 1, "attempt": 0, "bytes": 1048, "rto": 0.05}
+{"time": 19364.5828333, "event": "ack", "block": 13, "seq": 1, "attempt": 0, "rtt": 0.000389, "rto": 0.05}
+{"time": 19364.5839773, "event": "send", "kind": 2, "block": 14, "seq": 0, "attempt": 0, "bytes": 1048, "rto": 0.05}
+{"time": 19364.6367343, "event": "timeout", "block": 14, "attempt": 0, "rto": 0.05}
+{"time": 19364.6369386, "event": "send", "kind": 2, "block": 14, "seq": 0, "attempt": 1, "bytes": 1048, "rto": 0.1}
+{"time": 19364.7435498, "event": "timeout", "block": 14, "attempt": 1, "rto": 0.1}
+{"time": 19364.7437414, "event": "send", "kind": 2, "block": 14, "seq": 0, "attempt": 2, "bytes": 1048, "rto": 0.2}
+{"time": 19364.7916897, "event": "stale_ack", "expected_block": 14, "got_kind": 3, "got_block": 10, "attempt": 2}
+{"time": 19364.8170535, "event": "stale_ack", "expected_block": 14, "got_kind": 3, "got_block": 11, "attempt": 2}
+{"time": 19364.9440666, "event": "timeout", "block": 14, "attempt": 2, "rto": 0.2}
+{"time": 19364.9442054, "event": "send", "kind": 2, "block": 14, "seq": 0, "attempt": 3, "bytes": 1048, "rto": 0.4}
+{"time": 19365.2881801, "event": "ack", "block": 14, "seq": 0, "attempt": 3, "rtt": null, "rto": 0.4}
+{"time": 19365.2882381, "event": "send", "kind": 2, "block": 15, "seq": 1, "attempt": 0, "bytes": 1048, "rto": 0.4}
+{"time": 19365.2885918, "event": "ack", "block": 15, "seq": 1, "attempt": 0, "rtt": 0.00035, "rto": 0.05}
+{"time": 19365.2939409, "event": "send", "kind": 2, "block": 16, "seq": 0, "attempt": 0, "bytes": 1048, "rto": 0.05}
+{"time": 19365.2944127, "event": "ack", "block": 16, "seq": 0, "attempt": 0, "rtt": 0.000477, "rto": 0.05}
+{"time": 19365.2952858, "event": "send", "kind": 2, "block": 17, "seq": 1, "attempt": 0, "bytes": 1048, "rto": 0.05}
+{"time": 19365.3509012, "event": "timeout", "block": 17, "attempt": 0, "rto": 0.05}
+{"time": 19365.3510649, "event": "send", "kind": 2, "block": 17, "seq": 1, "attempt": 1, "bytes": 1048, "rto": 0.1}
+{"time": 19365.4590498, "event": "timeout", "block": 17, "attempt": 1, "rto": 0.1}
+{"time": 19365.4591325, "event": "send", "kind": 2, "block": 17, "seq": 1, "attempt": 2, "bytes": 1048, "rto": 0.2}
+{"time": 19365.55162, "event": "ack", "block": 17, "seq": 1, "attempt": 2, "rtt": null, "rto": 0.2}
+{"time": 19365.5516852, "event": "send", "kind": 2, "block": 18, "seq": 0, "attempt": 0, "bytes": 1048, "rto": 0.2}
+{"time": 19365.5521325, "event": "ack", "block": 18, "seq": 0, "attempt": 0, "rtt": 0.000444, "rto": 0.05}
+{"time": 19365.5532582, "event": "send", "kind": 2, "block": 19, "seq": 1, "attempt": 0, "bytes": 1048, "rto": 0.05}
+{"time": 19365.6138274, "event": "timeout", "block": 19, "attempt": 0, "rto": 0.05}
+{"time": 19365.6139348, "event": "send", "kind": 2, "block": 19, "seq": 1, "attempt": 1, "bytes": 1048, "rto": 0.1}
+{"time": 19365.6145945, "event": "ack", "block": 19, "seq": 1, "attempt": 1, "rtt": null, "rto": 0.1}
+{"time": 19365.6161633, "event": "send", "kind": 2, "block": 20, "seq": 0, "attempt": 0, "bytes": 1048, "rto": 0.1}
+{"time": 19365.6211085, "event": "stale_ack", "expected_block": 20, "got_kind": 3, "got_block": 17, "attempt": 0}
+{"time": 19365.6412401, "event": "ack", "block": 20, "seq": 0, "attempt": 0, "rtt": 0.025078, "rto": 0.05}
+{"time": 19365.6412912, "event": "send", "kind": 2, "block": 21, "seq": 1, "attempt": 0, "bytes": 1048, "rto": 0.05}
+{"time": 19365.7082224, "event": "timeout", "block": 21, "attempt": 0, "rto": 0.05}
+{"time": 19365.7084105, "event": "send", "kind": 2, "block": 21, "seq": 1, "attempt": 1, "bytes": 1048, "rto": 0.1}
+{"time": 19365.7089238, "event": "ack", "block": 21, "seq": 1, "attempt": 1, "rtt": null, "rto": 0.1}
+{"time": 19365.712376, "event": "send", "kind": 2, "block": 22, "seq": 0, "attempt": 0, "bytes": 1048, "rto": 0.1}
+{"time": 19365.7128021, "event": "ack", "block": 22, "seq": 0, "attempt": 0, "rtt": 0.000426, "rto": 0.05}
+{"time": 19365.7136726, "event": "send", "kind": 2, "block": 23, "seq": 1, "attempt": 0, "bytes": 1048, "rto": 0.05}
+{"time": 19365.7270418, "event": "stale_ack", "expected_block": 23, "got_kind": 3, "got_block": 21, "attempt": 0}
+{"time": 19365.7739702, "event": "timeout", "block": 23, "attempt": 0, "rto": 0.05}
+{"time": 19365.7740595, "event": "send", "kind": 2, "block": 23, "seq": 1, "attempt": 1, "bytes": 1048, "rto": 0.1}
+{"time": 19365.774354, "event": "ack", "block": 23, "seq": 1, "attempt": 1, "rtt": null, "rto": 0.1}
+{"time": 19365.7755518, "event": "send", "kind": 2, "block": 24, "seq": 0, "attempt": 0, "bytes": 1048, "rto": 0.1}
+{"time": 19365.7759539, "event": "ack", "block": 24, "seq": 0, "attempt": 0, "rtt": 0.000405, "rto": 0.05}
+{"time": 19365.7771265, "event": "send", "kind": 2, "block": 25, "seq": 1, "attempt": 0, "bytes": 1048, "rto": 0.05}
+{"time": 19365.8071347, "event": "stale_ack", "expected_block": 25, "got_kind": 3, "got_block": 17, "attempt": 0}
+{"time": 19365.8370139, "event": "timeout", "block": 25, "attempt": 0, "rto": 0.05}
+{"time": 19365.8371031, "event": "send", "kind": 2, "block": 25, "seq": 1, "attempt": 1, "bytes": 1048, "rto": 0.1}
+{"time": 19365.8378289, "event": "ack", "block": 25, "seq": 1, "attempt": 1, "rtt": null, "rto": 0.1}
+{"time": 19365.8407968, "event": "send", "kind": 2, "block": 26, "seq": 0, "attempt": 0, "bytes": 1048, "rto": 0.1}
+{"time": 19365.9038276, "event": "stale_ack", "expected_block": 26, "got_kind": 3, "got_block": 23, "attempt": 0}
+{"time": 19365.9447569, "event": "timeout", "block": 26, "attempt": 0, "rto": 0.1}
+{"time": 19365.9448425, "event": "send", "kind": 2, "block": 26, "seq": 0, "attempt": 1, "bytes": 1048, "rto": 0.2}
+{"time": 19366.1464238, "event": "timeout", "block": 26, "attempt": 1, "rto": 0.2}
+{"time": 19366.1465687, "event": "send", "kind": 2, "block": 26, "seq": 0, "attempt": 2, "bytes": 1048, "rto": 0.4}
+{"time": 19366.2413592, "event": "stale_ack", "expected_block": 26, "got_kind": 3, "got_block": 19, "attempt": 2}
+{"time": 19366.2773452, "event": "stale_ack", "expected_block": 26, "got_kind": 3, "got_block": 25, "attempt": 2}
+{"time": 19366.5477682, "event": "timeout", "block": 26, "attempt": 2, "rto": 0.4}
+{"time": 19366.5478585, "event": "send", "kind": 2, "block": 26, "seq": 0, "attempt": 3, "bytes": 1048, "rto": 0.8}
+{"time": 19367.3508571, "event": "timeout", "block": 26, "attempt": 3, "rto": 0.8}
+{"time": 19367.350942, "event": "send", "kind": 2, "block": 26, "seq": 0, "attempt": 4, "bytes": 1048, "rto": 1.6}
+{"time": 19368.9613318, "event": "timeout", "block": 26, "attempt": 4, "rto": 1.6}
+{"time": 19368.9614213, "event": "send", "kind": 2, "block": 26, "seq": 0, "attempt": 5, "bytes": 1048, "rto": 2.0}
+{"time": 19368.9617353, "event": "ack", "block": 26, "seq": 0, "attempt": 5, "rtt": null, "rto": 2.0}
+{"time": 19368.9630032, "event": "send", "kind": 2, "block": 27, "seq": 1, "attempt": 0, "bytes": 1048, "rto": 2.0}
+{"time": 19370.9676082, "event": "timeout", "block": 27, "attempt": 0, "rto": 2.0}
+{"time": 19370.9677452, "event": "send", "kind": 2, "block": 27, "seq": 1, "attempt": 1, "bytes": 1048, "rto": 2.0}
+{"time": 19372.9734306, "event": "timeout", "block": 27, "attempt": 1, "rto": 2.0}
+{"time": 19372.9735962, "event": "send", "kind": 2, "block": 27, "seq": 1, "attempt": 2, "bytes": 1048, "rto": 2.0}
+{"time": 19372.9738706, "event": "ack", "block": 27, "seq": 1, "attempt": 2, "rtt": null, "rto": 2.0}
+{"time": 19372.9755817, "event": "send", "kind": 2, "block": 28, "seq": 0, "attempt": 0, "bytes": 1048, "rto": 2.0}
+{"time": 19372.9758443, "event": "ack", "block": 28, "seq": 0, "attempt": 0, "rtt": 0.000266, "rto": 0.05}
+{"time": 19372.9785921, "event": "send", "kind": 2, "block": 29, "seq": 1, "attempt": 0, "bytes": 1048, "rto": 0.05}
+{"time": 19373.0359436, "event": "timeout", "block": 29, "attempt": 0, "rto": 0.05}
+{"time": 19373.0360485, "event": "send", "kind": 2, "block": 29, "seq": 1, "attempt": 1, "bytes": 1048, "rto": 0.1}
+{"time": 19373.0363778, "event": "invalid_ack", "expected_block": 29, "attempt": 1}
+{"time": 19373.1445541, "event": "timeout", "block": 29, "attempt": 1, "rto": 0.1}
+{"time": 19373.144641, "event": "send", "kind": 2, "block": 29, "seq": 1, "attempt": 2, "bytes": 1048, "rto": 0.2}
+{"time": 19373.3594833, "event": "timeout", "block": 29, "attempt": 2, "rto": 0.2}
+{"time": 19373.3595915, "event": "send", "kind": 2, "block": 29, "seq": 1, "attempt": 3, "bytes": 1048, "rto": 0.4}
+{"time": 19373.4332079, "event": "ack", "block": 29, "seq": 1, "attempt": 3, "rtt": null, "rto": 0.4}
+{"time": 19373.433258, "event": "send", "kind": 2, "block": 30, "seq": 0, "attempt": 0, "bytes": 1048, "rto": 0.4}
+{"time": 19373.5300268, "event": "stale_ack", "expected_block": 30, "got_kind": 3, "got_block": 29, "attempt": 0}
+{"time": 19373.8397878, "event": "timeout", "block": 30, "attempt": 0, "rto": 0.4}
+{"time": 19373.8398714, "event": "send", "kind": 2, "block": 30, "seq": 0, "attempt": 1, "bytes": 1048, "rto": 0.8}
+{"time": 19374.1152668, "event": "ack", "block": 30, "seq": 0, "attempt": 1, "rtt": null, "rto": 0.8}
+{"time": 19374.1154393, "event": "send", "kind": 2, "block": 31, "seq": 1, "attempt": 0, "bytes": 1048, "rto": 0.8}
+{"time": 19374.2059932, "event": "stale_ack", "expected_block": 31, "got_kind": 3, "got_block": 29, "attempt": 0}
+{"time": 19374.9284651, "event": "timeout", "block": 31, "attempt": 0, "rto": 0.8}
+{"time": 19374.9285658, "event": "send", "kind": 2, "block": 31, "seq": 1, "attempt": 1, "bytes": 1048, "rto": 1.6}
+{"time": 19374.928795, "event": "ack", "block": 31, "seq": 1, "attempt": 1, "rtt": null, "rto": 1.6}
+{"time": 19374.9304039, "event": "send", "kind": 2, "block": 32, "seq": 0, "attempt": 0, "bytes": 1048, "rto": 1.6}
+{"time": 19374.9306671, "event": "ack", "block": 32, "seq": 0, "attempt": 0, "rtt": 0.000267, "rto": 0.05}
+{"time": 19374.9317711, "event": "send", "kind": 2, "block": 33, "seq": 1, "attempt": 0, "bytes": 1048, "rto": 0.05}
+{"time": 19374.9320834, "event": "ack", "block": 33, "seq": 1, "attempt": 0, "rtt": 0.000293, "rto": 0.05}
+{"time": 19374.9341128, "event": "send", "kind": 2, "block": 34, "seq": 0, "attempt": 0, "bytes": 1048, "rto": 0.05}
+{"time": 19374.9345932, "event": "ack", "block": 34, "seq": 0, "attempt": 0, "rtt": 0.000467, "rto": 0.05}
+{"time": 19374.9355773, "event": "send", "kind": 2, "block": 35, "seq": 1, "attempt": 0, "bytes": 1048, "rto": 0.05}
+{"time": 19374.9359563, "event": "invalid_ack", "expected_block": 35, "attempt": 0}
+{"time": 19374.991245, "event": "timeout", "block": 35, "attempt": 0, "rto": 0.05}
+{"time": 19374.9915326, "event": "send", "kind": 2, "block": 35, "seq": 1, "attempt": 1, "bytes": 1048, "rto": 0.1}
+{"time": 19375.0968204, "event": "timeout", "block": 35, "attempt": 1, "rto": 0.1}
+{"time": 19375.0973917, "event": "send", "kind": 2, "block": 35, "seq": 1, "attempt": 2, "bytes": 1048, "rto": 0.2}
+{"time": 19375.2981086, "event": "timeout", "block": 35, "attempt": 2, "rto": 0.2}
+{"time": 19375.2982203, "event": "send", "kind": 2, "block": 35, "seq": 1, "attempt": 3, "bytes": 1048, "rto": 0.4}
+{"time": 19375.2985902, "event": "invalid_ack", "expected_block": 35, "attempt": 3}
+{"time": 19375.7136604, "event": "timeout", "block": 35, "attempt": 3, "rto": 0.4}
+{"time": 19375.7137711, "event": "send", "kind": 2, "block": 35, "seq": 1, "attempt": 4, "bytes": 1048, "rto": 0.8}
+{"time": 19375.7228629, "event": "ack", "block": 35, "seq": 1, "attempt": 4, "rtt": null, "rto": 0.8}
+{"time": 19375.7229673, "event": "send", "kind": 2, "block": 36, "seq": 0, "attempt": 0, "bytes": 1048, "rto": 0.8}
+{"time": 19376.0018226, "event": "stale_ack", "expected_block": 36, "got_kind": 3, "got_block": 35, "attempt": 0}
+{"time": 19376.2628179, "event": "ack", "block": 36, "seq": 0, "attempt": 0, "rtt": 0.539852, "rto": 0.615879}
+{"time": 19376.2628607, "event": "send", "kind": 2, "block": 37, "seq": 1, "attempt": 0, "bytes": 1048, "rto": 0.615879}
+{"time": 19376.3020666, "event": "ack", "block": 37, "seq": 1, "attempt": 0, "rtt": 0.039201, "rto": 0.505344}
+{"time": 19376.3021367, "event": "send", "kind": 2, "block": 38, "seq": 0, "attempt": 0, "bytes": 1048, "rto": 0.505344}
+{"time": 19376.3023526, "event": "ack", "block": 38, "seq": 0, "attempt": 0, "rtt": 0.000212, "rto": 0.452353}
+{"time": 19376.3033253, "event": "send", "kind": 2, "block": 39, "seq": 1, "attempt": 0, "bytes": 1048, "rto": 0.452353}
+{"time": 19376.4424425, "event": "ack", "block": 39, "seq": 1, "attempt": 0, "rtt": 0.13912, "rto": 0.44571}
+{"time": 19376.4424852, "event": "send", "kind": 2, "block": 40, "seq": 0, "attempt": 0, "bytes": 1048, "rto": 0.44571}
+{"time": 19376.8912888, "event": "timeout", "block": 40, "attempt": 0, "rto": 0.44571}
+{"time": 19376.8914121, "event": "send", "kind": 2, "block": 40, "seq": 0, "attempt": 1, "bytes": 1048, "rto": 0.891419}
+{"time": 19376.8918824, "event": "invalid_ack", "expected_block": 40, "attempt": 1}
+{"time": 19377.1283329, "event": "ack", "block": 40, "seq": 0, "attempt": 1, "rtt": null, "rto": 0.891419}
+{"time": 19377.1284417, "event": "send", "kind": 2, "block": 41, "seq": 1, "attempt": 0, "bytes": 1048, "rto": 0.891419}
+{"time": 19377.1287484, "event": "ack", "block": 41, "seq": 1, "attempt": 0, "rtt": 0.000303, "rto": 0.409904}
+{"time": 19377.1301183, "event": "send", "kind": 2, "block": 42, "seq": 0, "attempt": 0, "bytes": 1048, "rto": 0.409904}
+{"time": 19377.5407661, "event": "timeout", "block": 42, "attempt": 0, "rto": 0.409904}
+{"time": 19377.5409119, "event": "send", "kind": 2, "block": 42, "seq": 0, "attempt": 1, "bytes": 1048, "rto": 0.819807}
+{"time": 19377.7582192, "event": "ack", "block": 42, "seq": 0, "attempt": 1, "rtt": null, "rto": 0.819807}
+{"time": 19377.758287, "event": "send", "kind": 2, "block": 43, "seq": 1, "attempt": 0, "bytes": 1048, "rto": 0.819807}
+{"time": 19377.7587205, "event": "ack", "block": 43, "seq": 1, "attempt": 0, "rtt": 0.000434, "rto": 0.373491}
+{"time": 19377.7597881, "event": "send", "kind": 2, "block": 44, "seq": 0, "attempt": 0, "bytes": 1048, "rto": 0.373491}
+{"time": 19377.7968708, "event": "ack", "block": 44, "seq": 0, "attempt": 0, "rtt": 0.03708, "rto": 0.305873}
+{"time": 19377.7969376, "event": "send", "kind": 2, "block": 45, "seq": 1, "attempt": 0, "bytes": 1048, "rto": 0.305873}
+{"time": 19377.9037654, "event": "stale_ack", "expected_block": 45, "got_kind": 3, "got_block": 42, "attempt": 0}
+{"time": 19378.1130355, "event": "timeout", "block": 45, "attempt": 0, "rto": 0.305873}
+{"time": 19378.1131161, "event": "send", "kind": 2, "block": 45, "seq": 1, "attempt": 1, "bytes": 1048, "rto": 0.611746}
+{"time": 19378.2316341, "event": "invalid_ack", "expected_block": 45, "attempt": 1}
+{"time": 19378.72907, "event": "timeout", "block": 45, "attempt": 1, "rto": 0.611746}
+{"time": 19378.7292073, "event": "send", "kind": 2, "block": 45, "seq": 1, "attempt": 2, "bytes": 1048, "rto": 1.223491}
+{"time": 19379.3599263, "event": "ack", "block": 45, "seq": 1, "attempt": 2, "rtt": null, "rto": 1.223491}
+{"time": 19379.3599906, "event": "send", "kind": 2, "block": 46, "seq": 0, "attempt": 0, "bytes": 1048, "rto": 1.223491}
+{"time": 19379.3603186, "event": "ack", "block": 46, "seq": 0, "attempt": 0, "rtt": 0.000325, "rto": 0.285259}
+{"time": 19379.3618302, "event": "send", "kind": 2, "block": 47, "seq": 1, "attempt": 0, "bytes": 1048, "rto": 0.285259}
+{"time": 19379.3621443, "event": "ack", "block": 47, "seq": 1, "attempt": 0, "rtt": 0.000317, "rto": 0.262834}
+{"time": 19379.3632984, "event": "send", "kind": 2, "block": 48, "seq": 0, "attempt": 0, "bytes": 1048, "rto": 0.262834}
+{"time": 19379.3635791, "event": "ack", "block": 48, "seq": 0, "attempt": 0, "rtt": 0.000281, "rto": 0.239945}
+{"time": 19379.3644385, "event": "send", "kind": 2, "block": 49, "seq": 1, "attempt": 0, "bytes": 1048, "rto": 0.239945}
+{"time": 19379.6130431, "event": "timeout", "block": 49, "attempt": 0, "rto": 0.239945}
+{"time": 19379.6132505, "event": "send", "kind": 2, "block": 49, "seq": 1, "attempt": 1, "bytes": 1048, "rto": 0.47989}
+{"time": 19379.6137441, "event": "ack", "block": 49, "seq": 1, "attempt": 1, "rtt": null, "rto": 0.47989}
+{"time": 19379.6146761, "event": "send", "kind": 2, "block": 50, "seq": 0, "attempt": 0, "bytes": 1048, "rto": 0.47989}
+{"time": 19379.6893055, "event": "stale_ack", "expected_block": 50, "got_kind": 3, "got_block": 49, "attempt": 0}
+{"time": 19380.1053667, "event": "timeout", "block": 50, "attempt": 0, "rto": 0.47989}
+{"time": 19380.1055477, "event": "send", "kind": 2, "block": 50, "seq": 0, "attempt": 1, "bytes": 1048, "rto": 0.95978}
+{"time": 19380.1373062, "event": "ack", "block": 50, "seq": 0, "attempt": 1, "rtt": null, "rto": 0.95978}
+{"time": 19380.1373634, "event": "send", "kind": 2, "block": 51, "seq": 1, "attempt": 0, "bytes": 1048, "rto": 0.95978}
+{"time": 19381.0982606, "event": "timeout", "block": 51, "attempt": 0, "rto": 0.95978}
+{"time": 19381.098366, "event": "send", "kind": 2, "block": 51, "seq": 1, "attempt": 1, "bytes": 1048, "rto": 1.91956}
+{"time": 19381.098773, "event": "ack", "block": 51, "seq": 1, "attempt": 1, "rtt": null, "rto": 1.91956}
+{"time": 19381.0999849, "event": "send", "kind": 2, "block": 52, "seq": 0, "attempt": 0, "bytes": 1048, "rto": 1.91956}
+{"time": 19381.1002967, "event": "ack", "block": 52, "seq": 0, "attempt": 0, "rtt": 0.000318, "rto": 0.217403}
+{"time": 19381.1011581, "event": "send", "kind": 2, "block": 53, "seq": 1, "attempt": 0, "bytes": 1048, "rto": 0.217403}
+{"time": 19381.3297621, "event": "timeout", "block": 53, "attempt": 0, "rto": 0.217403}
+{"time": 19381.3298775, "event": "send", "kind": 2, "block": 53, "seq": 1, "attempt": 1, "bytes": 1048, "rto": 0.434806}
+{"time": 19381.3304154, "event": "ack", "block": 53, "seq": 1, "attempt": 1, "rtt": null, "rto": 0.434806}
+{"time": 19381.3312529, "event": "send", "kind": 2, "block": 54, "seq": 0, "attempt": 0, "bytes": 1048, "rto": 0.434806}
+{"time": 19381.3315754, "event": "ack", "block": 54, "seq": 0, "attempt": 0, "rtt": 0.000323, "rto": 0.195821}
+{"time": 19381.3334862, "event": "send", "kind": 2, "block": 55, "seq": 1, "attempt": 0, "bytes": 1048, "rto": 0.195821}
+{"time": 19381.4487889, "event": "stale_ack", "expected_block": 55, "got_kind": 3, "got_block": 53, "attempt": 0}
+{"time": 19381.5317231, "event": "timeout", "block": 55, "attempt": 0, "rto": 0.195821}
+{"time": 19381.5319059, "event": "send", "kind": 2, "block": 55, "seq": 1, "attempt": 1, "bytes": 1048, "rto": 0.391642}
+{"time": 19381.9318671, "event": "timeout", "block": 55, "attempt": 1, "rto": 0.391642}
+{"time": 19381.9320113, "event": "send", "kind": 2, "block": 55, "seq": 1, "attempt": 2, "bytes": 1048, "rto": 0.783284}
+{"time": 19381.9325756, "event": "ack", "block": 55, "seq": 1, "attempt": 2, "rtt": null, "rto": 0.783284}
+{"time": 19381.9344494, "event": "send", "kind": 2, "block": 56, "seq": 0, "attempt": 0, "bytes": 1048, "rto": 0.783284}
+{"time": 19382.5375623, "event": "ack", "block": 56, "seq": 0, "attempt": 0, "rtt": 0.603115, "rto": 0.802842}
+{"time": 19382.537693, "event": "send", "kind": 2, "block": 57, "seq": 1, "attempt": 0, "bytes": 1048, "rto": 0.802842}
+{"time": 19383.076738, "event": "ack", "block": 57, "seq": 1, "attempt": 0, "rtt": 0.539043, "rto": 1.122876}
+{"time": 19383.076795, "event": "send", "kind": 2, "block": 58, "seq": 0, "attempt": 0, "bytes": 1048, "rto": 1.122876}
+{"time": 19384.2041443, "event": "timeout", "block": 58, "attempt": 0, "rto": 1.122876}
+{"time": 19384.2042209, "event": "send", "kind": 2, "block": 58, "seq": 0, "attempt": 1, "bytes": 1048, "rto": 2.0}
+{"time": 19386.210628, "event": "timeout", "block": 58, "attempt": 1, "rto": 2.0}
+{"time": 19386.2107494, "event": "send", "kind": 2, "block": 58, "seq": 0, "attempt": 2, "bytes": 1048, "rto": 2.0}
+{"time": 19386.8394979, "event": "ack", "block": 58, "seq": 0, "attempt": 2, "rtt": null, "rto": 2.0}
+{"time": 19386.8395965, "event": "send", "kind": 2, "block": 59, "seq": 1, "attempt": 0, "bytes": 1048, "rto": 2.0}
+{"time": 19387.506155, "event": "ack", "block": 59, "seq": 1, "attempt": 0, "rtt": 0.666557, "rto": 1.458107}
+{"time": 19387.5062913, "event": "send", "kind": 2, "block": 60, "seq": 0, "attempt": 0, "bytes": 1048, "rto": 1.458107}
+{"time": 19388.0814048, "event": "ack", "block": 60, "seq": 0, "attempt": 0, "rtt": 0.575111, "rto": 1.55049}
+{"time": 19388.0814722, "event": "send", "kind": 2, "block": 61, "seq": 1, "attempt": 0, "bytes": 1048, "rto": 1.55049}
+{"time": 19388.154112, "event": "ack", "block": 61, "seq": 1, "attempt": 0, "rtt": 0.072635, "rto": 1.394039}
+{"time": 19388.1541924, "event": "send", "kind": 2, "block": 62, "seq": 0, "attempt": 0, "bytes": 1048, "rto": 1.394039}
+{"time": 19388.1544223, "event": "ack", "block": 62, "seq": 0, "attempt": 0, "rtt": 0.000231, "rto": 1.313427}
+{"time": 19388.1570162, "event": "send", "kind": 2, "block": 63, "seq": 1, "attempt": 0, "bytes": 1048, "rto": 1.313427}
+{"time": 19388.1576454, "event": "ack", "block": 63, "seq": 1, "attempt": 0, "rtt": 0.000639, "rto": 1.219131}
+{"time": 19388.1582237, "event": "send", "kind": 2, "block": 64, "seq": 0, "attempt": 0, "bytes": 1048, "rto": 1.219131}
+{"time": 19388.1586164, "event": "ack", "block": 64, "seq": 0, "attempt": 0, "rtt": 0.000391, "rto": 1.119389}
+{"time": 19388.1613511, "event": "send", "kind": 4, "block": 65, "seq": 1, "attempt": 0, "bytes": 56, "rto": 1.119389}
+{"time": 19389.2936037, "event": "timeout", "block": 65, "attempt": 0, "rto": 1.119389}
+{"time": 19389.2937612, "event": "send", "kind": 4, "block": 65, "seq": 1, "attempt": 1, "bytes": 56, "rto": 2.0}
+{"time": 19389.2980044, "event": "ack", "block": 65, "seq": 1, "attempt": 1, "rtt": null, "rto": 2.0}
+{"time": 19389.2980645, "event": "result", "success": true, "file_bytes": 65536, "source_md5": "dff1028d07da5d23eb06bdcceab9d833", "session": 9513372122963034392, "rto_mode": "adaptive", "initial_rto_seconds": 0.5, "final_rto_seconds": 2.0, "rtt_samples": 36, "rtt_min_seconds": 0.00021179999748710543, "rtt_mean_seconds": 0.09021210555531273, "rtt_max_seconds": 0.6665567999989435, "icmp_unreachable": 0, "sent_packets": 116, "sent_bytes": 118676, "retransmissions": 50, "retransmitted_bytes": 51408, "timeouts": 50, "invalid_acks": 6, "stale_acks": 18, "ack_wait_seconds": 26.985188000016933, "elapsed_seconds": 27.05605629999991, "error": ""}

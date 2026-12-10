@@ -1,0 +1,10 @@
+﻿scenario,mode,case,file_complete,elapsed_seconds,error
+size_1MiB_loss10,raw,size_1MiB_loss10_raw_1,False,1.589213800001744,接收文件未通过长度、MD5或逐字节检查
+size_1MiB_loss10,raw,size_1MiB_loss10_raw_2,False,1.5627008999981626,接收文件未通过长度、MD5或逐字节检查
+size_1MiB_loss10,raw,size_1MiB_loss10_raw_3,False,1.5695521000016015,接收文件未通过长度、MD5或逐字节检查
+extreme_loss100_retry3,reliable,extreme_loss100_retry3_reliable_1,False,0.42958879999787314,块 0 在 3 次重传后仍未获得确认
+final_ack_all_lost_retry3,reliable,final_ack_all_lost_retry3_reliable_1,True,0.4501262999983737,块 9 在 3 次重传后仍未获得确认
+extreme_loss100_retry3,reliable,extreme_loss100_retry3_reliable_2,False,0.43850449999808916,块 0 在 3 次重传后仍未获得确认
+final_ack_all_lost_retry3,reliable,final_ack_all_lost_retry3_reliable_2,True,0.44839929999943706,块 9 在 3 次重传后仍未获得确认
+extreme_loss100_retry3,reliable,extreme_loss100_retry3_reliable_3,False,0.4375722000004316,块 0 在 3 次重传后仍未获得确认
+final_ack_all_lost_retry3,reliable,final_ack_all_lost_retry3_reliable_3,True,0.4498463999989326,块 9 在 3 次重传后仍未获得确认
