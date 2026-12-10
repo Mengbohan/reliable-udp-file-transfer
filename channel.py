@@ -102,8 +102,9 @@ class Channel:
             self.events.write("corrupt", bit=bit, **fields)
         if delay:
             self.stats[direction + "_delayed"] += 1
+        enqueued_at = time.perf_counter()
         self.counter += 1
-        heapq.heappush(self.queue, (time.perf_counter() + delay, self.counter,
+        heapq.heappush(self.queue, (enqueued_at + delay, self.counter, enqueued_at, delay,
                                     wire, destination, fields))
         self.pending = len(self.queue)
         self.events.write("schedule", delay=delay, **fields)
@@ -113,13 +114,25 @@ class Channel:
             while not self.stop.is_set():
                 now = time.perf_counter()
                 while self.queue and self.queue[0][0] <= now:
-                    _, _, wire, destination, fields = heapq.heappop(self.queue)
+                    _, _, enqueued_at, target_delay, wire, destination, fields = heapq.heappop(self.queue)
                     self.sock.sendto(wire, destination)
+                    actual_delay = time.perf_counter() - enqueued_at
                     self.stats[fields["direction"] + "_forwarded"] += 1
-                    self.events.write("forward", **fields)
+                    self.events.write("forward", target_delay=round(target_delay, 6),
+                                      actual_delay=round(actual_delay, 6), **fields)
+                    now = time.perf_counter()
                 self.pending = len(self.queue)
-                wait = min(0.01, max(0, self.queue[0][0] - now)) if self.queue else 0.01
-                readable, _, _ = select.select([self.sock], [], [], wait)
+                if not self.queue:
+                    readable, _, _ = select.select([self.sock], [], [], 0.01)
+                else:
+                    remaining = self.queue[0][0] - now
+                    if remaining > 0.016:
+                        # 提前在 Windows 约 15.6 ms 的系统时钟滴答前醒来，避免固定过冲。
+                        readable, _, _ = select.select([self.sock], [], [], min(0.01, remaining - 0.015))
+                    else:
+                        readable, _, _ = select.select([self.sock], [], [], 0)
+                        if not readable and remaining > 0:
+                            time.sleep(0)
                 if readable:
                     try:
                         wire, peer = self.sock.recvfrom(65535)
