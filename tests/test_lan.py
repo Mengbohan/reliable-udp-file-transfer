@@ -13,7 +13,7 @@ import unittest
 from unittest.mock import patch
 
 from channel import Channel, Link
-from lan import diagnose_client, read_json, run_client, save_summary, send_json
+from lan import diagnose_client, main, read_json, run_client, save_summary, send_json
 from raw_udp import send_raw
 from sender import send_file
 from protocol import ACK
@@ -161,6 +161,7 @@ class LanTests(unittest.TestCase):
         info = diagnose_client("127.0.0.1", port=port)
         server.communicate(timeout=5)
         self.assertTrue(info["udp_reachable"])
+        self.assertEqual(info["status"], "ok")
         self.assertEqual(info["received_probes"], 3)
         self.assertEqual(info["echo_replies"], 3)
         self.assertEqual(list((self.root / "receiver").glob("*/case-*")), [])
@@ -181,8 +182,53 @@ class LanTests(unittest.TestCase):
         server.communicate(timeout=5)
         env = json.loads((folder / "environment.json").read_text(encoding="utf-8"))
         self.assertFalse(env["udp_probe"]["udp_reachable"])
+        self.assertEqual(env["udp_probe"]["status"], "no_delivery")
         self.assertEqual(env["udp_probe"]["received_probes"], 0)
         self.assertTrue(rows[0]["file_complete"])
+
+    def test_partial_probe_warns_and_strict_mode_stops_before_transfer(self):
+        server, port = self.start_server()
+        real_sendto = socket.socket.sendto
+
+        def drop_two(sock, data, addr):
+            if data.startswith((b"RFT1-PROBE:1:", b"RFT1-PROBE:2:")):
+                return len(data)
+            return real_sendto(sock, data, addr)
+
+        folder = self.root / "sender-partial"
+        with patch.object(socket.socket, "sendto", new=drop_two):
+            with self.assertRaisesRegex(RuntimeError, "严格预检未通过"):
+                run_client("127.0.0.1", port=port, out=folder, require_probe=True)
+        server.communicate(timeout=5)
+        info = json.loads((folder / "environment.json").read_text(encoding="utf-8"))["udp_probe"]
+        self.assertEqual((info["received_probes"], info["echo_replies"]), (1, 1))
+        self.assertTrue(info["udp_reachable"])
+        self.assertEqual(info["status"], "partial")
+        self.assertFalse((folder / "raw.csv").exists())
+        self.assertEqual(list((self.root / "receiver").glob("*/case-*")), [])
+
+    def test_probe_delivered_but_no_echo(self):
+        server, port = self.start_server()
+        real_recvfrom = socket.socket.recvfrom
+
+        def discard_echo(sock, size):
+            data, peer = real_recvfrom(sock, size)
+            if data.startswith(b"RFT1-PONG:"):
+                raise socket.timeout()
+            return data, peer
+
+        with patch.object(socket.socket, "recvfrom", new=discard_echo):
+            info = diagnose_client("127.0.0.1", port=port)
+        server.communicate(timeout=5)
+        self.assertEqual((info["received_probes"], info["echo_replies"]), (3, 0))
+        self.assertEqual(info["status"], "no_echo")
+        self.assertFalse(info["udp_reachable"])
+
+    def test_diagnose_exit_codes(self):
+        for status, code in [("ok", 0), ("partial", 3), ("no_echo", 1), ("no_delivery", 1)]:
+            with self.subTest(status=status), patch.object(sys, "argv", ["lan.py", "diagnose", "--host", "127.0.0.1"]):
+                with patch("lan.diagnose_client", return_value={"status": status}):
+                    self.assertEqual(main(), code)
 
     def test_lan_save_summary_separates_success_and_failure_and_draws_svg(self):
         out_dir = self.root / "lan-sum"

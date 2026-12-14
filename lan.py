@@ -237,10 +237,9 @@ def handle_probe(stream, bind_host):
     sock.bind((bind_host, 0))
     sock.settimeout(0.05)
     stop_probe = threading.Event()
-    received_probes = 0
+    received_tokens = set()
 
     def echo_worker():
-        nonlocal received_probes
         while not stop_probe.is_set():
             try:
                 data, peer = sock.recvfrom(2048)
@@ -249,9 +248,10 @@ def handle_probe(stream, bind_host):
             except OSError:
                 break
             if data.startswith(b"RFT1-PROBE:"):
-                received_probes += 1
+                token = data[len(b"RFT1-PROBE:"):]
+                received_tokens.add(token)
                 try:
-                    sock.sendto(b"RFT1-PONG:" + data[len(b"RFT1-PROBE:"):], peer)
+                    sock.sendto(b"RFT1-PONG:" + token, peer)
                 except OSError:
                     break
 
@@ -266,7 +266,7 @@ def handle_probe(stream, bind_host):
         stop_probe.set()
         worker.join(2)
         sock.close()
-    send_json(stream, dict(op="probe_result", received_probes=received_probes))
+    send_json(stream, dict(op="probe_result", received_probes=len(received_tokens)))
 
 
 def probe_udp(stream, host, count=3, timeout=0.4):
@@ -288,8 +288,8 @@ def probe_udp(stream, host, count=3, timeout=0.4):
                 deadline = started + timeout
                 while time.perf_counter() < deadline:
                     sock.settimeout(max(0.01, deadline - time.perf_counter()))
-                    reply, _ = sock.recvfrom(2048)
-                    if reply == b"RFT1-PONG:" + token:
+                    reply, peer = sock.recvfrom(2048)
+                    if peer == (host, udp_port) and reply == b"RFT1-PONG:" + token:
                         echo_replies += 1
                         rtts_ms.append(round((time.perf_counter() - started) * 1000.0, 2))
                         break
@@ -297,15 +297,27 @@ def probe_udp(stream, host, count=3, timeout=0.4):
                 pass
     send_json(stream, dict(op="probe_done"))
     remote = read_json(stream)
-    received = int(remote.get("received_probes", 0))
+    received = remote.get("received_probes")
+    if remote.get("op") != "probe_result" or type(received) is not int or not echo_replies <= received <= count:
+        raise ValueError("UDP 预检结果无效，请确认双方版本并重试")
+    if echo_replies == count:
+        status, message = "ok", "全部往返成功"
+    elif echo_replies:
+        status, message = "partial", "部分探测未在时限内完成往返，建议复测"
+    elif received:
+        status, message = "no_echo", "对端已收到探测包，本端未及时收到回显，请检查回程或时延"
+    else:
+        status, message = "no_delivery", "对端未收到探测包，请检查网络、UDP 入站权限或客户端隔离"
     return dict(
+        status=status,
+        message=message,
         udp_port=udp_port,
         sent_probes=count,
         received_probes=received,
         echo_replies=echo_replies,
         udp_reachable=received > 0 and echo_replies > 0,
         rtt_ms=rtts_ms,
-        note="仅用于连通性预检，不计入正式实验",
+        note="仅反映本次临时端口的探测结果，正式传输另分配端口，预检不计入统计",
     )
 
 
@@ -410,7 +422,9 @@ def serve(bind="0.0.0.0", port=9003, out=None, settle=2, once=False):
 def run_client(host, port=9003, source=None, size=65536, repeats=5, mode="both",
                rto=0.5, retries=20, interval=0.001, label="Wi-Fi", out=None,
                block_size=1024, adaptive_rto=False, min_rto=0.05, max_rto=2.0,
-               probe=True, note=""):
+               probe=True, note="", require_probe=False):
+    if require_probe and not probe:
+        raise ValueError("严格预检不能与跳过预检同时使用")
     # 参数在创建文件和连接前校验，避免错误输入产生半成品实验。
     actual_size = Path(source).stat().st_size if source else size
     if mode not in ("both", "raw", "reliable"):
@@ -449,14 +463,16 @@ def run_client(host, port=9003, source=None, size=65536, repeats=5, mode="both",
                     probe_info = probe_udp(stream, destination)
                     env_data["udp_probe"] = probe_info
                     save_json(folder / "environment.json", env_data)
-                    if probe_info["udp_reachable"]:
-                        rtt_desc = f"{statistics.mean(probe_info['rtt_ms']):.2f} ms" if probe_info["rtt_ms"] else "—"
-                        print(f"UDP 连通性预检通过：{probe_info['received_probes']}/{probe_info['sent_probes']}，"
-                              f"基础 RTT 均值 {rtt_desc}（不计入实验）。", flush=True)
-                    else:
-                        print("警告：TCP 控制连接已通，但 UDP 预检未收到对端回显！"
-                              "请检查接收端当前 Python 解释器的 Windows 防火墙入站 UDP 权限或 Wi-Fi 客户端隔离。",
-                              flush=True)
+                    passed = probe_info["status"] == "ok"
+                    total = probe_info["sent_probes"]
+                    rtts = probe_info["rtt_ms"]
+                    rtt_desc = f"{statistics.mean(rtts):.2f} ms" if rtts else "—"
+                    print(f"UDP 预检{'通过' if passed else '警告'}：对端收到 {probe_info['received_probes']}/{total}，"
+                          f"本端回显 {probe_info['echo_replies']}/{total}，RTT 均值 {rtt_desc}。"
+                          f"{probe_info['message']}。{probe_info['note']}。", flush=True)
+                    if require_probe and not passed:
+                        send_json(stream, dict(op="quit"))
+                        raise RuntimeError("严格预检未通过，未开始正式传输")
                 for repeat in range(1, repeats + 1):
                     modes = (["raw", "reliable"] if repeat % 2 else ["reliable", "raw"]) if mode == "both" else [mode]
                     for current in modes:
@@ -578,7 +594,9 @@ def main():
     sender.add_argument("--interval", type=float, default=0.001)
     sender.add_argument("--label", default="Wi-Fi")
     sender.add_argument("--note", default="")
-    sender.add_argument("--no-probe", action="store_true")
+    probes = sender.add_mutually_exclusive_group()
+    probes.add_argument("--no-probe", action="store_true")
+    probes.add_argument("--require-probe", action="store_true", help="仅在 UDP 预检全部往返成功时开始传输")
     sender.add_argument("--out", type=Path)
     diag = sub.add_parser("diagnose", help="发送端执行 TCP + UDP 连通性自检")
     diag.add_argument("--host", required=True)
@@ -596,7 +614,7 @@ def main():
             serve(args.bind, args.port, args.out, args.settle, args.once)
         elif args.role == "diagnose":
             info = diagnose_client(args.host, args.port)
-            return 0 if info["udp_reachable"] else 1
+            return {"ok": 0, "partial": 3}.get(info["status"], 1)
         else:
             if not args.host:
                 args.host = input("接收电脑的Wi-Fi IPv4地址：").strip()
@@ -613,7 +631,7 @@ def main():
                                  args.mode, args.rto, args.retries, args.interval, args.label, args.out,
                                  block_size=args.block_size, adaptive_rto=args.adaptive_rto,
                                  min_rto=args.min_rto, max_rto=args.max_rto,
-                                 probe=not args.no_probe, note=args.note)
+                                 probe=not args.no_probe, note=args.note, require_probe=args.require_probe)
             if any(not r["success"] for r in rows if r["mode"] == "reliable"):
                 print("存在可靠传输失败轮次，请检查日志、Wi-Fi连通性及防火墙。")
                 return 1
